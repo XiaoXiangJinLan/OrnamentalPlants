@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-15T19:34:10.3111593	Tags for minecraft:item mod id more_orn_plants
+// 1.21.1	2026-12-12T16:33:48.4838754	Tags for minecraft:item mod id more_orn_plants
 51fb7582a125cee46039e1c7f17e6d07c3db7d63 data/c/tags/item/apricot_leaves.json
 aef1a8dd14084e2835fc9025196586ca0cf0f545 data/c/tags/item/apricot_sapling.json
 b3bd8f768976738594784c7afc484b2d9ada6e33 data/c/tags/item/azalea.json
@@ -56,9 +56,9 @@ d9ea0b070df9f1a21b3e8c4ce888674b075edbfa data/c/tags/item/tools/mining_tool.json
 c2ad8485da52e3c52b9b6d7aa3cfcc21749463fa data/c/tags/item/wisteria.json
 d9bbdc0027d0534b1598ca9b68e6e9657f8624ee data/minecraft/tags/item/axes.json
 7f59b12eb54515736f595b66f1042b86630ac28b data/minecraft/tags/item/axolotl_food.json
-5553cce50166e96a396132b8f5bbc2010b6bbc34 data/minecraft/tags/item/boats.json
+fa9ca0ae6cb91a3bd6d2ffbfef2117a4c7132317 data/minecraft/tags/item/boats.json
 6995201cf22453ed2d0ee08808a5a64092d6ac4c data/minecraft/tags/item/cat_food.json
-f5877f7cac1b1a10079613e11d66c160a762e701 data/minecraft/tags/item/chest_boats.json
+4718308338b5b6c2b7e8f5c3dfb9ce7ea5e10b50 data/minecraft/tags/item/chest_boats.json
 8be1aa4fe90dbc5a1d7ee11fe7233bd9671eea5b data/minecraft/tags/item/chicken_food.json
 8be1aa4fe90dbc5a1d7ee11fe7233bd9671eea5b data/minecraft/tags/item/cow_food.json
 3438b38250db22cd0d38e3d0b022607b112b819d data/minecraft/tags/item/fence_gates.json

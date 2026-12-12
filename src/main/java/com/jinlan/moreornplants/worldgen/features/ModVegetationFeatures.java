@@ -63,7 +63,7 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHINESE_ROSE_PENGLAI = registerKey("chinese_rose_penglai");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHINESE_ROSE_GROVE = registerKey("chinese_rose_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHINESE_ROSE_PLAIN = registerKey("chinese_rose_plain");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> PEONY_KEY = registerKey("peony_key");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PEONY_HERBACEOUS_KEY = registerKey("peony_herbaceous_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEONY_PINK_KEY = registerKey("peony_pink_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEONY_LIGHT_PINK_KEY = registerKey("peony_light_pink_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEONY_RED_KEY = registerKey("peony_red_key");
@@ -223,6 +223,8 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEAF_RIVER_1 = registerKey("leaf_river_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEAF_RIVER_2 = registerKey("leaf_river_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WATERLILY_RIVER = registerKey("waterlily_river");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ZIYING_BEADLIGHT_CAVES = registerKey("ziying_beadlight_caves");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> SUYU_BEADLIGHT_CAVES = registerKey("suyu_beadlight_caves");
     public static final ResourceKey<ConfiguredFeature<?, ?>> STONE = registerKey("stone");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWSTONE_1 = registerKey("glowstone_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWSTONE_2 = registerKey("glowstone_2");
@@ -1059,7 +1061,19 @@ public class ModVegetationFeatures {
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_TREE_MEADOWS, Feature.FLOWER, new RandomPatchConfiguration(72, 8, 4,
+        register(context, PEONY_HERBACEOUS_KEY, Feature.FLOWER, new RandomPatchConfiguration(72, 8, 4,
+                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(new WeightedStateProvider(
+                                SimpleWeightedRandomList.<BlockState>builder()
+                                        .add(ModBlocks.PEONY.get().defaultBlockState(), 5)
+                                        .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 2)
+                                        .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 2)
+                                        .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())),
+                        BlockPredicate.allOf(
+                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
+                                BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
+
+        register(context, PEONY_TREE_MEADOWS, Feature.FLOWER, new RandomPatchConfiguration(64, 8, 4,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(new WeightedStateProvider(
                                 SimpleWeightedRandomList.<BlockState>builder()
@@ -1071,60 +1085,49 @@ public class ModVegetationFeatures {
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(72, 8, 4,
-                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
-                        new SimpleBlockConfiguration(new WeightedStateProvider(
-                                SimpleWeightedRandomList.<BlockState>builder()
-                                        .add(ModBlocks.PEONY.get().defaultBlockState(), 5)
-                                        .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 2)
-                                        .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 2)
-                                        .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())),
-                        BlockPredicate.allOf(
-                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
-                                BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_PINK_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_PINK_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_LIGHT_PINK_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_LIGHT_PINK_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_PINK_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_RED_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_RED_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_RED_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_PURPLE_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_PURPLE_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_PURPLE_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_YELLOW_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_YELLOW_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_YELLOW_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_WHITE_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_WHITE_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_BLUE_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_BLUE_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BLUE_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_GREEN_KEY, Feature.FLOWER, new RandomPatchConfiguration(64, 6, 2,
+        register(context, PEONY_GREEN_KEY, Feature.FLOWER, new RandomPatchConfiguration(54, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GREEN_PEONY.get())),
                         BlockPredicate.allOf(
@@ -1752,6 +1755,12 @@ public class ModVegetationFeatures {
                                                 .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider5)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
+        register(context, ZIYING_BEADLIGHT_CAVES, Feature.BLOCK_COLUMN, new BlockColumnConfiguration(
+                List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
+                                new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.ZIYING_BEADLIGHT.get())).toPlace())), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
+        register(context, SUYU_BEADLIGHT_CAVES, Feature.BLOCK_COLUMN, new BlockColumnConfiguration(
+                List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
+                        new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.SUYU_BEADLIGHT.get())).toPlace())), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         register(context, CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
                 new WeightedStateProvider(
                         SimpleWeightedRandomList.<BlockState>builder()

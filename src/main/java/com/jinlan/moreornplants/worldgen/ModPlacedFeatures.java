@@ -270,7 +270,7 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> PEONY_SEA_PINK = registerKey("peony_sea_pink");
     public static final ResourceKey<PlacedFeature> PEONY_SEA_GREEN = registerKey("peony_sea_green");
     public static final ResourceKey<PlacedFeature> PEONY_SEA_RED = registerKey("peony_sea_red");
-    public static final ResourceKey<PlacedFeature> PEONY_SEA_PLACED = registerKey("peony_sea_placed");
+    public static final ResourceKey<PlacedFeature> PEONY_SEA_HERBACEOUS_PLACED = registerKey("peony_sea_herbaceous_placed");
     public static final ResourceKey<PlacedFeature> PEONY_MEADOWS = registerKey("peony_meadows_placed");
     public static final ResourceKey<PlacedFeature> PEONY_PINK_PLACED = registerKey("peony_pink_placed");
     public static final ResourceKey<PlacedFeature> PEONY_LIGHT_PINK_PLACED = registerKey("peony_light_pink_placed");
@@ -322,6 +322,7 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> SPRING_PETALS_PATCH_PLACED = registerKey("spring_petals_patch_placed");
     public static final ResourceKey<PlacedFeature> SPRING_PETALS_GROVE_PLACED = registerKey("spring_petals_grove_placed");
     public static final ResourceKey<PlacedFeature> PINK_PETALS_GROVE_PLACED = registerKey("pink_petals_grove_placed");
+    public static final ResourceKey<PlacedFeature> PINK_PETALS_CRABAPPLE_PLACED = registerKey("pink_petals_crabapple_placed");
     public static final ResourceKey<PlacedFeature> SMALL_FLOWERS_GROVE_PLACED = registerKey("small_flowers_grove_placed");
     public static final ResourceKey<PlacedFeature> SMALL_BLUE_FLOWERS_GROVE_PLACED = registerKey("small_blue_flowers_grove_placed");
     public static final ResourceKey<PlacedFeature> SMALL_WHITE_FLOWERS_GROVE_PLACED = registerKey("small_white_flowers_grove_placed");
@@ -368,6 +369,8 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> LEAF_RIVER_1 = registerKey("leaf_river_1");
     public static final ResourceKey<PlacedFeature> LEAF_RIVER_2 = registerKey("leaf_river_2");
     public static final ResourceKey<PlacedFeature> WATERLILY_RIVER = registerKey("waterlily_river");
+    public static final ResourceKey<PlacedFeature> ZIYING_BEADLIGHT_CAVES_PLACED = registerKey("ziying_beadlight_caves_placed");
+    public static final ResourceKey<PlacedFeature> SUYU_BEADLIGHT_CAVES_PLACED = registerKey("suyu_beadlight_caves_placed");
     public static final ResourceKey<PlacedFeature> STONE_PLACED = registerKey("stone_placed");
     public static final ResourceKey<PlacedFeature> GLOWSTONE_LOGS = registerKey("glowstone_logs");
     public static final ResourceKey<PlacedFeature> GLOWSTONE_GRASS = registerKey("glowstone_grass");
@@ -471,25 +474,25 @@ public class ModPlacedFeatures {
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
         register(context, GOLDEN_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GOLDEN_CRABAPPLE),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.GOLDEN_CRABAPPLE_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.GOLDEN_CRABAPPLE_SAPLING.get()));
         register(context, WEEPING_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WEEPING_CRABAPPLE_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.WEEPING_CRABAPPLE_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.WEEPING_CRABAPPLE_SAPLING.get()));
         register(context, PINK_APRICOT_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_APRICOT_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.PINK_APRICOT_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.PINK_APRICOT_SAPLING.get()));
         register(context, ORNAMENTAL_PEACH_GROVE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ORNAMENTAL_PEACH_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.ORNAMENTAL_PEACH_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.ORNAMENTAL_PEACH_SAPLING.get()));
         register(context, PEAR_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PEAR_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.PEAR_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.PEAR_SAPLING.get()));
         register(context, FLOWERING_PURPLE_LEAF_PLUM_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.FLOWERING_PURPLE_LEAF_PLUM_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0 ,0.5F, 1), ModBlocks.FLOWERING_PURPLE_LEAF_PLUM_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0 ,0.25F, 1), ModBlocks.FLOWERING_PURPLE_LEAF_PLUM_SAPLING.get()));
         register(context, ORANGE_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ORANGE_OSMANTHUS_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.ORANGE_OSMANTHUS_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.ORANGE_OSMANTHUS_SAPLING.get()));
         register(context, CHINABERRY_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CHINABERRY_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.CHINABERRY_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.CHINABERRY_SAPLING.get()));
         register(context, WISTERIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PURPLE_WISTERIA_TREE),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
         register(context, TAIWAN_CHERRY_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.TAIWAN_CHERRY_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.TAIWAN_CHERRY_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.TAIWAN_CHERRY_SAPLING.get()));
         register(context, CHRYSANTHEMUM_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, CYMBIDIUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CYMBIDIUM),
@@ -581,6 +584,8 @@ public class ModPlacedFeatures {
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PEONY_TREE_PINK_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.ZHAO_PINK_PEONY_GROVE),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+        register(context, PINK_PETALS_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_PETALS_GROVE),
+                List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
         register(context, WILD_PEACH_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WILD_PEACH_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.1f, 1), ModBlocks.WILD_PEACH_SAPLING.get()));
@@ -678,11 +683,11 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.05F, 1), ModBlocks.CAMPHOR_SAPLING.get()));
 
         register(context, RED_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_CAMELLIA_KEY),
-                List.of(CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+                List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, WHITE_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CAMELLIA_KEY),
-                List.of(CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+                List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PINK_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CAMELLIA_KEY),
-                List.of(CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+                List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, TALL_RED_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_RED_CAMELLIA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, TALL_WHITE_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_WHITE_CAMELLIA_KEY),
@@ -758,7 +763,7 @@ public class ModPlacedFeatures {
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PEONY_SEA_RED, configuredFeatures.getOrThrow(ModVegetationFeatures.LUOYANG_RED_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
-        register(context, PEONY_SEA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_KEY),
+        register(context, PEONY_SEA_HERBACEOUS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_HERBACEOUS_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
         register(context, UPRIGHT_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.UPRIGHT_CRABAPPLE_BEES_1),
@@ -1076,6 +1081,11 @@ public class ModPlacedFeatures {
                         InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
                         EnvironmentScanPlacement.scanningFor(Direction.UP, BlockPredicate.hasSturdyFace(Direction.DOWN), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
                         RandomOffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));
+        register(context, ZIYING_BEADLIGHT_CAVES_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.ZIYING_BEADLIGHT_CAVES),
+                List.of(CountPlacement.of(64),
+                        InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
+                        EnvironmentScanPlacement.scanningFor(Direction.UP, BlockPredicate.hasSturdyFace(Direction.DOWN), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
+                        RandomOffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));
         register(context, WHITE_WISTERIA_1, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_WISTERIA),
                 List.of(CountPlacement.of(256),
                         InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
@@ -1088,6 +1098,11 @@ public class ModPlacedFeatures {
                         RandomOffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));
         register(context, WHITE_WISTERIA_3, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_WISTERIA),
                 List.of(CountPlacement.of(188),
+                        InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
+                        EnvironmentScanPlacement.scanningFor(Direction.UP, BlockPredicate.hasSturdyFace(Direction.DOWN), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
+                        RandomOffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));
+        register(context, SUYU_BEADLIGHT_CAVES_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SUYU_BEADLIGHT_CAVES),
+                List.of(CountPlacement.of(64),
                         InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
                         EnvironmentScanPlacement.scanningFor(Direction.UP, BlockPredicate.hasSturdyFace(Direction.DOWN), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
                         RandomOffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome()));

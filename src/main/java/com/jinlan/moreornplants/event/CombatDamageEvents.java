@@ -39,7 +39,11 @@ public class CombatDamageEvents {
         }
         LivingEntity target = event.getEntity();
         if (target.level().dimension().equals(ModDimension.THE_QUNFANG_LEVEL) && !event.getSource().is(BIOME_DAMAGE)) {
-            event.setAmount(event.getAmount() * 0.5f);
+            float multiplier = 0.5f;
+            if (event.getSource().getEntity() instanceof Enemy) {
+                multiplier *= 0.5f;
+            }
+            event.setAmount(event.getAmount() * multiplier);
         }
         if (target instanceof Player player) {
             InventoryState state = getInventoryState(player);

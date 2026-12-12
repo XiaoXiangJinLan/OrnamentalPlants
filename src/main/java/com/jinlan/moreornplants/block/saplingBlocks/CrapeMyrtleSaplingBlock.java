@@ -22,7 +22,7 @@ public class CrapeMyrtleSaplingBlock extends BushBlock implements BonemealableBl
 
     @Override
     @NotNull
-    protected MapCodec<? extends BushBlock> codec() {
+    protected MapCodec<? extends CrapeMyrtleSaplingBlock> codec() {
         return CODEC;
     }
 
