@@ -191,9 +191,9 @@ public class ModEvents {
                     entity.setHealth(entity.getHealth() + LONGEVITY_EXTRA_HEALTH);
                 }
                 MobEffectInstance currentEffect = entity.getEffect(MobEffects.REGENERATION);
-                if (currentEffect == null || currentEffect.getDuration() < 12200) {
+                if (currentEffect == null || currentEffect.getDuration() < 6200) {
                     entity.addEffect(new MobEffectInstance(
-                            MobEffects.REGENERATION, 12600, 4));
+                            MobEffects.REGENERATION, 6600, 4));
                 }
             }
         }

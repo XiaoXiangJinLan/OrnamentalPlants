@@ -155,6 +155,10 @@ public class QunfangPortalBlock extends HorizontalDirectionalBlock {
         BlockState belowState = level.getBlockState(below);
         BlockState atState    = level.getBlockState(pos);
         BlockState aboveState = level.getBlockState(pos.above());
+        if (atState.getBlock() instanceof QunfangPortalBlock
+                || aboveState.getBlock() instanceof QunfangPortalBlock) {
+            return false;
+        }
 
         boolean standable = belowState.isFaceSturdy(level, below, Direction.UP);
         boolean bodyFree  = atState.getCollisionShape(level, pos).isEmpty();
@@ -168,7 +172,7 @@ public class QunfangPortalBlock extends HorizontalDirectionalBlock {
     @Override
     public void animateTick(@NotNull BlockState state, @NotNull Level level,
                             @NotNull BlockPos pos, @NotNull RandomSource random) {
-        if (random.nextInt(100) == 0) {
+        if (random.nextInt(50) == 0) {
             level.playLocalSound(
                     pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5,
                     SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS,

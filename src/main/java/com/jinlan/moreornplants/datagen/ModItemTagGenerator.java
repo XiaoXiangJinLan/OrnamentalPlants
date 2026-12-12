@@ -83,7 +83,8 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 .add(ModItems.CAMPHOR_BOAT.get())
                 .add(ModItems.DOVE_TREE_BOAT.get())
                 .add(ModItems.CHINABERRY_BOAT.get())
-                .add(ModItems.DESERT_POPLAR_BOAT.get());
+                .add(ModItems.DESERT_POPLAR_BOAT.get())
+                .add(ModItems.CRAPE_MYRTLE_BOAT.get());
 
         this.tag(ItemTags.CHEST_BOATS)
                 .add(ModItems.RED_MEI_CHEST_BOAT.get())
@@ -102,7 +103,8 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 .add(ModItems.CAMPHOR_CHEST_BOAT.get())
                 .add(ModItems.DOVE_TREE_CHEST_BOAT.get())
                 .add(ModItems.CHINABERRY_CHEST_BOAT.get())
-                .add(ModItems.DESERT_POPLAR_CHEST_BOAT.get());
+                .add(ModItems.DESERT_POPLAR_CHEST_BOAT.get())
+                .add(ModItems.CRAPE_MYRTLE_CHEST_BOAT.get());
 
         this.copy(ModTags.Blocks.RED_MEI_LOGS, ModTags.Items.RED_MEI_LOGS);
         this.copy(ModTags.Blocks.WHITE_MEI_LOGS, ModTags.Items.WHITE_MEI_LOGS);

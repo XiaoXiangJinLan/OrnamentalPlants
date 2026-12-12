@@ -939,7 +939,7 @@
   "structure.more_orn_plants.mount_mei_tudi_temple": "Mount Mei Tudi Temple",
   "structure.more_orn_plants.xiangxue_pavilion": "Xiangxue Pavilion",
 
-  "advancement.moreornplants.root.title": "The Florilegium",
+  "advancement.moreornplants.root.title": "The Qunfang",
   "advancement.moreornplants.root.description": "Each bloom in its season, a perfect sight; Wrought by the hand of heaven and earth.",
   "advancement.moreornplants.the_leader_among_flower.title": "The Leader Among Flowers",
   "advancement.moreornplants.the_leader_among_flower.description": "She heralds spring, not rivals it; Smiles midst blooms when mountains are lit.",
@@ -1039,6 +1039,8 @@
   "advancement.moreornplants.cloud_chasing_moon.description": "Men have sorrow and joy; they part or meet again; \nThe moon is bright or dim and she may wax or wane. \nThere has been nothing perfect since the olden days. \nSo let us wish that man \n Will live long as he can! \nThough miles apart, we’ll share the beauty she displays.",
   "advancement.moreornplants.baihua_gift.title": "Gift of the Baihua Fairy",
   "advancement.moreornplants.baihua_gift.description": "Flowers that never fade through all seasons, and grass that stays evergreen year-round.",
+  "advancement.moreornplants.enter_qunfang.title": "Qunfang in the Scroll, All Blossoms as the Guide",
+  "advancement.moreornplants.enter_qunfang.description": "Enter the Qunfang dimension and explore this beautiful world.",
 
   "tooltip.more_orn_plants.qunfang_scroll.tooltip": "§7With a blossom as the key, step into the painted Qunfang realm.",
   "tooltip.more_orn_plants.crape_myrtle_log.tooltip": "§7Light-barked tree",
