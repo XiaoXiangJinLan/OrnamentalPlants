@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 138167335,
+    "separation": 12,
+    "spacing": 34
+  },
+  "structures": [
+    {
+      "structure": "ornamental_plants:xiangxue_pavilion",
+      "weight": 1
+    }
+  ]
+}

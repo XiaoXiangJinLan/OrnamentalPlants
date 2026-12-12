@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_azalea": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:azalea"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_beauty.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:charming_rhododendron"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_beauty.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_azalea"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_osmanthus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:osmanthus_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.fragrance_afar.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:golden_osmanthus_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.fragrance_afar.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_osmanthus"
+    ]
+  ],
+  "rewards": {
+    "experience": 9
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/soup_bite_2",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "soup": "ornamental_plants:block/lotus_seed_soup"
+  }
+}

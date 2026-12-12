@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 120,
+  "experience": 0.5,
+  "ingredient": [
+    {
+      "item": "ornamental_plants:golden_mei_sapling"
+    },
+    {
+      "item": "ornamental_plants:golden_mei_leaves"
+    },
+    {
+      "item": "ornamental_plants:golden_mei"
+    },
+    {
+      "item": "ornamental_plants:golden_crabapple_sapling"
+    },
+    {
+      "item": "ornamental_plants:golden_crabapple_leaves"
+    },
+    {
+      "item": "ornamental_plants:golden_crabapple"
+    },
+    {
+      "item": "ornamental_plants:golden_branchy_tamarisk"
+    }
+  ],
+  "result": {
+    "id": "minecraft:gold_nugget"
+  }
+}

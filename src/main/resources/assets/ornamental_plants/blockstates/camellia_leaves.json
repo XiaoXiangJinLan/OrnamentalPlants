@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": [ { "model": "ornamental_plants:block/camellia_leaves", "weight": 3 },
+      { "model": "ornamental_plants:block/camellia_leaves_0", "weight": 1 } ,
+      { "model": "ornamental_plants:block/camellia_leaves_1", "weight": 1 } ]
+  }
+}

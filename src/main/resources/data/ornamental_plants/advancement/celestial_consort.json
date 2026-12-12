@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_crabapple": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ornamental_plants:crabapple_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.celestial_consort.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:upright_crabapple_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.celestial_consort.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_crabapple"
+    ]
+  ],
+  "rewards": {
+    "experience": 8
+  },
+  "sends_telemetry_event": true
+}

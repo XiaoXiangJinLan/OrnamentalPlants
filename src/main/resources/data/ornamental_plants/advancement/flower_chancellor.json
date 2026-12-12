@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_herbaceous_peony": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:herbaceous_peony"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_chancellor.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:peony"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_chancellor.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_herbaceous_peony"
+    ]
+  ],
+  "rewards": {
+    "experience": 8
+  },
+  "sends_telemetry_event": true
+}

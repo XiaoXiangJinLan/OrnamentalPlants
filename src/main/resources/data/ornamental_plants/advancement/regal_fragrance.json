@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_cymbidium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:cymbidium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.regal_fragrance.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:spring_cymbidium"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.regal_fragrance.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_cymbidium"
+    ]
+  ],
+  "rewards": {
+    "experience": 9
+  },
+  "sends_telemetry_event": true
+}

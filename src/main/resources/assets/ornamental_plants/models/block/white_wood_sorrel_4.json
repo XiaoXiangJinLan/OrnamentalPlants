@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flowerbed_4",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "flowerbed": "ornamental_plants:block/white_wood_sorrel",
+    "stem": "ornamental_plants:block/spring_petals_stem"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_camphor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:camphor_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.sacred_timber.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:camphor_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.sacred_timber.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_camphor"
+    ]
+  ],
+  "rewards": {
+    "experience": 8
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,39 @@
+{
+  "parent": "ornamental_plants:wuling_vista",
+  "criteria": {
+    "found_peach_hermitage": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ornamental_plants:peach_blossom_hermitage"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.peach_blossom_hermitage.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:white_peach_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.peach_blossom_hermitage.title"
+    }
+  },
+  "requirements": [
+    [
+      "found_peach_hermitage"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

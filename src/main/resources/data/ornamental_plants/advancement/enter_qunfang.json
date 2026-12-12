@@ -1,0 +1,34 @@
+{
+  "parent": "ornamental_plants:flower_king",
+  "criteria": {
+    "enter_qunfang": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "ornamental_plants:the_qunfang"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "ornamental_plants:qunfang_scroll"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.enter_qunfang.title"
+    },
+    "description": {
+      "translate": "advancement.ornamentalplants.enter_qunfang.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "enter_qunfang"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

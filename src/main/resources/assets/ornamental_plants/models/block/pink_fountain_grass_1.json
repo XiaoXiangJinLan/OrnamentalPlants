@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/grass",
+  "textures": {
+    "grass": "ornamental_plants:block/pink_fountain_grass_1"
+  },
+  "render_type": "cutout"
+}

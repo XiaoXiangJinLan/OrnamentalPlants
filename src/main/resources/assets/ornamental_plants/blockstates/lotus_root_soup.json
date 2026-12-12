@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "ornamental_plants:block/lotus_root_soup",
+      "y": 90
+    },
+    "bites=1": {
+      "model": "ornamental_plants:block/lotus_root_soup_1",
+      "y": 90
+    },
+    "bites=2": {
+      "model": "ornamental_plants:block/lotus_root_soup_2",
+      "y": 90
+    }
+  }
+}

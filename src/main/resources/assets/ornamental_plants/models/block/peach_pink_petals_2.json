@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flowerbed_2",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "flowerbed": "ornamental_plants:block/peach_pink_petals",
+    "stem": "ornamental_plants:block/peach_pink_petals_stem"
+  }
+}

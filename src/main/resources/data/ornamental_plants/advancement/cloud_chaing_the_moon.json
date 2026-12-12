@@ -1,0 +1,804 @@
+{
+  "parent": "ornamental_plants:flowers_and_moon",
+  "criteria": {
+    "visit_red_mei_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:red_mei_forest"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_fragrant_snow_sea": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:fragrant_snow_sea"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_snow_greets_spring": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:snow_greets_spring"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_colored_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:colored_forest"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_wutong_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:wutong_forest"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_camellia_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:camellia_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_red_camellia_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:red_camellia_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_pink_camellia_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:pink_camellia_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_peony_sea": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:peony_sea"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_peony_meadows": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:peony_meadows"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_furong_guo": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:furong_guo"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_crops_green": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:crops_green"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_the_land_of_abundance": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:the_land_of_abundance"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_pink_land": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:pink_land"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_purple_land": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:purple_land"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_white_land": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:white_land"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_yellow_land": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:yellow_land"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_chinese_rose_fields": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:chinese_rose_fields"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_crape_myrtle_garden": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:crape_myrtle_garden"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_dongli_scenery": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:dongli_scenery"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_spring_river": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:spring_river"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_lotus_river": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:lotus_river"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_autumn_river": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:autumn_river"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_azalea_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:azalea_forest"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_ten_mile_gallery": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:ten_mile_gallery"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_red_highlands": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:red_highlands"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_the_peach_blossom_spring": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:the_peach_blossom_spring"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_flowers_grove": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:flowers_grove"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_flowers_fields": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:flowers_fields"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_crabapple_grove": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:crabapple_grove"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_chinaberry_woods": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:chinaberry_woods"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_sweetgum_woods": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:sweetgum_woods"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_snow_woods": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:snow_woods"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_purple_cloud": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:purple_cloud"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_penglai": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:penglai"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_yunmeng_marsh": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:yunmeng_marsh"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_mount_mei": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:mount_mei"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_the_apricot_spring_plateau": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:the_apricot_spring_plateau"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_wisteria_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:wisteria_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_white_wisteria_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:white_wisteria_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_blue_wisteria_valley": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:blue_wisteria_valley"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    },
+    "visit_longevity_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:longevity_forest"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "ornamental_plants:flowers_and_moon"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.cloud_chasing_moon.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:zhuiyue_sword"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.cloud_chasing_moon.title"
+    }
+  },
+  "requirements": [
+    [
+      "visit_red_mei_forest"
+    ],
+    [
+      "visit_fragrant_snow_sea"
+    ],
+    [
+      "visit_snow_greets_spring"
+    ],
+    [
+      "visit_colored_forest",
+      "visit_wutong_forest"
+    ],
+    [
+      "visit_camellia_valley",
+      "visit_red_camellia_valley",
+      "visit_pink_camellia_valley"
+    ],
+    [
+      "visit_peony_sea",
+      "visit_peony_meadows"
+    ],
+    [
+      "visit_furong_guo"
+    ],
+    [
+      "visit_crops_green"
+    ],
+    [
+      "visit_the_land_of_abundance"
+    ],
+    [
+      "visit_pink_land",
+      "visit_purple_land",
+      "visit_white_land",
+      "visit_yellow_land"
+    ],
+    [
+      "visit_chinese_rose_fields"
+    ],
+    [
+      "visit_crape_myrtle_garden"
+    ],
+    [
+      "visit_dongli_scenery"
+    ],
+    [
+      "visit_spring_river"
+    ],
+    [
+      "visit_lotus_river"
+    ],
+    [
+      "visit_autumn_river"
+    ],
+    [
+      "visit_azalea_forest"
+    ],
+    [
+      "visit_ten_mile_gallery"
+    ],
+    [
+      "visit_red_highlands"
+    ],
+    [
+      "visit_the_peach_blossom_spring"
+    ],
+    [
+      "visit_flowers_grove",
+      "visit_flowers_fields"
+    ],
+    [
+      "visit_crabapple_grove"
+    ],
+    [
+      "visit_chinaberry_woods"
+    ],
+    [
+      "visit_sweetgum_woods"
+    ],
+    [
+      "visit_snow_woods"
+    ],
+    [
+      "visit_purple_cloud"
+    ],
+    [
+      "visit_penglai"
+    ],
+    [
+      "visit_yunmeng_marsh"
+    ],
+    [
+      "visit_mount_mei"
+    ],
+    [
+      "visit_the_apricot_spring_plateau"
+    ],
+    [
+      "visit_wisteria_valley",
+      "visit_white_wisteria_valley",
+      "visit_blue_wisteria_valley"
+    ],
+    [
+      "visit_longevity_forest"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "ornamental_plants:advancement/zhuiyue_sword",
+      "ornamental_plants:advancement/caiyun_sword"
+    ]
+  },
+  "sends_telemetry_event": true
+}

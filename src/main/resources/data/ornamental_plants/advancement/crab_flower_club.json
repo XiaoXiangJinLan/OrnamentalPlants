@@ -1,0 +1,44 @@
+{
+  "parent": "ornamental_plants:celestial_consort",
+  "criteria": {
+    "found_huashen_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ornamental_plants:huashen_tower"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.crab_flower_club.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:white_crabapple_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.crab_flower_club.title"
+    }
+  },
+  "requirements": [
+    [
+      "found_huashen_tower"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "ornamental_plants:advancement/golden_crabapple_sapling"
+    ]
+  },
+  "sends_telemetry_event": true
+}

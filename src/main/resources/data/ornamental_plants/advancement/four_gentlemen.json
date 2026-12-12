@@ -1,0 +1,75 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_bamboo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:bamboo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_chrysanthemum": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:chrysanthemum"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_mei": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:mei_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_cymbidium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:cymbidium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.four_gentlemen.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:bamboo"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.four_gentlemen.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_mei"
+    ],
+    [
+      "get_cymbidium"
+    ],
+    [
+      "get_bamboo"
+    ],
+    [
+      "get_chrysanthemum"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": true
+}

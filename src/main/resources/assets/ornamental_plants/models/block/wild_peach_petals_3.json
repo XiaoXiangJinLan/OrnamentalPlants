@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/leaf_pile_3",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "leaf": "ornamental_plants:block/wild_peach_petals"
+  }
+}

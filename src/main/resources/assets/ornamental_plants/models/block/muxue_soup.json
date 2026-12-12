@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/soup",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "soup": "ornamental_plants:block/muxue_soup"
+  }
+}

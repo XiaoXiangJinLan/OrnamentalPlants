@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=east": [ {"model": "ornamental_plants:block/sweetgum_leaf_0", "y": 90, "weight": 3 },
+      {"model": "ornamental_plants:block/sweetgum_leaf_0_1", "y": 90, "weight": 1 } ],
+    "facing=north": [ {"model": "ornamental_plants:block/sweetgum_leaf_0", "weight": 3 },
+      {"model": "ornamental_plants:block/sweetgum_leaf_0_1", "weight": 1 } ],
+    "facing=south": [ {"model": "ornamental_plants:block/sweetgum_leaf_0", "y": 180, "weight": 3 },
+      {"model": "ornamental_plants:block/sweetgum_leaf_0_1", "y": 180, "weight": 1 } ],
+    "facing=west": [ {"model": "ornamental_plants:block/sweetgum_leaf_0", "y": 270, "weight": 3 },
+      {"model": "ornamental_plants:block/sweetgum_leaf_0_1", "y": 270, "weight": 1 } ]
+  }
+}

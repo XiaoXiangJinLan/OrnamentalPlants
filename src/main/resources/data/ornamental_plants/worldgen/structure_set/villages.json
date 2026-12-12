@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10387312,
+    "separation": 8,
+    "spacing": 34
+  },
+  "structures": [
+    {
+      "structure": "ornamental_plants:village_apricot",
+      "weight": 1
+    },
+    {
+      "structure": "ornamental_plants:village_peach",
+      "weight": 1
+    }
+  ]
+}

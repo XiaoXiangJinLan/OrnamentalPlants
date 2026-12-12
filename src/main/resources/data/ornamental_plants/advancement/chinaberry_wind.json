@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_chinaberry": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:chinaberry_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.chinaberry_wind.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:chinaberry_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.chinaberry_wind.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_chinaberry"
+    ]
+  ],
+  "rewards": {
+    "experience": 4
+  },
+  "sends_telemetry_event": true
+}

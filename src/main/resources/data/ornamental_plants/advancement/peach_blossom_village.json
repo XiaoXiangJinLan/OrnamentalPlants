@@ -1,0 +1,45 @@
+{
+  "parent": "ornamental_plants:wuling_vista",
+  "criteria": {
+    "found_peach_village": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ornamental_plants:village_peach"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.peach_blossom_village.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:wild_peach_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.peach_blossom_village.title"
+    }
+  },
+  "requirements": [
+    [
+      "found_peach_village"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "ornamental_plants:advancement/peach"
+    ],
+    "experience": 10
+  },
+  "sends_telemetry_event": true
+}

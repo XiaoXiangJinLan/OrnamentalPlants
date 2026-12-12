@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "ornamental_plants:block/muxue_grass_block_top",
+    "side": "ornamental_plants:block/muxue_grass_block_side"
+  }
+}

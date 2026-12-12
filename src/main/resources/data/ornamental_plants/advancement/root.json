@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "get_florilegium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ornamental_plants:plant_in_florilegium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "background": "ornamental_plants:textures/gui/advancement/florilegium.png",
+    "description": {
+      "translate": "advancement.ornamentalplants.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:two_qiao_peony"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_florilegium"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

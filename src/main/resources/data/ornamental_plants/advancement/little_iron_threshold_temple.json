@@ -1,0 +1,39 @@
+{
+  "parent": "ornamental_plants:the_leader_among_flower",
+  "criteria": {
+    "found_iron_threshold_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ornamental_plants:little_iron_threshold_temple"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.little_iron_threshold_temple.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:red_weeping_mei_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.little_iron_threshold_temple.title"
+    }
+  },
+  "requirements": [
+    [
+      "found_iron_threshold_temple"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

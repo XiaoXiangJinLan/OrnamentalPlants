@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "ornamental_plants:block/muxue_soup"
+    },
+    "bites=1": {
+      "model": "ornamental_plants:block/muxue_soup_1"
+    },
+    "bites=2": {
+      "model": "ornamental_plants:block/muxue_soup_2"
+    }
+  }
+}

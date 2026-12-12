@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_ginkgo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ginkgo_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.grand_monarch.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:golden_ginkgo_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.grand_monarch.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_ginkgo"
+    ]
+  ],
+  "rewards": {
+    "experience": 9
+  },
+  "sends_telemetry_event": true
+}

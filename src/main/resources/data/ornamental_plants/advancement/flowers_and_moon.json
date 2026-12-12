@@ -1,0 +1,42 @@
+{
+  "parent": "ornamental_plants:flower_king",
+  "criteria": {
+    "visit_flowers_biome_at_night": {
+      "trigger": "ornamental_plants:flowers_and_moon",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "#ornamental_plants:flowers_and_moon"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.flowers_and_moon.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:yao_huang_peony"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flowers_and_moon.title"
+    }
+  },
+  "requirements": [
+    [
+      "visit_flowers_biome_at_night"
+    ]
+  ],
+  "rewards": {
+    "experience": 520
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_tree_peony": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:peony"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_king.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:zhao_pink_peony"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_king.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_tree_peony"
+    ]
+  ],
+  "rewards": {
+    "experience": 10
+  },
+  "sends_telemetry_event": true
+}

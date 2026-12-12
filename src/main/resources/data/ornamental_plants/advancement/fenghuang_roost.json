@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_chinese_parasol": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:chinese_parasol_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.fenghuang_roost.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:yellow_chinese_parasol_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.fenghuang_roost.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_chinese_parasol"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

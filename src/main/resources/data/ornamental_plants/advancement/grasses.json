@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_grasses": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ornamental_grass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.grasses.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:fountain_grass"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.grasses.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_grasses"
+    ]
+  ],
+  "rewards": {
+    "experience": 4
+  },
+  "sends_telemetry_event": true
+}

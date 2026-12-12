@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_sweetgum": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:sweetgum_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.riverside_beacon.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:sweetgum_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.riverside_beacon.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_sweetgum"
+    ]
+  ],
+  "rewards": {
+    "experience": 4
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_pear": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:pear_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.pear_in_rain.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:pear_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.pear_in_rain.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_pear"
+    ]
+  ],
+  "rewards": {
+    "experience": 4
+  },
+  "sends_telemetry_event": true
+}

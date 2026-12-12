@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "half=lower": [
+      { "model": "ornamental_plants:block/chinese_rose_bottom", "weight": 1 },
+      { "model": "ornamental_plants:block/chinese_rose_bottom_2", "weight": 5 },
+      { "model": "ornamental_plants:block/chinese_rose_bottom_3", "weight": 4 }
+    ],
+    "half=upper": [
+      { "model": "ornamental_plants:block/chinese_rose_top", "weight": 1 },
+      { "model": "ornamental_plants:block/chinese_rose_top_2", "weight": 5 },
+      { "model": "ornamental_plants:block/chinese_rose_top_3", "weight": 4 }
+    ]
+  }
+}

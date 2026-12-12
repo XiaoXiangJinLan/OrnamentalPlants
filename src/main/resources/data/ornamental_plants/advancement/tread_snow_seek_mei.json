@@ -1,0 +1,102 @@
+{
+  "parent": "ornamental_plants:fragrant_snow_sea",
+  "criteria": {
+    "visit_red_mei_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:red_mei_forest"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "visit_fragrant_snow_sea": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:fragrant_snow_sea"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "visit_mount_mei": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:mount_mei"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "visit_snow_greets_spring": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:snow_greets_spring"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.tread_snow_seek_mei.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:versicolor_mei_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.tread_snow_seek_mei.title"
+    }
+  },
+  "requirements": [
+    [
+      "visit_red_mei_forest"
+    ],
+    [
+      "visit_fragrant_snow_sea"
+    ],
+    [
+      "visit_mount_mei"
+    ],
+    [
+      "visit_snow_greets_spring"
+    ]
+  ],
+  "rewards": {
+    "experience": 54,
+    "loot": [
+      "ornamental_plants:advancement/golden_mei_sapling"
+    ]
+  },
+  "sends_telemetry_event": true
+}

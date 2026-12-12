@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_wintersweet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:wintersweet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.the_winter_guest.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:wintersweet"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.the_winter_guest.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_wintersweet"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

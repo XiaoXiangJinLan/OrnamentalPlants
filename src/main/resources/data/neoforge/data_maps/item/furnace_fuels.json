@@ -1,0 +1,46 @@
+{
+  "values": {
+    "ornamental_plants:golden_miscanthus": {
+      "burn_time": 3600
+    },
+    "ornamental_plants:ornamental_peach_petals": {
+      "burn_time": 100
+    },
+    "ornamental_plants:wild_peach_petals": {
+      "burn_time": 100
+    },
+    "ornamental_plants:chinese_parasol_leaf_0": {
+      "burn_time": 120
+    },
+    "ornamental_plants:chinese_parasol_leaf_1": {
+      "burn_time": 120
+    },
+    "ornamental_plants:sweetgum_leaf_0": {
+      "burn_time": 100
+    },
+    "ornamental_plants:sweetgum_leaf_1": {
+      "burn_time": 100
+    },
+    "ornamental_plants:ginkgo_leaf": {
+      "burn_time": 100
+    },
+    "ornamental_plants:bamboo_stick": {
+      "burn_time": 200
+    },
+    "ornamental_plants:mottled_bamboo": {
+      "burn_time": 50
+    },
+    "ornamental_plants:black_bamboo": {
+      "burn_time": 50
+    },
+    "ornamental_plants:peach_wooden_sword": {
+      "burn_time": 200
+    },
+    "ornamental_plants:camphor_wooden_sword": {
+      "burn_time": 200
+    },
+    "ornamental_plants:chinese_parasol_wooden_sword": {
+      "burn_time": 200
+    }
+  }
+}

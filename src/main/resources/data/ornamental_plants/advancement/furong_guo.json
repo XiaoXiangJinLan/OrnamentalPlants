@@ -1,0 +1,42 @@
+{
+  "parent": "ornamental_plants:the_frost_defiant",
+  "criteria": {
+    "visit_furong_guo": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "ornamental_plants:furong_guo"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.ornamentalplants.furong_guo.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:mottled_bamboo"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.furong_guo.title"
+    }
+  },
+  "requirements": [
+    [
+      "visit_furong_guo"
+    ]
+  ],
+  "rewards": {
+    "experience": 10
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_apricot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:apricot_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_scholar.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:pink_apricot_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_scholar.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_apricot"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

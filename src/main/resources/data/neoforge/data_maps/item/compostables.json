@@ -1,0 +1,706 @@
+{
+  "values": {
+    "ornamental_plants:red_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:red_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_calyx_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_calyx_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:double_pink_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:double_pink_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:double_white_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:double_white_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:flavescens_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:flavescens_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:versicolor_mei_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:versicolor_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:red_weeping_mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_weeping_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_weeping_mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_weeping_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_weeping_mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:green_weeping_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_weeping_mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_weeping_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:versicolor_weeping_mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:versicolor_weeping_mei_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:upright_crabapple_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_crabapple_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:weeping_crabapple_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:upright_crabapple_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_crabapple_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:weeping_crabapple_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:weeping_crabapple": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_apricot_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_apricot_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_apricot_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_apricot_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:ornamental_peach_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:wild_peach_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_peach_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:ornamental_peach_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:wild_peach_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_peach_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pear_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pear_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:taiwan_cherry_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:taiwan_cherry_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:flowering_purple_leaf_plum_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:purple_leaf_plum_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:flowering_purple_leaf_plum_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:purple_leaf_plum_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:golden_osmanthus_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:orange_osmanthus_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_osmanthus_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:golden_osmanthus_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:orange_osmanthus_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_osmanthus_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:golden_ginkgo_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_ginkgo_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:golden_ginkgo_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_ginkgo_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:yellow_chinese_parasol_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_chinese_parasol_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:yellow_chinese_parasol_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:green_chinese_parasol_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:sweetgum_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:sweetgum_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:camphor_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:new_camphor_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:camphor_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:dove_tree_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:dove_tree_blossom_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:dove_tree_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chinaberry_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chinaberry_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:desert_poplar_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:desert_poplar_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:crape_myrtle_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:red_crape_myrtle_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_crape_myrtle_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_crape_myrtle_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:crape_myrtle_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:red_crape_myrtle_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_crape_myrtle_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_crape_myrtle_sapling": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:xihu_liuyue": {
+      "chance": 0.65
+    },
+    "ornamental_plants:gold_backed_scarlet_mum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:black_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:green_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:violet_pink_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_pink_chrysanthemum": {
+      "chance": 0.65
+    },
+    "ornamental_plants:spring_cymbidium": {
+      "chance": 0.65
+    },
+    "ornamental_plants:summer_cymbidium": {
+      "chance": 0.65
+    },
+    "ornamental_plants:autumn_cymbidium": {
+      "chance": 0.65
+    },
+    "ornamental_plants:winter_cymbidium": {
+      "chance": 0.65
+    },
+    "ornamental_plants:peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_pink_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:violet_pink_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_red_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:ink_red_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:vermilion_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_purple_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:ink_purple_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:violet_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:yellow_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_yellow_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:ochre_yellow_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:golden_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:ink_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:blue_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:green_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:colorful_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:light_colorful_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:ink_colorful_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_white_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_white_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:yellow_white_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_white_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:wu_hua_long_yu_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:mauve_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:yao_huang_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:wei_zi_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:zhao_pink_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:dou_green_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:luoyang_red_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:two_qiao_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:versicolor_peony": {
+      "chance": 0.65
+    },
+    "ornamental_plants:chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:yellow_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_pink_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_yellow_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_white_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_white_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:yellow_white_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_white_chinese_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:crape_myrtle": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_crape_myrtle": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_crape_myrtle": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_crape_myrtle": {
+      "chance": 0.65
+    },
+    "ornamental_plants:chinese_wisteria": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_chinese_wisteria": {
+      "chance": 0.65
+    },
+    "ornamental_plants:blue_chinese_wisteria": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_chinese_wisteria": {
+      "chance": 0.65
+    },
+    "ornamental_plants:nanjing_wisteria": {
+      "chance": 0.65
+    },
+    "ornamental_plants:cotton_rose": {
+      "chance": 0.65
+    },
+    "ornamental_plants:camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:versicolor_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:tall_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:tall_white_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:tall_pink_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:tall_versicolor_camellia": {
+      "chance": 0.65
+    },
+    "ornamental_plants:camellia_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_camellia_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_camellia_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:versicolor_camellia_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:red_azalea": {
+      "chance": 0.65
+    },
+    "ornamental_plants:maying_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:dewdrop_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:charming_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:great_white_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_rhododendron": {
+      "chance": 0.65
+    },
+    "ornamental_plants:chinese_azalea": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_azalea_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:maying_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:dewdrop_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:charming_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:great_white_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:purple_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_rhododendron_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chinese_azalea_leaves": {
+      "chance": 0.3
+    },
+    "ornamental_plants:wintersweet": {
+      "chance": 0.65
+    },
+    "ornamental_plants:chinese_narcissus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:golden_chinese_narcissus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:hollyhock": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_hollyhock": {
+      "chance": 0.65
+    },
+    "ornamental_plants:orange_hollyhock": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_hollyhock": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_moth_orchid": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_moth_orchid": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_moth_orchid": {
+      "chance": 0.65
+    },
+    "ornamental_plants:golden_moth_orchid": {
+      "chance": 0.65
+    },
+    "ornamental_plants:miscanthus": {
+      "chance": 0.85
+    },
+    "ornamental_plants:golden_miscanthus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:fountain_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:purple_fountain_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:pink_fountain_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_fountain_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:peach_pink_petals": {
+      "chance": 0.3
+    },
+    "ornamental_plants:fragrant_snow_petals": {
+      "chance": 0.3
+    },
+    "ornamental_plants:spring_petals": {
+      "chance": 0.3
+    },
+    "ornamental_plants:wood_sorrel": {
+      "chance": 0.3
+    },
+    "ornamental_plants:pink_wood_sorrel": {
+      "chance": 0.3
+    },
+    "ornamental_plants:white_wood_sorrel": {
+      "chance": 0.3
+    },
+    "ornamental_plants:orange_wood_sorrel": {
+      "chance": 0.3
+    },
+    "ornamental_plants:ornamental_peach_petals": {
+      "chance": 0.3
+    },
+    "ornamental_plants:wild_peach_petals": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chinese_parasol_leaf_0": {
+      "chance": 0.3
+    },
+    "ornamental_plants:chinese_parasol_leaf_1": {
+      "chance": 0.3
+    },
+    "ornamental_plants:sweetgum_leaf_0": {
+      "chance": 0.3
+    },
+    "ornamental_plants:sweetgum_leaf_1": {
+      "chance": 0.3
+    },
+    "ornamental_plants:ginkgo_leaf": {
+      "chance": 0.3
+    },
+    "ornamental_plants:lotus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:white_lotus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:red_lotus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:black_lotus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:green_lotus": {
+      "chance": 0.65
+    },
+    "ornamental_plants:lotus_leaf": {
+      "chance": 0.65
+    },
+    "ornamental_plants:hardy_banana": {
+      "chance": 0.65
+    },
+    "ornamental_plants:branchy_tamarisk": {
+      "chance": 0.65
+    },
+    "ornamental_plants:crabapple": {
+      "chance": 0.65
+    },
+    "ornamental_plants:mei": {
+      "chance": 0.65
+    },
+    "ornamental_plants:peeled_bamboo_shoots": {
+      "chance": 0.65
+    },
+    "ornamental_plants:lotus_root": {
+      "chance": 0.65
+    },
+    "ornamental_plants:lotus_seed": {
+      "chance": 0.3
+    },
+    "ornamental_plants:lotus_seed_pod": {
+      "chance": 0.5
+    },
+    "ornamental_plants:bamboo_stick": {
+      "chance": 0.3
+    },
+    "ornamental_plants:muxue_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:tall_muxue_grass": {
+      "chance": 0.65
+    },
+    "ornamental_plants:muxue_grass_bale": {
+      "chance": 0.85
+    },
+    "ornamental_plants:muxue_grass_block": {
+      "chance": 0.95
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_cottonrose": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:cotton_rose"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.the_frost_defiant.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:cotton_rose"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.the_frost_defiant.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_cottonrose"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

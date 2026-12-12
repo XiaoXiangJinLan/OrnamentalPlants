@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_lilac": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lilac"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_melancholy.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:lilac"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_melancholy.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_lilac"
+    ]
+  ],
+  "rewards": {
+    "experience": 2
+  },
+  "sends_telemetry_event": true
+}

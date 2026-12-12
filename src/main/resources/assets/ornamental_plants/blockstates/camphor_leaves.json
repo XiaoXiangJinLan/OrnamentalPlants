@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [ { "model": "ornamental_plants:block/camphor_leaves", "weight": 25 },
+      { "model": "ornamental_plants:block/camphor_leaves_0", "weight": 7 },
+      { "model": "ornamental_plants:block/camphor_leaves_1", "weight": 7 },
+      { "model": "ornamental_plants:block/camphor_leaves_2", "weight": 5 },
+      { "model": "ornamental_plants:block/camphor_leaves_3", "weight": 3 },
+      { "model": "ornamental_plants:block/camphor_leaves_4", "weight": 3 }]
+  }
+}

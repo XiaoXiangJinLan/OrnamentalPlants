@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_rose_bush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:rose_bush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_gallant.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:rose_bush"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_gallant.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_rose_bush"
+    ]
+  ],
+  "rewards": {
+    "experience": 2
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0,hanging=true,pink=true": {
+      "model": "ornamental_plants:block/mei_age_0_pink"
+    },
+    "age=0,hanging=true,pink=false": {
+      "model": "ornamental_plants:block/mei_age_0"
+    },
+    "age=1,hanging=true": {
+      "model": "ornamental_plants:block/mei_age_1"
+    },
+    "hanging=false": {
+      "model": "ornamental_plants:block/mei_standing"
+    }
+  }
+}

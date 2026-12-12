@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_dove_tree": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:dove_tree_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.dove_tree.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:dove_tree_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.dove_tree.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_dove_tree"
+    ]
+  ],
+  "rewards": {
+    "experience": 2
+  },
+  "sends_telemetry_event": true
+}

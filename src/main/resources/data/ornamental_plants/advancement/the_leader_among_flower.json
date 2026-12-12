@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_mei": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ornamental_plants:mei_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.the_leader_among_flower.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:double_pink_mei_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.the_leader_among_flower.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_mei"
+    ]
+  ],
+  "rewards": {
+    "experience": 11
+  },
+  "sends_telemetry_event": true
+}

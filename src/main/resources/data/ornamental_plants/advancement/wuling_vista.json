@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_peach": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:peach_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.wuling_vista.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:ornamental_peach_sapling"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.wuling_vista.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_peach"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

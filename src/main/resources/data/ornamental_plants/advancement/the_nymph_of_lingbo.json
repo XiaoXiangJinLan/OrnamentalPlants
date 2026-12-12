@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_narcissus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:narcissus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.the_nymph_of_lingbo.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:chinese_narcissus"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.the_nymph_of_lingbo.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_narcissus"
+    ]
+  ],
+  "rewards": {
+    "experience": 6
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "ornamental_plants:root",
+  "criteria": {
+    "get_chinese_rose": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:chinese_rose"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.ornamentalplants.flower_queen.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "ornamental_plants:chinese_rose"
+    },
+    "title": {
+      "translate": "advancement.ornamentalplants.flower_queen.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_chinese_rose"
+    ]
+  ],
+  "rewards": {
+    "experience": 8
+  },
+  "sends_telemetry_event": true
+}

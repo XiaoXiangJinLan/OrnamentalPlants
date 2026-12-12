@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "ornamental_plants:block/pink_camellia_leaves_1"
+  }
+}

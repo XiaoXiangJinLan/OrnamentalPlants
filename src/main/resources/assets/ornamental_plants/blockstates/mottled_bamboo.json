@@ -1,0 +1,58 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "ornamental_plants:block/mottled_bamboo1_age0"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo2_age0"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo3_age0"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo4_age0"
+        }
+      ],
+      "when": {
+        "age": "0"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "ornamental_plants:block/mottled_bamboo1_age1"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo2_age1"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo3_age1"
+        },
+        {
+          "model": "ornamental_plants:block/mottled_bamboo4_age1"
+        }
+      ],
+      "when": {
+        "age": "1"
+      }
+    },
+    {
+      "apply": {
+        "model": "ornamental_plants:block/mottled_bamboo_small_leaves"
+      },
+      "when": {
+        "leaves": "small"
+      }
+    },
+    {
+      "apply": {
+        "model": "ornamental_plants:block/mottled_bamboo_large_leaves"
+      },
+      "when": {
+        "leaves": "large"
+      }
+    }
+  ]
+}

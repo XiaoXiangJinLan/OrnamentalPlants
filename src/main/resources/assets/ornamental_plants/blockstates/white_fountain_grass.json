@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+      { "model": "ornamental_plants:block/white_fountain_grass", "weight": 2 },
+      { "model": "ornamental_plants:block/white_fountain_grass_1", "weight": 3 }
+    ]
+  }
+}

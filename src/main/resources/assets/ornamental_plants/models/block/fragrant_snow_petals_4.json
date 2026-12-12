@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flowerbed_4",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "flowerbed": "ornamental_plants:block/fragrant_snow_petals",
+    "stem": "ornamental_plants:block/fragrant_snow_petals_stem"
+  }
+}
