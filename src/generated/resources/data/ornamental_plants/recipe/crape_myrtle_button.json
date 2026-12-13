@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "ornamental_plants:crape_myrtle_planks"
+  ],
+  "result": {
+    "id": "ornamental_plants:crape_myrtle_button"
+  }
+}

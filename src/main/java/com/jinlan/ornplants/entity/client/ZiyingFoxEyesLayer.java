@@ -10,10 +10,7 @@ import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.context.ContextKey;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.api.distmarker.OnlyIn;
 
-@OnlyIn(Dist.CLIENT)
 public class ZiyingFoxEyesLayer extends RenderLayer<ZiyingFoxRenderState, FoxModel> {
     public static final ContextKey<Identifier> ZIYING_FOX_EYES_TEXTURE = new ContextKey<>(
             Identifier.fromNamespaceAndPath(OrnPlants.MODID, "ziying_fox_eyes_texture"));

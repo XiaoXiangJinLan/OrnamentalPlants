@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:lotus_seed",
+    "ornamental_plants:lotus_seed",
+    "ornamental_plants:lotus_seed",
+    "ornamental_plants:lotus_seed",
+    "ornamental_plants:lotus_seed",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "ornamental_plants:lotus_seed_soup"
+  }
+}

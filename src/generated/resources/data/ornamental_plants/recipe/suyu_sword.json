@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "ornamental_plants:suyu_bead",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "/"
+  ],
+  "result": {
+    "id": "ornamental_plants:suyu_sword"
+  }
+}

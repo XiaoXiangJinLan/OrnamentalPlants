@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "black_dye",
+  "ingredients": [
+    "#ornamental_plants:black_dye"
+  ],
+  "result": {
+    "id": "minecraft:black_dye"
+  }
+}

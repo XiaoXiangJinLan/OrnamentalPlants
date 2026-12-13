@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "blue_dye",
+  "ingredients": [
+    "#ornamental_plants:blue_dye"
+  ],
+  "result": {
+    "id": "minecraft:blue_dye"
+  }
+}

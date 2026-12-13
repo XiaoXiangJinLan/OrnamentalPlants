@@ -13,10 +13,7 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.state.HoldingEntityRenderState;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.LightLayer;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.api.distmarker.OnlyIn;
 
-@OnlyIn(Dist.CLIENT)
 public class ZiyingFoxRenderer extends AgeableMobRenderer<ZiyingFox, ZiyingFoxRenderState, FoxModel> {
     private static final Identifier ZIYING_FOX_TEXTURE = tex("ziying_fox");
     private static final Identifier ZIYING_FOX_SLEEP_TEXTURE = tex("ziying_fox_sleep");

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_double_white_mei_sapling": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:double_white_mei_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ornamental_plants:white_weeping_mei_sapling"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_double_white_mei_sapling"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ornamental_plants:white_weeping_mei_sapling"
+    ]
+  }
+}

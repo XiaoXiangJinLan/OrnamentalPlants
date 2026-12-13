@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:crabapple",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "age": "1",
+            "hanging": "true"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ornamental_plants:crabapple"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:crabapple",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "hanging": "false"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ornamental_plants:crabapple"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "ornamental_plants:blocks/crabapple"
+}

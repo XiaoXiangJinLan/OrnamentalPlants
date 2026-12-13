@@ -1,0 +1,65 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ornamental_peach_sapling": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:ornamental_peach_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ornamental_plants:immortal_peach_sapling"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_peach_sapling": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:white_peach_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wild_peach_sapling": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:wild_peach_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ziyu_yuanyang_bead": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:ziyu_yuanyang_bead"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ornamental_peach_sapling",
+      "has_wild_peach_sapling",
+      "has_white_peach_sapling",
+      "has_ziyu_yuanyang_bead"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ornamental_plants:immortal_peach_sapling"
+    ]
+  }
+}

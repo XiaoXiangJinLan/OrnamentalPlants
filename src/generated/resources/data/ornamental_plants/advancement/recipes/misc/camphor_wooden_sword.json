@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_camphor_logs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#ornamental_plants:camphor_logs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ornamental_plants:camphor_wooden_sword"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_camphor_logs"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ornamental_plants:camphor_wooden_sword"
+    ]
+  }
+}

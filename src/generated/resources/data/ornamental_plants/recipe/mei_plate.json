@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:mei",
+    "ornamental_plants:mei",
+    "ornamental_plants:mei",
+    "ornamental_plants:mei"
+  ],
+  "result": {
+    "id": "ornamental_plants:mei_plate"
+  }
+}

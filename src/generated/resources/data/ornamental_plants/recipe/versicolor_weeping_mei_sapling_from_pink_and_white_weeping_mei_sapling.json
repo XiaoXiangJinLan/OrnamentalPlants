@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:pink_weeping_mei_sapling",
+    "ornamental_plants:white_weeping_mei_sapling"
+  ],
+  "result": {
+    "id": "ornamental_plants:versicolor_weeping_mei_sapling"
+  }
+}

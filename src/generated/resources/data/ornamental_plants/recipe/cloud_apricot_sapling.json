@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "ornamental_plants:ziyu_yuanyang_bead",
+    "P": "ornamental_plants:pink_apricot_sapling",
+    "W": "ornamental_plants:white_apricot_sapling"
+  },
+  "pattern": [
+    " P ",
+    "PCW",
+    " W "
+  ],
+  "result": {
+    "id": "ornamental_plants:cloud_apricot_sapling"
+  }
+}

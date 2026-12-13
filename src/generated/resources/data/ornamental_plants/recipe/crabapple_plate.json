@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:crabapple",
+    "ornamental_plants:crabapple",
+    "ornamental_plants:crabapple"
+  ],
+  "result": {
+    "id": "ornamental_plants:crabapple_plate"
+  }
+}

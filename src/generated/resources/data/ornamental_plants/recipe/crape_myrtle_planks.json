@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#ornamental_plants:crape_myrtle_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ornamental_plants:crape_myrtle_planks"
+  }
+}

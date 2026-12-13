@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:muxue_grass_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "ornamental_plants:muxue_grass_bale"
+  }
+}

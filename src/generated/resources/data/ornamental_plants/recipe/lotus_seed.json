@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:lotus_seed_pod"
+  ],
+  "result": {
+    "count": 5,
+    "id": "ornamental_plants:lotus_seed"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:mei_plate",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "counts": "4"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ornamental_plants:mei_plate"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:mei_plate",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "counts": "3"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": 3.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "ornamental_plants:mei"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:mei_plate",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "counts": "2"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "ornamental_plants:mei"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:mei_plate",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "counts": "1"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ornamental_plants:mei"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "ornamental_plants:blocks/mei_plate"
+}

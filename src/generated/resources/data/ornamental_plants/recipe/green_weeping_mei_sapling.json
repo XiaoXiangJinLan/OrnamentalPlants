@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "ornamental_plants:green_calyx_mei_sapling"
+  },
+  "pattern": [
+    " # ",
+    "# #"
+  ],
+  "result": {
+    "id": "ornamental_plants:green_weeping_mei_sapling"
+  }
+}

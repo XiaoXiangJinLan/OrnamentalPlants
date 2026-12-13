@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:peeled_bamboo_shoots",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "ornamental_plants:bamboo_shoots_soup"
+  }
+}

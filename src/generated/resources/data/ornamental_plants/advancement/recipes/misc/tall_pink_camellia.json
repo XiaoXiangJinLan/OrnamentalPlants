@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pink_camellia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:pink_camellia"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ornamental_plants:tall_pink_camellia"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pink_camellia"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ornamental_plants:tall_pink_camellia"
+    ]
+  }
+}

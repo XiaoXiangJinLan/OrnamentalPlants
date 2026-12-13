@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:peony",
+    "ornamental_plants:red_peony",
+    "ornamental_plants:purple_peony",
+    "ornamental_plants:yellow_peony"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ornamental_plants:colorful_peony"
+  }
+}

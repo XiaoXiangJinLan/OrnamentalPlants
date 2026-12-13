@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_golden_crabapple": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:golden_crabapple"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ornamental_plants:golden_crabapple_sapling"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_upright_crabapple_sapling": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ornamental_plants:upright_crabapple_sapling"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_golden_crabapple",
+      "has_upright_crabapple_sapling"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ornamental_plants:golden_crabapple_sapling"
+    ]
+  }
+}

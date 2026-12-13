@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple",
+    "ornamental_plants:golden_crabapple"
+  ],
+  "result": {
+    "id": "ornamental_plants:enchanted_golden_crabapple"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "d": "ornamental_plants:dou_green_peony",
+    "l": "ornamental_plants:luoyang_red_peony",
+    "w": "ornamental_plants:wei_zi_peony",
+    "y": "ornamental_plants:yao_huang_peony",
+    "z": "ornamental_plants:zhao_pink_peony"
+  },
+  "pattern": [
+    " d ",
+    "zly",
+    " w "
+  ],
+  "result": {
+    "id": "ornamental_plants:versicolor_peony"
+  }
+}

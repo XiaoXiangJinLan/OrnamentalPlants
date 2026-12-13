@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "purple_dye",
+  "ingredients": [
+    "#ornamental_plants:magenta_dye"
+  ],
+  "result": {
+    "id": "minecraft:magenta_dye"
+  }
+}

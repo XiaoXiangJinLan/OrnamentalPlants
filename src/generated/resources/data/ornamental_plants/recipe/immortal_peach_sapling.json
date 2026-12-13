@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "ornamental_plants:white_peach_sapling",
+    "C": "ornamental_plants:ziyu_yuanyang_bead",
+    "O": "ornamental_plants:ornamental_peach_sapling",
+    "W": "ornamental_plants:wild_peach_sapling"
+  },
+  "pattern": [
+    " O ",
+    "WCB",
+    " O "
+  ],
+  "result": {
+    "id": "ornamental_plants:immortal_peach_sapling"
+  }
+}

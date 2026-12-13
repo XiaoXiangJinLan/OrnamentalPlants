@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:mei_sapling",
+    "ornamental_plants:golden_mei"
+  ],
+  "result": {
+    "id": "ornamental_plants:golden_mei_sapling"
+  }
+}

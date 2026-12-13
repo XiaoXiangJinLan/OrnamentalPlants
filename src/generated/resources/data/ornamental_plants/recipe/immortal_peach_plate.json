@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:immortal_peach",
+    "ornamental_plants:immortal_peach",
+    "ornamental_plants:immortal_peach",
+    "ornamental_plants:immortal_peach"
+  ],
+  "result": {
+    "id": "ornamental_plants:immortal_peach_plate"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:lotus_root",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "ornamental_plants:lotus_root_soup"
+  }
+}

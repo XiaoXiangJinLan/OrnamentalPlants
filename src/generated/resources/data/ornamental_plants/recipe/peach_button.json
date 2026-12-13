@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "ornamental_plants:peach_planks"
+  ],
+  "result": {
+    "id": "ornamental_plants:peach_button"
+  }
+}

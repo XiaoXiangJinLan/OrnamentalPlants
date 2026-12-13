@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:ziying_bead",
+    "ornamental_plants:suyu_bead"
+  ],
+  "result": {
+    "id": "ornamental_plants:ziyu_yuanyang_bead"
+  }
+}

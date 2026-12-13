@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:camellia",
+    "ornamental_plants:white_camellia"
+  ],
+  "result": {
+    "count": 2,
+    "id": "ornamental_plants:versicolor_camellia"
+  }
+}

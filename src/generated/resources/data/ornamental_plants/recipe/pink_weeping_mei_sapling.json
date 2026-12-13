@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "ornamental_plants:double_pink_mei_sapling"
+  },
+  "pattern": [
+    " # ",
+    "# #"
+  ],
+  "result": {
+    "id": "ornamental_plants:pink_weeping_mei_sapling"
+  }
+}

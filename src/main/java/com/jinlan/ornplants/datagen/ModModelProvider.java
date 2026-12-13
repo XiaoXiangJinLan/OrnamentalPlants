@@ -757,7 +757,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.ZIYU_YUANYANG_BEAD.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ZIYING_FOX_SPAWN_EGG.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.SUYU_FOX_SPAWN_EGG.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.BAIHUA_CAI_SPAWN_EGG.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.BAIHUA_CAT_SPAWN_EGG.get(), ModelTemplates.FLAT_ITEM);
 
         // 工具（handheld）
         DeferredItem<Item>[] handhelds = new DeferredItem[]{
@@ -1025,7 +1025,6 @@ public class ModModelProvider extends ModelProvider {
         g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    /** 水果盘模板：需要 key 槽 + plate 槽，槽名由调用方控制 */
     private static ModelTemplate plateTemplate(String parent) {
         // 用两个通用槽名，通过 TextureMapping 传具体纹理
         return new ModelTemplate(

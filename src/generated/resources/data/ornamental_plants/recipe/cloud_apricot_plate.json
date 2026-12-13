@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ornamental_plants:cloud_apricot",
+    "ornamental_plants:cloud_apricot",
+    "ornamental_plants:cloud_apricot",
+    "ornamental_plants:cloud_apricot"
+  ],
+  "result": {
+    "id": "ornamental_plants:cloud_apricot_plate"
+  }
+}

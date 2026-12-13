@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "chest_boat",
+  "ingredients": [
+    "minecraft:chest",
+    "ornamental_plants:sweetgum_boat"
+  ],
+  "result": {
+    "id": "ornamental_plants:sweetgum_chest_boat"
+  }
+}
