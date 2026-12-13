@@ -390,14 +390,14 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.RED_MEI_SAPLING.get()));
         register(context, WINTERSWEET_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WINTERSWEET),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, WINTERSWEET_COLD, configuredFeatures.getOrThrow(ModVegetationFeatures.WINTERSWEET),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, STONE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.STONE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, WHITE_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_MEI_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.WHITE_MEI_SAPLING.get()));
@@ -405,7 +405,7 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.PINK_MEI_SAPLING.get()));
         register(context, CYMBIDIUM_RIVER_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CYMBIDIUM_RIVER),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEACH_PETALS_RIVER, configuredFeatures.getOrThrow(ModVegetationFeatures.PEACH_PETALS_RIVER),
                 List.of(CountPlacement.of(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(4, 1), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(Direction.DOWN.getUnitVec3i(), Blocks.WATER)))));
@@ -423,7 +423,7 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.2F, 2), ModBlocks.DOUBLE_PINK_MEI_SAPLING.get()));
         register(context, SUMMER_CYMBIDIUM_YUNMENG_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SUMMER_CYMBIDIUM_YUNMENG),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, GREEN_CALYX_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GREEN_CALYX_MEI_WITH_SNOW),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.GREEN_CALYX_MEI_SAPLING.get()));
@@ -446,13 +446,13 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.IMMORTAL_PEACH_SAPLING.get()));
         register(context, PEONY_TREE_PENGLAI_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_TREE_PENGLAI),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_PENGLAI_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_PENGLAI),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_ROSE_PENGLAI_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_PENGLAI),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, DOUBLE_WHITE_MEI_SNOW, configuredFeatures.getOrThrow(ModTreeFeatures.DOUBLE_WHITE_MEI),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.DOUBLE_WHITE_MEI_SAPLING.get()));
@@ -486,7 +486,7 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.GOLDEN_MEI_SAPLING.get()));
         register(context, FLOWER_SNOW_SPRING_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.FLOWER_SNOW_SPRING),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(62), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(62), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, GOLDEN_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GOLDEN_CRABAPPLE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.GOLDEN_CRABAPPLE_SAPLING.get()));
@@ -510,61 +510,61 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.TAIWAN_CHERRY_SAPLING.get()));
         register(context, CHRYSANTHEMUM_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CYMBIDIUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CYMBIDIUM),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, LIGHT_PEONY_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.LIGHT_PEONY_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, INK_PEONY_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.INK_PEONY_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_TREE_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_TREE_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_ROSE_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, AZALEA_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.AZALEA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_NARCISSUS_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_NARCISSUS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CAMELLIA_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CAMELLIA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CAMELLIA_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CAMELLIA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CAMELLIA_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CAMELLIA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CRAPE_MYRTLE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CRAPE_MYRTLE_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, COTTON_ROSE_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.COTTON_ROSE_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WINTERSWEET_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.WINTERSWEET),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(0, 0), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, HOLLYHOCK_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.HOLLYHOCK_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MOTH_ORCHID_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MOTH_ORCHID_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, FOUNTAIN_GRASS_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.FOUNTAIN_GRASS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, BRANCHY_TAMARISK_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BRANCHY_TAMARISK_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WOOD_SORREL_PATCH_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WOOD_SORREL_PATCH),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
@@ -585,22 +585,22 @@ public class ModPlacedFeatures {
                         CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
         register(context, SMALL_FLOWERS_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_FLOWERS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SMALL_BLUE_FLOWERS_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_BLUE_FLOWERS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SMALL_WHITE_FLOWERS_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_WHITE_FLOWERS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TULIP_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TULIP_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TALL_FLOWERS_GROVE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_FLOWERS_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TALL_FLOWERS_GROVE_2_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_FLOWERS_GROVE_2),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GOLDEN_CRABAPPLE_FIELDS, configuredFeatures.getOrThrow(ModTreeFeatures.GOLDEN_CRABAPPLE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.01f, 1), ModBlocks.GOLDEN_CRABAPPLE_SAPLING.get()));
         register(context, WEEPING_CRABAPPLE_FIELDS, configuredFeatures.getOrThrow(ModTreeFeatures.WEEPING_CRABAPPLE_BEES),
@@ -628,13 +628,13 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.05f, 1), ModBlocks.WEEPING_CRABAPPLE_SAPLING.get()));
         register(context, PEONY_PINK_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_PINK_GROVE),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WU_HUA_LONG_YU_PEONY_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.WU_HUA_LONG_YU_PEONY_GROVE),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(27), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(27), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_TREE_PINK_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.ZHAO_PINK_PEONY_GROVE),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_PETALS_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_PETALS_GROVE),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
@@ -677,25 +677,25 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2 ,0.1F, 1), ModBlocks.PURPLE_LEAF_PLUM_SAPLING.get()));
         register(context, CHRYSANTHEMUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, XIHU_LIUYUE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.XIHU_LIUYUE_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CHRYSANTHEMUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CHRYSANTHEMUM_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, BLACK_CHRYSANTHEMUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BLACK_CHRYSANTHEMUM_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_CHRYSANTHEMUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_CHRYSANTHEMUM_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CHRYSANTHEMUM_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CHRYSANTHEMUM_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, COTTON_ROSE_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.COTTON_ROSE_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, LEAF_RIVER_0, configuredFeatures.getOrThrow(ModVegetationFeatures.LEAF_RIVER_0),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(4, 1), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(Direction.DOWN.getUnitVec3i(), Blocks.WATER)))));
@@ -731,26 +731,26 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.DOVE_TREE_SAPLING.get()));
         register(context, SPRING_CYMBIDIUM_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SPRING_CYMBIDIUM_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SUMMER_CYMBIDIUM_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.SUMMER_CYMBIDIUM_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WINTER_CYMBIDIUM_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WINTER_CYMBIDIUM_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, HARDY_BANANA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.HARDY_BANANA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, LILY_OF_THE_VALLEY_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.LILY_OF_THE_VALLEY_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(6), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(6), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, ORCHID_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.ORCHID_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(8, 6), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, CHRYSANTHEMUM_FOREST_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, ANCIENT_CAMPHOR_LONGEVITY, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_CAMPHOR),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.05F, 1), ModBlocks.CAMPHOR_SAPLING.get()));
         register(context, ANCIENT_GREEN_GINKGO_LONGEVITY, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_GREEN_GINKGO),
@@ -760,22 +760,22 @@ public class ModPlacedFeatures {
 
         register(context, RED_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_CAMELLIA_KEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CAMELLIA_KEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CAMELLIA_KEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(10, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TALL_RED_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_RED_CAMELLIA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TALL_WHITE_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_WHITE_CAMELLIA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, TALL_PINK_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_PINK_CAMELLIA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMELLIA_TREE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.CAMELLIA.get()));
         register(context, WHITE_CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CAMELLIA_TREE),
@@ -789,31 +789,31 @@ public class ModPlacedFeatures {
 
         register(context, RED_AZALEA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_AZALEA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MAYING_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MAYING_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, DEWDROP_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.DEWDROP_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHARMING_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHARMING_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GREAT_WHITE_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.GREAT_WHITE_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_RHODODENDRON_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_RHODODENDRON_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_AZALEA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_AZALEA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, AZALEA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.AZALEA_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(6), RandomOffsetPlacement.ofTriangle(4, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(6), RandomOffsetPlacement.ofTriangle(4, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, AZALEA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.FLOWERING_AZALEA_TREE_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), Blocks.AZALEA));
         register(context, RED_AZALEA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.RED_AZALEA_TREE_KEY),
@@ -835,10 +835,10 @@ public class ModPlacedFeatures {
 
         register(context, RED_AZALEA_RED_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_AZALEA_KEY),
                 List.of(CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MAYING_RHODODENDRON_RED_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MAYING_RHODODENDRON_KEY),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, RED_MEI_RED_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.RED_MEI),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.RED_MEI_SAPLING.get()));
         register(context, ORNAMENTAL_PEACH_RED_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ORNAMENTAL_PEACH),
@@ -848,22 +848,22 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 1), ModBlocks.UPRIGHT_CRABAPPLE_SAPLING.get()));
         register(context, PEONY_SEA_YELLOW, configuredFeatures.getOrThrow(ModVegetationFeatures.YAO_HUANG_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_SEA_PURPLE, configuredFeatures.getOrThrow(ModVegetationFeatures.WEI_ZI_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_SEA_PINK, configuredFeatures.getOrThrow(ModVegetationFeatures.ZHAO_PINK_PEONY_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_SEA_GREEN, configuredFeatures.getOrThrow(ModVegetationFeatures.DOU_GREEN_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_SEA_RED, configuredFeatures.getOrThrow(ModVegetationFeatures.LUOYANG_RED_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(162), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_SEA_HERBACEOUS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_HERBACEOUS_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, UPRIGHT_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.UPRIGHT_CRABAPPLE_BEES_1),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.01f, 1), ModBlocks.UPRIGHT_CRABAPPLE_SAPLING.get()));
@@ -871,35 +871,35 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.01f, 1), ModBlocks.WHITE_CRABAPPLE_SAPLING.get()));
         register(context, PEONY_MEADOWS, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_TREE_MEADOWS),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_PINK_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_PINK_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_LIGHT_PINK_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_LIGHT_PINK_KEY),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_RED_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_RED_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_PURPLE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_PURPLE_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_YELLOW_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_YELLOW_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_WHITE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_WHITE_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_BLUE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_BLUE_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PEONY_GREEN_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_GREEN_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(54), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, COTTON_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.COTTON_ROSE_KEY),
                 List.of(CountPlacement.of(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(16), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MOTTLED_BAMBOO_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MOTTLED_BAMBOO_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(100), RandomOffsetPlacement.ofTriangle(9, 4), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
@@ -946,32 +946,32 @@ public class ModPlacedFeatures {
 
         register(context, CHINESE_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_KEY),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 0, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CHINESE_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CHINESE_ROSE_KEY),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 0, 1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_ROSE_PLACED_2, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_KEY_2),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 0, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_CHINESE_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_CHINESE_ROSE_KEY),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 0), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, YELLOW_CHINESE_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.YELLOW_CHINESE_ROSE_KEY),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 0), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CHINESE_ROSE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CHINESE_ROSE_KEY),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 0), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_ROSE_PLACED_3, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_KEY_3),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 2, 0), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, ROSE_BUSH, configuredFeatures.getOrThrow(ModVegetationFeatures.ROSE_BUSH),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(18), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, CHINESE_ROSE_WOODS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_WOODS_KEY),
                 List.of(NoiseThresholdCountPlacement.of(0.2D, 2, 4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(56), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(56), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, FLOWER_WOODS_PLACED, configuredFeatures.getOrThrow(VegetationFeatures.FLOWER_PLAIN),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, SWEETGUM_ROSE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.SWEETGUM_WITH_FALLEN_LOG),
@@ -989,28 +989,28 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get()));
         register(context, SMALL_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SMALL_RED_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_RED_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SMALL_PINK_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_PINK_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, SMALL_WHITE_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_WHITE_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, RED_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, WISTERIA_TREE_VALLEY, configuredFeatures.getOrThrow(ModTreeFeatures.WISTERIA_TREE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 1), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
@@ -1050,26 +1050,26 @@ public class ModPlacedFeatures {
                         CountPlacement.of(3), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(Direction.DOWN.getUnitVec3i(), Blocks.GRASS_BLOCK)))));
         register(context, PURPLE_MOTH_ORCHID_VALLEY_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_MOTH_ORCHID_VALLEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_MOTH_ORCHID_VALLEY_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_MOTH_ORCHID_VALLEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, BLUE_ORCHID_VALLEY, configuredFeatures.getOrThrow(ModVegetationFeatures.BLUE_ORCHID_VALLEY),
                 List.of(CountPlacement.of(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(21), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, CHRYSANTHEMUM_DONGLI_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_DONGLI),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHRYSANTHEMUM_DONGLI_PLACED_1, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_DONGLI_2),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHRYSANTHEMUM_DONGLI_PLACED_2, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHRYSANTHEMUM_DONGLI_PLACED_3, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_FOREST),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, CHINABERRY_WOODS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CHINABERRY_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.2f, 1), ModBlocks.CHINABERRY_SAPLING.get()));
@@ -1081,19 +1081,19 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.CAMPHOR_SAPLING.get()));
         register(context, FOUNTAIN_GRASS_WOODS, configuredFeatures.getOrThrow(ModVegetationFeatures.FOUNTAIN_GRASS_WOODS),
                 List.of(CountPlacement.of(18), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(32), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, PEAR_WOODS, configuredFeatures.getOrThrow(ModTreeFeatures.PEAR_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.PEAR_SAPLING.get()));
         register(context, LILY_OF_THE_VALLEY_WOODS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.LILY_OF_THE_VALLEY_WOODS),
                 List.of(NoiseThresholdCountPlacement.of(-0.1D, 4, 0), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_NARCISSUS_WOODS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_NARCISSUS_WOODS),
                 List.of(NoiseThresholdCountPlacement.of(0.1D, 0, 4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_MOTH_ORCHID_WOODS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_MOTH_ORCHID_WOODS),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, CAMPHOR_PLAIN_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMPHOR_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 5), ModBlocks.CAMPHOR_SAPLING.get()));
@@ -1101,26 +1101,26 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 4), ModBlocks.CHINABERRY_SAPLING.get()));
         register(context, FOUNTAIN_GRASS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.FOUNTAIN_GRASS),
                 List.of(NoiseThresholdCountPlacement.of(0.6D, 1, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, CHINESE_ROSE_PLAIN_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHINESE_ROSE_PLAIN),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, AUTUMN_CYMBIDIUM_PlAIN_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.AUTUMN_CYMBIDIUM_PLAIN),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(12), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MISCANTHUS, configuredFeatures.getOrThrow(ModVegetationFeatures.MISCANTHUS),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, FLOWERS_PLAIN, configuredFeatures.getOrThrow(ModVegetationFeatures.FLOWERS_PLAIN),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(8), RandomOffsetPlacement.ofTriangle(7, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, COTTON_ROSE_TIANFU_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.COTTON_ROSE_TIANFU),
                 List.of(NoiseThresholdCountPlacement.of(-0.4D, 0, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, HOLLYHOCK_TIANFU_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.HOLLYHOCK_TIANFU),
                 List.of(NoiseThresholdCountPlacement.of(-0.4D, 3, 1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, DOVE_TREE_TIANFU, configuredFeatures.getOrThrow(ModTreeFeatures.DOVE_TREE_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 5), ModBlocks.DOVE_TREE_SAPLING.get()));
         register(context, BAMBOO_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BAMBOO_KEY),
@@ -1133,81 +1133,81 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(5 ,0.1F, 1), ModBlocks.PURPLE_LEAF_PLUM_SAPLING.get()));
         register(context, PURPLE_CHRYSANTHEMUM_WOODS, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_CHRYSANTHEMUM_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_MOTH_ORCHID_CLOUD_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_MOTH_ORCHID_CLOUD),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(10), RandomOffsetPlacement.ofTriangle(2, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, BRANCHY_TAMARISK_LAND_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BRANCHY_TAMARISK_LAND),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_MOTH_ORCHID_LAND_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_MOTH_ORCHID_LAND),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CHRYSANTHEMUM_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_CHRYSANTHEMUM_LAND),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_FOUNTAIN_GRASS_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_FOUNTAIN_GRASS_LAND),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_WOOD_SORREL_PATCH_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PINK_WOOD_SORREL_PATCH),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
 
         register(context, CHRYSANTHEMUM_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_LAND),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GOLDEN_MOTH_ORCHID_LAND_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.GOLDEN_MOTH_ORCHID_LAND),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GOLDEN_CHINESE_NARCISSUS_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.GOLDEN_CHINESE_NARCISSUS_LAND),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, DANDELION_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.DANDELION),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, YELLOW_WOOD_SORREL_PATCH_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.YELLOW_WOOD_SORREL_PATCH),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
 
         register(context, WHITE_MOTH_ORCHID_LAND_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_MOTH_ORCHID_LAND),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_CHRYSANTHEMUM_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_CHRYSANTHEMUM_LAND),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_FOUNTAIN_GRASS_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_FOUNTAIN_GRASS_LAND),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_TULIP_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_TULIP),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, WHITE_WOOD_SORREL_PATCH_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.WHITE_WOOD_SORREL_PATCH),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
 
         register(context, PURPLE_FOUNTAIN_GRASS_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_FOUNTAIN_GRASS_LAND),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_MOTH_ORCHID_LAND_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_MOTH_ORCHID_LAND),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PURPLE_CHRYSANTHEMUM_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.PURPLE_CHRYSANTHEMUM_LAND),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, ALLIUM_LAND, configuredFeatures.getOrThrow(ModVegetationFeatures.ALLIUM),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, GOLDEN_MISCANTHUS, configuredFeatures.getOrThrow(ModVegetationFeatures.GOLDEN_MISCANTHUS),
                 List.of(CountPlacement.of(16), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, GOLDEN_GINKGO_FOREST, configuredFeatures.getOrThrow(ModTreeFeatures.GOLDEN_GINKGO_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(12, 0.2f, 1), ModBlocks.GOLDEN_GINKGO_SAPLING.get()));
         register(context, GOLDEN_MISCANTHUS_FOREST, configuredFeatures.getOrThrow(ModVegetationFeatures.GOLDEN_MISCANTHUS),
                 List.of(CountPlacement.of(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(72), RandomOffsetPlacement.ofTriangle(8, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GINKGO_FOREST_FLOWER, configuredFeatures.getOrThrow(VegetationFeatures.FLOWER_DEFAULT),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
@@ -1225,22 +1225,22 @@ public class ModPlacedFeatures {
 
         register(context, CHRYSANTHEMUM_GALLERY_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.CHRYSANTHEMUM_FOREST),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(24), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, PINK_CAMELLIA_GALLERY, configuredFeatures.getOrThrow(ModVegetationFeatures.CAMELLIA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, AZALEA_GALLERY, configuredFeatures.getOrThrow(ModVegetationFeatures.AZALEA_GROVE),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(106), RandomOffsetPlacement.ofTriangle(3, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MOTH_ORCHID_TEM_MILE_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MOTH_ORCHID_TEM_MILE),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(28), RandomOffsetPlacement.ofTriangle(4, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(28), RandomOffsetPlacement.ofTriangle(4, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, BLACK_BAMBOO_GALLERY_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BLACK_BAMBOO_GALLERY_KEY),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(25), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.ONLY_IN_AIR_PREDICATE)));
         register(context, BLACK_BAMBOO_SAPLING_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BLACK_BAMBOO_SAPLING_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
-                        CountPlacement.of(20), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.DIRT)))));
+                        CountPlacement.of(20), RandomOffsetPlacement.ofTriangle(6, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, WISTERIA_1, configuredFeatures.getOrThrow(ModVegetationFeatures.WISTERIA),
                 List.of(CountPlacement.of(256),

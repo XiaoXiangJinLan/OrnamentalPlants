@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:sand",
+    "#minecraft:supports_vegetation",
+    "ornamental_plants:mottled_bamboo",
+    "ornamental_plants:mottled_bamboo_sapling",
+    "minecraft:gravel",
+    "minecraft:suspicious_gravel"
+  ]
+}

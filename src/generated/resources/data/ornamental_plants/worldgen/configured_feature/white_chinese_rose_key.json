@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:yellow_chinese_rose",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:purple_chinese_rose",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_chinese_rose",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 8
+        }
+      ]
+    }
+  }
+}

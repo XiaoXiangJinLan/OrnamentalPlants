@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "ornamental_plants:block/red_weeping_mei_sapling"
+  }
+}

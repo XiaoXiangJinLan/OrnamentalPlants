@@ -1,7 +1,7 @@
 {
   "parent": "ornamental_plants:fragrant_snow_sea",
   "criteria": {
-    "visit_red_mei_forest": {
+    "visit_white_snow_red_mei": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -10,7 +10,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "ornamental_plants:red_mei_forest"
+                "biomes": "ornamental_plants:white_snow_red_mei"
               }
             }
           }
@@ -80,7 +80,7 @@
   },
   "requirements": [
     [
-      "visit_red_mei_forest"
+      "visit_white_snow_red_mei"
     ],
     [
       "visit_fragrant_snow_sea"

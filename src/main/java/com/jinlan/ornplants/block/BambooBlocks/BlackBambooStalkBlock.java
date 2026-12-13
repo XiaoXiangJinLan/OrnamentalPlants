@@ -156,7 +156,7 @@ public class BlackBambooStalkBlock extends BambooStalkBlock {
             }
             if (neighborState.isAir() || neighborState.canBeReplaced()) {
                 BlockState neighborBelow = level.getBlockState(neighborPos.below());
-                if (neighborBelow.is(BlockTags.DIRT) || neighborBelow.is(BlockTags.SAND) ||
+                if (neighborBelow.is(BlockTags.SUPPORTS_VEGETATION) || neighborBelow.is(BlockTags.SAND) ||
                         neighborBelow.is(Blocks.GRAVEL) || neighborBelow.is(Blocks.SUSPICIOUS_GRAVEL)) {
                     validCount++;
                     if (random.nextInt(validCount) == 0) {

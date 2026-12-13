@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ornamental_plants:block/yao_huang_peony_bottom"
+    },
+    "half=upper": {
+      "model": "ornamental_plants:block/yao_huang_peony_top"
+    }
+  }
+}

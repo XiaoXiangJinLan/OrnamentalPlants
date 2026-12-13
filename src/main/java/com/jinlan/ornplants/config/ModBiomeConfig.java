@@ -8,7 +8,7 @@ public class ModBiomeConfig {
     public static final ModConfigSpec SPEC;
 
     // 生物群系启用配置
-    public static final ModConfigSpec.BooleanValue ENABLE_RED_MEI_FOREST;
+    public static final ModConfigSpec.BooleanValue ENABLE_WHITE_SNOW_RED_MEI;
     public static final ModConfigSpec.BooleanValue ENABLE_SNOW_GREETS_SPRING;
     public static final ModConfigSpec.BooleanValue ENABLE_HANDONG_LAYUE;
     public static final ModConfigSpec.BooleanValue ENABLE_SPRING_RIVER;
@@ -48,7 +48,7 @@ public class ModBiomeConfig {
     public static final ModConfigSpec.BooleanValue ENABLE_MISCANTHUS_FIELDS;
     public static final ModConfigSpec.BooleanValue ENABLE_GINKGO_FOREST;
     public static final ModConfigSpec.BooleanValue ENABLE_CROPS_GREEN;
-    public static final ModConfigSpec.BooleanValue ENABLE_LAND_OF_ABUNDANCE;
+    public static final ModConfigSpec.BooleanValue ENABLE_TIANFU_GUO;
     public static final ModConfigSpec.BooleanValue ENABLE_PINK_LAND;
     public static final ModConfigSpec.BooleanValue ENABLE_PURPLE_LAND;
     public static final ModConfigSpec.BooleanValue ENABLE_WHITE_LAND;
@@ -99,8 +99,8 @@ public class ModBiomeConfig {
     static {
         // 生物群系启用设置
         BUILDER.push("Biome Enable Settings");
-        ENABLE_RED_MEI_FOREST = BUILDER
-                .define("enableRedMeiForest", true);
+        ENABLE_WHITE_SNOW_RED_MEI = BUILDER
+                .define("enableWhiteSnowRedMei", true);
         ENABLE_SNOW_GREETS_SPRING = BUILDER
                 .define("enableSnowGreetsSpring", true);
         ENABLE_HANDONG_LAYUE = BUILDER
@@ -179,8 +179,8 @@ public class ModBiomeConfig {
                 .define("enableGinkgoForest", true);
         ENABLE_CROPS_GREEN = BUILDER
                 .define("enableCropsGreen", true);
-        ENABLE_LAND_OF_ABUNDANCE = BUILDER
-                .define("enableLandOfAbundance", true);
+        ENABLE_TIANFU_GUO = BUILDER
+                .define("enableTianFuGuo", true);
         ENABLE_PINK_LAND = BUILDER
                 .define("enablePinkLand", true);
         ENABLE_PURPLE_LAND = BUILDER

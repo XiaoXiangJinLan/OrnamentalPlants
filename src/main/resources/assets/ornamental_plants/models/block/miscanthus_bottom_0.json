@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/tinted_cross",
-  "textures": {
-    "cross": "ornamental_plants:block/miscanthus_bottom_0"
-  },
-  "render_type": "cutout"
-}

@@ -1,0 +1,6 @@
+{
+  "parent": "ornamental_plants:block/peach_hanging",
+  "textures": {
+    "peach": "ornamental_plants:block/immortal_peach_age_1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "ornamental_plants:block/lotus_petals",
+  "textures": {
+    "petal": "ornamental_plants:block/lotus_petal_none",
+    "petal_small": "ornamental_plants:block/lotus_petal_none",
+    "stem": "ornamental_plants:block/red_lotus_stem_age_0"
+  }
+}

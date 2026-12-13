@@ -26,6 +26,22 @@ public class ModItemTagGenerator extends BlockTagCopyingItemTagProvider {
     protected void addTags(HolderLookup.Provider pProvider) {
         this.tag(ItemTags.FLOWERS)
                 .addTag(ItemTags.SMALL_FLOWERS)
+                .add(ModBlocks.WINTERSWEET.asItem())
+                .addTag(CommonTags.Items.TREE_PEONY)
+                .addTag(CommonTags.Items.CHINESE_ROSE)
+                .addTag(CommonTags.Items.LOTUS)
+                .addTag(CommonTags.Items.HOLLYHOCK)
+                .add(
+                        ModBlocks.WINTERSWEET.asItem(),
+                        ModBlocks.TALL_CAMELLIA.asItem(),
+                        ModBlocks.TALL_PINK_CAMELLIA.asItem(),
+                        ModBlocks.TALL_WHITE_CAMELLIA.asItem(),
+                        ModBlocks.TALL_VERSICOLOR_CAMELLIA.asItem(),
+                        ModBlocks.CRAPE_MYRTLE.asItem(),
+                        ModBlocks.RED_CRAPE_MYRTLE.asItem(),
+                        ModBlocks.PINK_CRAPE_MYRTLE.asItem(),
+                        ModBlocks.WHITE_CRAPE_MYRTLE.asItem(),
+                        ModBlocks.COTTON_ROSE.asItem())
                 .addTag(CommonTags.Items.MEI_LEAVES)
                 .addTag(CommonTags.Items.CRABAPPLE_LEAVES)
                 .addTag(CommonTags.Items.APRICOT_LEAVES)

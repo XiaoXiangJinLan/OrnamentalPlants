@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "ornamental_plants:block/flowering_purple_leaf_plum_sapling"
+  }
+}

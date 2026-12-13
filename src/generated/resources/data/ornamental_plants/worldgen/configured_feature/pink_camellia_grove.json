@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:pink_camellia"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:tall_pink_camellia",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ornamental_plants:item/bamboo_shoots_soup"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:spring_cymbidium"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:summer_cymbidium"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:autumn_cymbidium"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:winter_cymbidium"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

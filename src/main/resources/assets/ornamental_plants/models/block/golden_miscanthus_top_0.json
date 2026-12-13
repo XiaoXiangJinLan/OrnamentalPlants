@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cross",
-  "textures": {
-    "cross": "ornamental_plants:block/golden_miscanthus_top_0"
-  },
-  "render_type": "cutout"
-}

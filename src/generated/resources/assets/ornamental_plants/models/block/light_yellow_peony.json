@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "ornamental_plants:block/light_yellow_peony"
+  }
+}

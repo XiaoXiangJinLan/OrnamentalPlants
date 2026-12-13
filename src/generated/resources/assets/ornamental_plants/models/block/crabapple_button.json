@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "ornamental_plants:block/crabapple_planks"
+  }
+}

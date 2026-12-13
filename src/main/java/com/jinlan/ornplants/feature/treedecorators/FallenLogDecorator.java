@@ -96,7 +96,7 @@ public class FallenLogDecorator extends TreeDecorator {
 
                 BlockPos below = pos.below();
                 if (level.isStateAtPosition(below, state ->
-                        state.is(BlockTags.DIRT) || state.is(BlockTags.BASE_STONE_OVERWORLD))) {
+                        state.is(BlockTags.SUPPORTS_VEGETATION) || state.is(BlockTags.BASE_STONE_OVERWORLD))) {
                     supportedCount++;
                 }
 

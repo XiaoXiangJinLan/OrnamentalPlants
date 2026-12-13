@@ -124,8 +124,6 @@ public class ZiyingFox extends TamableAnimal {
         this.setPathfindingMalus(PathType.DAMAGING, 0.0F);
         this.setCanPickUpLoot(true);
         this.getNavigation().setRequiredPathLength(32.0F);
-        this.registerGoals();
-        this.reassessTameGoals();
     }
 
     @Override
@@ -201,7 +199,7 @@ public class ZiyingFox extends TamableAnimal {
     }
 
     public static AttributeSupplier.Builder createAttributes() {
-        return Mob.createMobAttributes()
+        return Animal.createAnimalAttributes()
                 .add(Attributes.MOVEMENT_SPEED, 0.33F)
                 .add(Attributes.MAX_HEALTH, 36.0)
                 .add(Attributes.FOLLOW_RANGE, 32.0)
@@ -350,7 +348,9 @@ public class ZiyingFox extends TamableAnimal {
     @Override
     public void setTame(boolean tame, boolean applyTamingSideEffects) {
         super.setTame(tame, applyTamingSideEffects);
-        this.reassessTameGoals();
+        if (this.landTargetGoal != null) {
+            this.reassessTameGoals();
+        }
     }
 
     protected void reassessTameGoals() {
@@ -365,9 +365,15 @@ public class ZiyingFox extends TamableAnimal {
         }
         // 如果未驯服，则添加这些攻击目标
         if (!this.isTame()) {
-            this.targetSelector.addGoal(4, this.landTargetGoal);
-            this.targetSelector.addGoal(4, this.turtleEggTargetGoal);
-            this.targetSelector.addGoal(6, this.fishTargetGoal);
+            if (this.landTargetGoal != null) {
+                this.targetSelector.addGoal(4, this.landTargetGoal);
+            }
+            if (this.turtleEggTargetGoal != null) {
+                this.targetSelector.addGoal(4, this.turtleEggTargetGoal);
+            }
+            if (this.fishTargetGoal != null) {
+                this.targetSelector.addGoal(6, this.fishTargetGoal);
+            }
         }
 
         if (this.panicGoalWild != null) {

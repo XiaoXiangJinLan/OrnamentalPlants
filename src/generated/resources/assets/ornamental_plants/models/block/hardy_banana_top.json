@@ -1,0 +1,9 @@
+{
+  "parent": "ornamental_plants:block/banana_top",
+  "textures": {
+    "leaf": "ornamental_plants:block/hardy_banana_top_leaf",
+    "leaf_1": "ornamental_plants:block/hardy_banana_top_leaf_1",
+    "leaf_2": "ornamental_plants:block/hardy_banana_top_leaf_2",
+    "stem": "ornamental_plants:block/hardy_banana_top_stem"
+  }
+}

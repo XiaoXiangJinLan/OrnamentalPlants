@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ornamental_plants:block/apricot_planks"
+  }
+}

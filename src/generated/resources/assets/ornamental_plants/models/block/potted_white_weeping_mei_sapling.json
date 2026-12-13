@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "ornamental_plants:block/white_weeping_mei_sapling"
+  }
+}

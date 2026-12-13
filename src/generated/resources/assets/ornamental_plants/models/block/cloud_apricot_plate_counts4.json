@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/peach_plate",
+  "textures": {
+    "peach": "ornamental_plants:block/cloud_apricot_age_1",
+    "plate": "ornamental_plants:block/plate"
+  }
+}

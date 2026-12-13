@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bamboo3_age1",
+  "textures": {
+    "all": "ornamental_plants:block/mottled_bamboo_stalk"
+  }
+}

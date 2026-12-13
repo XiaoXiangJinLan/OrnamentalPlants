@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "ornamental_plants:block/wu_hua_long_yu_peony"
+  }
+}

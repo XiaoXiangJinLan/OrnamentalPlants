@@ -1,0 +1,262 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:lotus_leaf",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 164
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:lotus",
+            "Properties": {
+              "age": "0",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_lotus",
+            "Properties": {
+              "age": "0",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:red_lotus",
+            "Properties": {
+              "age": "0",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:black_lotus",
+            "Properties": {
+              "age": "0",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:green_lotus",
+            "Properties": {
+              "age": "0",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:lotus",
+            "Properties": {
+              "age": "1",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_lotus",
+            "Properties": {
+              "age": "1",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:red_lotus",
+            "Properties": {
+              "age": "1",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:black_lotus",
+            "Properties": {
+              "age": "1",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:green_lotus",
+            "Properties": {
+              "age": "1",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:lotus",
+            "Properties": {
+              "age": "2",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_lotus",
+            "Properties": {
+              "age": "2",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:red_lotus",
+            "Properties": {
+              "age": "2",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:black_lotus",
+            "Properties": {
+              "age": "2",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:green_lotus",
+            "Properties": {
+              "age": "2",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:lotus",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_lotus",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:red_lotus",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:black_lotus",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:green_lotus",
+            "Properties": {
+              "age": "3",
+              "half": "lower",
+              "on_farmland": "false",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        }
+      ]
+    }
+  }
+}

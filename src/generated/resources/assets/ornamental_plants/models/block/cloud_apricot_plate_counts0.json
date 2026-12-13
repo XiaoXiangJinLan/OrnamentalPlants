@@ -1,0 +1,6 @@
+{
+  "parent": "ornamental_plants:block/plate",
+  "textures": {
+    "plate": "ornamental_plants:block/plate"
+  }
+}

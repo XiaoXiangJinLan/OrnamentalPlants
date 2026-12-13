@@ -1,0 +1,100 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:spring_cymbidium"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:chrysanthemum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_chrysanthemum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:pink_chrysanthemum"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:purple_chrysanthemum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:peony"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:blue_peony"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:purple_peony"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:charming_rhododendron"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:chinese_azalea"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:camellia"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_camellia"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:pink_camellia"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:chinese_narcissus"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:golden_chinese_narcissus"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

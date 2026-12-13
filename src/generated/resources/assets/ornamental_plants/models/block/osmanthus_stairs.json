@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ornamental_plants:block/osmanthus_planks",
+    "side": "ornamental_plants:block/osmanthus_planks",
+    "top": "ornamental_plants:block/osmanthus_planks"
+  }
+}

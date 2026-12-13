@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ornamental_plants:block/wei_zi_peony_bottom"
+    },
+    "half=upper": {
+      "model": "ornamental_plants:block/wei_zi_peony_top"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "ornamental_plants:block/leaf_pile",
+  "textures": {
+    "leaf": "ornamental_plants:block/chinese_parasol_leaf_0"
+  }
+}

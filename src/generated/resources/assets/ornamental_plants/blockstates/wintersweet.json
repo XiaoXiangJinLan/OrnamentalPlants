@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ornamental_plants:block/wintersweet_bottom"
+    },
+    "half=upper": {
+      "model": "ornamental_plants:block/wintersweet_top"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ornamental_plants:block/luoyang_red_peony_top"
+  }
+}

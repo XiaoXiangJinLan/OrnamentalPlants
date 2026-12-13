@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/potted_bamboo",
+  "textures": {
+    "bamboo": "ornamental_plants:block/mottled_bamboo_stalk",
+    "leaf": "ornamental_plants:block/mottled_bamboo_singleleaf"
+  }
+}

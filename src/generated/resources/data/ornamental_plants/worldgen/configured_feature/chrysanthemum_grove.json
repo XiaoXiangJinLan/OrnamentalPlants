@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:xihu_liuyue"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:gold_backed_scarlet_mum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:green_chrysanthemum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:violet_pink_chrysanthemum"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:light_pink_chrysanthemum"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

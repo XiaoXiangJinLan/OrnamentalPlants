@@ -1,7 +1,7 @@
 {
   "parent": "ornamental_plants:flowers_and_moon",
   "criteria": {
-    "visit_red_mei_forest": {
+    "visit_white_snow_red_mei": {
       "conditions": {
         "player": [
           {
@@ -9,7 +9,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "ornamental_plants:red_mei_forest"
+                "biomes": "ornamental_plants:white_snow_red_mei"
               }
             }
           }
@@ -193,7 +193,7 @@
       },
       "trigger": "ornamental_plants:flowers_and_moon"
     },
-    "visit_the_land_of_abundance": {
+    "visit_tianfu_guo": {
       "conditions": {
         "player": [
           {
@@ -201,7 +201,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "ornamental_plants:the_land_of_abundance"
+                "biomes": "ornamental_plants:tianfu_guo"
               }
             }
           }
@@ -688,7 +688,7 @@
   },
   "requirements": [
     [
-      "visit_red_mei_forest"
+      "visit_white_snow_red_mei"
     ],
     [
       "visit_fragrant_snow_sea"
@@ -716,7 +716,7 @@
       "visit_crops_green"
     ],
     [
-      "visit_the_land_of_abundance"
+      "visit_tianfu_guo"
     ],
     [
       "visit_pink_land",

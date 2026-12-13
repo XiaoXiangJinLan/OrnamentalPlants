@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:spring_cymbidium"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:camellia"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:white_camellia"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:pink_camellia"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:tall_camellia",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:tall_white_camellia",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:tall_pink_camellia",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:chinese_narcissus"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:golden_chinese_narcissus"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

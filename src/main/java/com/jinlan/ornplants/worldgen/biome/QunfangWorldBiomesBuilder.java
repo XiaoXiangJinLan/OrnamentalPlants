@@ -63,10 +63,10 @@ public class QunfangWorldBiomesBuilder {
             {Biomes.FROZEN_OCEAN,      Biomes.COLD_OCEAN,      Biomes.OCEAN,      Biomes.LUKEWARM_OCEAN,      Biomes.WARM_OCEAN}
     };
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_MOD = new ResourceKey[][]{
-            {ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,        ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST},
+            {ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,    ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI},
             {ModBiomes.PEONY_SEA,           ModBiomes.SNOW_WOODS,          ModBiomes.GINKGO_FOREST,         ModBiomes.COLORED_FOREST,      ModBiomes.LONGEVITY_FOREST},
             {ModBiomes.FLOWERS_FIELDS,      ModBiomes.FLOWERS_GROVE,       ModBiomes.CAMELLIA_VALLEY,       ModBiomes.CAMELLIA_VALLEY,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
-            {ModBiomes.CROPS_GREEN,         ModBiomes.DONGLI_SCENERY,      ModBiomes.THE_LAND_OF_ABUNDANCE, ModBiomes.WISTERIA_VALLEY,     ModBiomes.WISTERIA_VALLEY},
+            {ModBiomes.CROPS_GREEN,         ModBiomes.DONGLI_SCENERY,      ModBiomes.TIANFU_GUO, ModBiomes.WISTERIA_VALLEY,     ModBiomes.WISTERIA_VALLEY},
             {ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS,   ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS}
     };
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_VARIANT_MOD = new ResourceKey[][]{

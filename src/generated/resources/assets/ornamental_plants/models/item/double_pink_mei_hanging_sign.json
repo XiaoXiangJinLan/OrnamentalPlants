@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ornamental_plants:item/double_pink_mei_hanging_sign"
+  }
+}

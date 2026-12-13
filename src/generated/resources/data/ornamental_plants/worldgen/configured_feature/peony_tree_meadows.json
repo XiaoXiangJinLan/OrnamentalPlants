@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:yao_huang_peony",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 20
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:wei_zi_peony",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 20
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:zhao_pink_peony",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 59
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:dou_green_peony",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

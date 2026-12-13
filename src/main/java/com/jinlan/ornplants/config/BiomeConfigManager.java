@@ -6,7 +6,7 @@ public class BiomeConfigManager {
             return true;
         }
         return switch (biomeName) {
-            case "red_mei_forest" -> ModBiomeConfig.ENABLE_RED_MEI_FOREST.get();
+            case "white_snow_red_mei" -> ModBiomeConfig.ENABLE_WHITE_SNOW_RED_MEI.get();
             case "fragrant_snow_sea" -> ModBiomeConfig.ENABLE_FRAGRANT_SNOW_SEA.get();
             case "snow_greets_spring" -> ModBiomeConfig.ENABLE_SNOW_GREETS_SPRING.get();
             case "handong_layue" -> ModBiomeConfig.ENABLE_HANDONG_LAYUE.get();
@@ -37,7 +37,7 @@ public class BiomeConfigManager {
             case "miscanthus_fields" -> ModBiomeConfig.ENABLE_MISCANTHUS_FIELDS.get();
             case "ginkgo_forest" -> ModBiomeConfig.ENABLE_GINKGO_FOREST.get();
             case "crops_green" -> ModBiomeConfig.ENABLE_CROPS_GREEN.get();
-            case "the_land_of_abundance" -> ModBiomeConfig.ENABLE_LAND_OF_ABUNDANCE.get();
+            case "tianfu_guo" -> ModBiomeConfig.ENABLE_TIANFU_GUO.get();
             case "pink_land" -> ModBiomeConfig.ENABLE_PINK_LAND.get();
             case "purple_land" -> ModBiomeConfig.ENABLE_PURPLE_LAND.get();
             case "white_land" -> ModBiomeConfig.ENABLE_WHITE_LAND.get();

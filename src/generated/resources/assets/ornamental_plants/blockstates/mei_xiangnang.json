@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,hanging=false": {
+      "model": "ornamental_plants:block/mei_xiangnang",
+      "y": 90
+    },
+    "facing=east,hanging=true": {
+      "model": "ornamental_plants:block/mei_xiangnang_hanging",
+      "y": 90
+    },
+    "facing=north,hanging=false": {
+      "model": "ornamental_plants:block/mei_xiangnang"
+    },
+    "facing=north,hanging=true": {
+      "model": "ornamental_plants:block/mei_xiangnang_hanging"
+    },
+    "facing=south,hanging=false": {
+      "model": "ornamental_plants:block/mei_xiangnang",
+      "y": 180
+    },
+    "facing=south,hanging=true": {
+      "model": "ornamental_plants:block/mei_xiangnang_hanging",
+      "y": 180
+    },
+    "facing=west,hanging=false": {
+      "model": "ornamental_plants:block/mei_xiangnang",
+      "y": 270
+    },
+    "facing=west,hanging=true": {
+      "model": "ornamental_plants:block/mei_xiangnang_hanging",
+      "y": 270
+    }
+  }
+}

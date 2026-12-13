@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "top=false": {
+      "model": "ornamental_plants:block/white_chinese_wisteria_plant"
+    },
+    "top=true": {
+      "model": "ornamental_plants:block/white_chinese_wisteria_plant_top"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:chinese_narcissus"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:golden_chinese_narcissus"
+          },
+          "weight": 2
+        }
+      ]
+    }
+  }
+}

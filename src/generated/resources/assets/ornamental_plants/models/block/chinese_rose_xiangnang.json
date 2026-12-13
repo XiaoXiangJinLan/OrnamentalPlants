@@ -1,0 +1,9 @@
+{
+  "parent": "ornamental_plants:block/xiangnang",
+  "textures": {
+    "back": "ornamental_plants:block/chinese_rose_xiangnang",
+    "front": "ornamental_plants:block/chinese_rose_xiangnang",
+    "side": "ornamental_plants:block/chinese_rose_xiangnang",
+    "silk": "ornamental_plants:block/chinese_rose_xiangnang"
+  }
+}

@@ -5,7 +5,6 @@ import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
 import com.jinlan.ornplants.block.ModBlocks;
 import com.jinlan.ornplants.block.WeepingBlocks.*;
 import com.jinlan.ornplants.block.foodBlock.CrabapplePlateBlock;
-import com.jinlan.ornplants.block.foodBlock.FruitPlateBlock;
 import com.jinlan.ornplants.block.foodBlock.PeachPlateBlock;
 import com.jinlan.ornplants.block.xiangnangBlocks.MeiXiangnangBlock;
 import com.jinlan.ornplants.item.ModItems;
@@ -36,10 +35,25 @@ import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
     private static final Identifier LEAF_PILE_PARENT = Identifier.parse(OrnPlants.MODID + ":block/leaf_pile");
+    private static final TextureSlot LEAF = TextureSlot.create("leaf");
+    private static final TextureSlot LEAF_1 = TextureSlot.create("leaf_1");
+    private static final TextureSlot LEAF_2 = TextureSlot.create("leaf_2");
+    private static final TextureSlot CRABAPPLE = TextureSlot.create("crabapple");
+    private static final TextureSlot PEACH = TextureSlot.create("peach");
+    private static final TextureSlot MEI = TextureSlot.create("mei");
+    private static final TextureSlot PLATE = TextureSlot.create("plate");
+    private static final TextureSlot PETAL = TextureSlot.create("petal");
+    private static final TextureSlot PETAL_SMALL = TextureSlot.create("petal_small");
+    private static final TextureSlot BAMBOO_SLOT = TextureSlot.create("bamboo");
+    private static final TextureSlot SILK = TextureSlot.create("silk");
+    private static final ModelTemplate LOTUS_TOP_TEMPLATE = new ModelTemplate(
+            Optional.of(Identifier.parse(OrnPlants.MODID + ":block/lotus_petals")),
+            Optional.empty(),
+            PETAL, PETAL_SMALL, TextureSlot.STEM);
     private static final ModelTemplate LEAF_PILE = new ModelTemplate(
             Optional.of(LEAF_PILE_PARENT),
             Optional.empty(),
-            TextureSlot.create("leaf")
+            LEAF
     );
     private static final Set<Block> HANDWRITTEN = Set.of(
             ModBlocks.MISCANTHUS.get(), ModBlocks.GOLDEN_MISCANTHUS.get(),
@@ -59,10 +73,17 @@ public class ModModelProvider extends ModelProvider {
             ModBlocks.WOOD_SORREL.get(), ModBlocks.PINK_WOOD_SORREL.get(),
             ModBlocks.WHITE_WOOD_SORREL.get(), ModBlocks.ORANGE_WOOD_SORREL.get(),
             ModBlocks.PEACH_PINK_PETALS.get(), ModBlocks.FRAGRANT_SNOW_PETALS.get(), ModBlocks.SPRING_PETALS.get(),
+            ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), ModBlocks.WILD_PEACH_PETALS.get(),
+            ModBlocks.SWEETGUM_LEAF_0.get(), ModBlocks.SWEETGUM_LEAF_1.get(), ModBlocks.GINKGO_LEAF.get(),
+            ModBlocks.MEI.get(),
+            ModBlocks.FOUNTAIN_GRASS.get(), ModBlocks.PINK_FOUNTAIN_GRASS.get(),
+            ModBlocks.PURPLE_FOUNTAIN_GRASS.get(), ModBlocks.WHITE_FOUNTAIN_GRASS.get(),
             ModBlocks.QUNFANG_SCROLL.get(), ModBlocks.MUXUE_GRASS_BLOCK.get()
     );
     private static final Set<Block> BLOCKSTATE_ONLY_HANDWRITTEN = Set.of(
-            ModBlocks.MOTTLED_BAMBOO.get(), ModBlocks.BLACK_BAMBOO.get()
+            ModBlocks.MOTTLED_BAMBOO.get(), ModBlocks.BLACK_BAMBOO.get(),
+            ModBlocks.BAMBOO_SHOOTS_SOUP.get(), ModBlocks.LOTUS_ROOT_SOUP.get(),
+            ModBlocks.LOTUS_SEED_SOUP.get(), ModBlocks.MUXUE_SOUP.get()
     );
 
     public ModModelProvider(PackOutput output) {
@@ -81,7 +102,7 @@ public class ModModelProvider extends ModelProvider {
         registerLotus(g);
         registerFruits(g);
         registerFruitPlates(g);
-        registerBamboo(g);
+        registerBamboo(g, itemModels);
         registerHardyBanana(g);
         registerLeafPiles(g);
         registerXiangNang(g);
@@ -288,9 +309,9 @@ public class ModModelProvider extends ModelProvider {
     private void registerFruits(BlockModelGenerators g) {
         facingFruitBlock(g, ModBlocks.CRABAPPLE.get());
         facingFruitBlock(g, ModBlocks.GOLDEN_CRABAPPLE.get());
-        fruitBlock(g, ModBlocks.CLOUD_APRICOT.get(), "peach", "peach");
-        fruitBlock(g, ModBlocks.IMMORTAL_PEACH.get(), "peach", "peach");
-        fruitBlock(g, ModBlocks.GOLDEN_MEI.get(), "mei_fruit", "mei");
+        fruitBlock(g, ModBlocks.CLOUD_APRICOT.get(), "peach", PEACH);
+        fruitBlock(g, ModBlocks.IMMORTAL_PEACH.get(), "peach", PEACH);
+        fruitBlock(g, ModBlocks.GOLDEN_MEI.get(), "mei_fruit", MEI);
     }
 
     private void registerLeaves(BlockModelGenerators g) {
@@ -447,10 +468,10 @@ public class ModModelProvider extends ModelProvider {
         flowerOwnPotted(g, ModBlocks.LIGHT_PINK_CHRYSANTHEMUM.get(),    ModBlocks.POTTED_LIGHT_PINK_CHRYSANTHEMUM.get());
         flowerOwnPotted(g, ModBlocks.BRANCHY_TAMARISK.get(),            ModBlocks.POTTED_BRANCHY_TAMARISK.get());
         flowerOwnPotted(g, ModBlocks.GOLDEN_BRANCHY_TAMARISK.get(),     ModBlocks.POTTED_GOLDEN_BRANCHY_TAMARISK.get());
-        flowerOwnPotted(g, ModBlocks.FOUNTAIN_GRASS.get(),              ModBlocks.POTTED_FOUNTAIN_GRASS.get());
-        flowerOwnPotted(g, ModBlocks.PURPLE_FOUNTAIN_GRASS.get(),       ModBlocks.POTTED_PURPLE_FOUNTAIN_GRASS.get());
-        flowerOwnPotted(g, ModBlocks.PINK_FOUNTAIN_GRASS.get(),         ModBlocks.POTTED_PINK_FOUNTAIN_GRASS.get());
-        flowerOwnPotted(g, ModBlocks.WHITE_FOUNTAIN_GRASS.get(),        ModBlocks.POTTED_WHITE_FOUNTAIN_GRASS.get());
+        pottedFlower(g, ModBlocks.POTTED_FOUNTAIN_GRASS.get(),          TextureMapping.getBlockTexture(ModBlocks.POTTED_FOUNTAIN_GRASS.get()).sprite());
+        pottedFlower(g, ModBlocks.POTTED_PURPLE_FOUNTAIN_GRASS.get(),   TextureMapping.getBlockTexture(ModBlocks.POTTED_PURPLE_FOUNTAIN_GRASS.get()).sprite());
+        pottedFlower(g, ModBlocks.POTTED_PINK_FOUNTAIN_GRASS.get(),     TextureMapping.getBlockTexture(ModBlocks.POTTED_PINK_FOUNTAIN_GRASS.get()).sprite());
+        pottedFlower(g, ModBlocks.POTTED_WHITE_FOUNTAIN_GRASS.get(),    TextureMapping.getBlockTexture(ModBlocks.POTTED_WHITE_FOUNTAIN_GRASS.get()).sprite());
 
         // ===== B 类：potted 使用花纹理 block/{flower_name} =====
         // 兰花系列
@@ -630,10 +651,10 @@ public class ModModelProvider extends ModelProvider {
     private void registerFruitPlates(BlockModelGenerators g) {
         crabapplePlate(g, ModBlocks.CRABAPPLE_PLATE.get(), "crabapple_age_1");
         crabapplePlate(g, ModBlocks.GOLDEN_CRABAPPLE_PLATE.get(), "golden_crabapple_age_1");
-        fruitPlate(g, ModBlocks.CLOUD_APRICOT_PLATE.get(), "peach_plate", "peach", "cloud_apricot_age_1");
-        fruitPlate(g, ModBlocks.IMMORTAL_PEACH_PLATE.get(), "peach_plate", "peach", "immortal_peach_age_1");
-        fruitPlate(g, ModBlocks.MEI_PLATE.get(), "mei_fruit_plate", "mei", "mei_age_1");
-        fruitPlate(g, ModBlocks.GOLDEN_MEI_PLATE.get(), "mei_fruit_plate", "mei", "golden_mei_age_1");
+        fruitPlate(g, ModBlocks.CLOUD_APRICOT_PLATE.get(), "peach_plate", PEACH, "cloud_apricot_age_1");
+        fruitPlate(g, ModBlocks.IMMORTAL_PEACH_PLATE.get(), "peach_plate", PEACH, "immortal_peach_age_1");
+        fruitPlate(g, ModBlocks.MEI_PLATE.get(), "mei_fruit_plate", MEI, "mei_age_1");
+        fruitPlate(g, ModBlocks.GOLDEN_MEI_PLATE.get(), "mei_fruit_plate", MEI, "golden_mei_age_1");
     }
 
     private void registerLotus(BlockModelGenerators g) {
@@ -644,10 +665,10 @@ public class ModModelProvider extends ModelProvider {
         lotus(g, ModBlocks.GREEN_LOTUS.get());
     }
 
-    private void registerBamboo(BlockModelGenerators g) {
-        bamboo(g, ModBlocks.MOTTLED_BAMBOO.get(), "mottled_bamboo",
+    private void registerBamboo(BlockModelGenerators g, ItemModelGenerators itemModels) {
+        bamboo(g, itemModels, ModBlocks.MOTTLED_BAMBOO.get(), "mottled_bamboo",
                 ModBlocks.MOTTLED_BAMBOO_SAPLING.get(), ModBlocks.POTTED_MOTTLED_BAMBOO.get());
-        bamboo(g, ModBlocks.BLACK_BAMBOO.get(), "black_bamboo",
+        bamboo(g, itemModels, ModBlocks.BLACK_BAMBOO.get(), "black_bamboo",
                 ModBlocks.BLACK_BAMBOO_SAPLING.get(), ModBlocks.POTTED_BLACK_BAMBOO.get());
     }
 
@@ -678,18 +699,22 @@ public class ModModelProvider extends ModelProvider {
     }
 
     private void registerHandwrittenBlockItems(BlockModelGenerators g) {
-        g.registerSimpleItemModel(ModBlocks.CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.PINK_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.PINK_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.YELLOW_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.YELLOW_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.WHITE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.WHITE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.PURPLE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.PURPLE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.RED_PINK_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.RED_PINK_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.RED_YELLOW_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.RED_YELLOW_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.RED_WHITE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.RED_WHITE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.PINK_WHITE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.PINK_WHITE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.YELLOW_WHITE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.YELLOW_WHITE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.PURPLE_WHITE_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.PURPLE_WHITE_CHINESE_ROSE.get().asItem()));
-        g.registerSimpleItemModel(ModBlocks.BAOHUA_CHINESE_ROSE.get(), g.createFlatItemModel(ModBlocks.BAOHUA_CHINESE_ROSE.get().asItem()));
+        tallFlowerItemModel(g, ModBlocks.CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.PINK_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.YELLOW_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.WHITE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.PURPLE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.RED_PINK_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.RED_YELLOW_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.RED_WHITE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.PINK_WHITE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.YELLOW_WHITE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.PURPLE_WHITE_CHINESE_ROSE.get());
+        tallFlowerItemModel(g, ModBlocks.BAOHUA_CHINESE_ROSE.get());
+        blockTextureFlatItem(g, ModBlocks.FOUNTAIN_GRASS.get());
+        blockTextureFlatItem(g, ModBlocks.PINK_FOUNTAIN_GRASS.get());
+        blockTextureFlatItem(g, ModBlocks.PURPLE_FOUNTAIN_GRASS.get());
+        blockTextureFlatItem(g, ModBlocks.WHITE_FOUNTAIN_GRASS.get());
         g.registerSimpleItemModel(ModBlocks.PEACH_PINK_PETALS.get(), g.createFlatItemModel(ModBlocks.PEACH_PINK_PETALS.get().asItem()));
         g.registerSimpleItemModel(ModBlocks.FRAGRANT_SNOW_PETALS.get(), g.createFlatItemModel(ModBlocks.FRAGRANT_SNOW_PETALS.get().asItem()));
         g.registerSimpleItemModel(ModBlocks.SPRING_PETALS.get(), g.createFlatItemModel(ModBlocks.SPRING_PETALS.get().asItem()));
@@ -717,13 +742,8 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.LOTUS_SEED_SOUP.get(), ModelTemplates.FLAT_ITEM);
 
         // 水果 / 食物
-        itemModels.generateFlatItem(ModItems.CRABAPPLE.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.GOLDEN_CRABAPPLE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.ENCHANTED_GOLDEN_CRABAPPLE.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.CLOUD_APRICOT.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.IMMORTAL_PEACH.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MEI.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.GOLDEN_MEI.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUXUE_GRASS_BALE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUXUE_SOUP.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.PEELED_BAMBOO_SHOOTS.get(), ModelTemplates.FLAT_ITEM);
@@ -732,8 +752,6 @@ public class ModModelProvider extends ModelProvider {
         // 花瓣 / 叶子（独立物品）
         itemModels.generateFlatItem(ModItems.ORNAMENTAL_PEACH_PETALS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.WILD_PEACH_PETALS.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.CHINESE_PARASOL_LEAF_0.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.CHINESE_PARASOL_LEAF_1.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.SWEETGUM_LEAF_0.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.SWEETGUM_LEAF_1.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.GINKGO_LEAF.get(), ModelTemplates.FLAT_ITEM);
@@ -873,6 +891,17 @@ public class ModModelProvider extends ModelProvider {
         pottedFlower(g, potted, TextureMapping.getBlockTexture(potted).sprite());
     }
 
+    private static void tallFlowerItemModel(BlockModelGenerators g, Block block) {
+        Identifier itemModel = g.createFlatItemModelWithBlockTexture(block.asItem(), block, "_top");
+        g.registerSimpleItemModel(block.asItem(), itemModel);
+    }
+
+    private static void blockTextureFlatItem(BlockModelGenerators g, Block... blocks) {
+        for (Block block : blocks) {
+            g.registerSimpleItemModel(block.asItem(), g.createFlatItemModelWithBlockTexture(block.asItem(), block));
+        }
+    }
+
     private static void weepingMeiPlantBlock(BlockModelGenerators g, Block plant) {
         Identifier normal = ModelTemplates.CROSS.create(plant,
                 TextureMapping.cross(TextureMapping.getBlockTexture(plant)), g.modelOutput);
@@ -916,23 +945,23 @@ public class ModModelProvider extends ModelProvider {
         ModelTemplate hangingCrabapple = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/crabapple_hanging")),
                 Optional.empty(),
-                TextureSlot.create("crabapple"));
+                CRABAPPLE);
         ModelTemplate standingCrabapple = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/crabapple")),
                 Optional.empty(),
-                TextureSlot.create("crabapple"));
+                CRABAPPLE);
 
-        Identifier age0 = ModelTemplates.CROSS.create(block,
+        Identifier age0 = ModelTemplates.CROSS.createWithSuffix(block, "_age_0",
                 TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0")), g.modelOutput);
         Identifier age0White = ModelTemplates.CROSS.createWithSuffix(block, "_age_0_white",
                 TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0_white")), g.modelOutput);
 
         Identifier age1 = hangingCrabapple.createWithSuffix(block, "_age_1",
-                new TextureMapping().put(TextureSlot.create("crabapple"),
+                new TextureMapping().put(CRABAPPLE,
                         TextureMapping.getBlockTexture(block, "_age_1")),
                 g.modelOutput);
         Identifier standing = standingCrabapple.createWithSuffix(block, "_standing",
-                new TextureMapping().put(TextureSlot.create("crabapple"),
+                new TextureMapping().put(CRABAPPLE,
                         TextureMapping.getBlockTexture(block, "_age_1")),
                 g.modelOutput);
 
@@ -948,24 +977,24 @@ public class ModModelProvider extends ModelProvider {
         g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    private static void fruitBlock(BlockModelGenerators g, Block block, String parentModel, String textureKey) {
+    private static void fruitBlock(BlockModelGenerators g, Block block, String parentModel, TextureSlot slot) {
         ModelTemplate hangingTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/" + parentModel + "_hanging")),
                 Optional.empty(),
-                TextureSlot.create(textureKey));
+                slot);
         ModelTemplate standingTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/" + parentModel)),
                 Optional.empty(),
-                TextureSlot.create(textureKey));
+                slot);
 
-        Identifier age0 = ModelTemplates.CROSS.create(block,
+        Identifier age0 = ModelTemplates.CROSS.createWithSuffix(block, "_age_0",
                 TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0")), g.modelOutput);
         Identifier age1 = hangingTpl.createWithSuffix(block, "_age_1",
-                new TextureMapping().put(TextureSlot.create(textureKey),
+                new TextureMapping().put(slot,
                         TextureMapping.getBlockTexture(block, "_age_1")),
                 g.modelOutput);
         Identifier standing = standingTpl.createWithSuffix(block, "_standing",
-                new TextureMapping().put(TextureSlot.create(textureKey),
+                new TextureMapping().put(slot,
                         TextureMapping.getBlockTexture(block, "_age_1")),
                 g.modelOutput);
 
@@ -984,68 +1013,57 @@ public class ModModelProvider extends ModelProvider {
     }
 
     private static void crabapplePlate(BlockModelGenerators g, Block block, String texture) {
-        Identifier empty = plateTemplate("plate").createWithSuffix(block, "_counts0",
-                new TextureMapping().put(TextureSlot.create("plate"), tex(OrnPlants.MODID + ":block/plate")), g.modelOutput);
+        Identifier empty = plateTemplate("plate", PLATE).createWithSuffix(block, "_counts0",
+                new TextureMapping().put(PLATE, tex(OrnPlants.MODID + ":block/plate")), g.modelOutput);
 
         Identifier[] models = new Identifier[4];
         for (int c = 1; c <= 3; c++) {
             String parent = c == 3 ? "crabapple_plate" : "crabapple_plate_" + c;
-            models[c] = plateTemplate(parent).createWithSuffix(block, "_counts" + c,
+            models[c] = plateTemplate(parent, CRABAPPLE, PLATE).createWithSuffix(block, "_counts" + c,
                     new TextureMapping()
-                            .put(TextureSlot.create("crabapple"), tex(OrnPlants.MODID + ":block/" + texture))
-                            .put(TextureSlot.create("plate"), tex(OrnPlants.MODID + ":block/plate")),
+                            .put(CRABAPPLE, tex(OrnPlants.MODID + ":block/" + texture))
+                            .put(PLATE, tex(OrnPlants.MODID + ":block/plate")),
                     g.modelOutput);
         }
 
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
-                .with(PropertyDispatch.initial(FruitPlateBlock.FACING, CrabapplePlateBlock.COUNTS)
-                        .generate((_, counts) -> BlockModelGenerators.plainVariant(counts == 0 ? empty : models[counts])))
+                .with(PropertyDispatch.initial(CrabapplePlateBlock.COUNTS)
+                        .generate((counts) -> BlockModelGenerators.plainVariant(counts == 0 ? empty : models[counts])))
                 .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
         g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    private static void fruitPlate(BlockModelGenerators g, Block block, String parentModel, String key, String texture) {
-        Identifier empty = plateTemplate("plate").createWithSuffix(block, "_counts0",
-                new TextureMapping().put(TextureSlot.create("plate"), tex(OrnPlants.MODID + ":block/plate")), g.modelOutput);
+    private static void fruitPlate(BlockModelGenerators g, Block block, String parentModel, TextureSlot slot, String texture) {
+        Identifier empty = plateTemplate("plate", PLATE).createWithSuffix(block, "_counts0",
+                new TextureMapping().put(PLATE, tex(OrnPlants.MODID + ":block/plate")), g.modelOutput);
 
         Identifier[] models = new Identifier[5];
         for (int c = 1; c <= 4; c++) {
             String parent = c == 4 ? parentModel : parentModel + "_" + c;
-            models[c] = plateTemplate(parent).createWithSuffix(block, "_counts" + c,
+            models[c] = plateTemplate(parent, slot, PLATE).createWithSuffix(block, "_counts" + c,
                     new TextureMapping()
-                            .put(TextureSlot.create(key), tex(OrnPlants.MODID + ":block/" + texture))
-                            .put(TextureSlot.create("plate"), tex(OrnPlants.MODID + ":block/plate")),
+                            .put(slot, tex(OrnPlants.MODID + ":block/" + texture))
+                            .put(PLATE, tex(OrnPlants.MODID + ":block/plate")),
                     g.modelOutput);
         }
 
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
-                .with(PropertyDispatch.initial(FruitPlateBlock.FACING, PeachPlateBlock.COUNTS)
-                        .generate((_, counts) -> BlockModelGenerators.plainVariant(counts == 0 ? empty : models[counts])))
+                .with(PropertyDispatch.initial(PeachPlateBlock.COUNTS)
+                        .generate(counts -> BlockModelGenerators.plainVariant(counts == 0 ? empty : models[counts])))
                 .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
         g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    private static ModelTemplate plateTemplate(String parent) {
-        // 用两个通用槽名，通过 TextureMapping 传具体纹理
+    private static ModelTemplate plateTemplate(String parent, TextureSlot... slots) {
         return new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/" + parent)),
                 Optional.empty(),
-                TextureSlot.create("crabapple"),
-                TextureSlot.create("peach"),
-                TextureSlot.create("mei"),
-                TextureSlot.create("plate"));
+                slots);
     }
 
     private static void lotus(BlockModelGenerators g, Block block) {
         String base = BuiltInRegistries.BLOCK.getKey(block).getPath();
         Identifier bottom = Identifier.parse(OrnPlants.MODID + ":block/lotus_stem");
-
-        ModelTemplate topTemplate = new ModelTemplate(
-                Optional.of(Identifier.parse(OrnPlants.MODID + ":block/lotus_petals")),
-                Optional.empty(),
-                TextureSlot.create("petal"),
-                TextureSlot.create("petal_small"),
-                TextureSlot.create("stem"));
 
         Identifier[] tops = new Identifier[4];
         for (int age = 0; age <= 3; age++) {
@@ -1056,11 +1074,11 @@ public class ModModelProvider extends ModelProvider {
             else if (age == 1) petalSmallTex = base + "_petal";
             else petalSmallTex = base + "_petal_small";
 
-            tops[age] = topTemplate.createWithSuffix(block, "_top_age" + age,
+            tops[age] = LOTUS_TOP_TEMPLATE.createWithSuffix(block, "_top_age" + age,
                     new TextureMapping()
-                            .put(TextureSlot.create("petal"), tex(OrnPlants.MODID + ":block/" + petalTex))
-                            .put(TextureSlot.create("petal_small"), tex(OrnPlants.MODID + ":block/" + petalSmallTex))
-                            .put(TextureSlot.create("stem"), tex(OrnPlants.MODID + ":block/" + stemTex)),
+                            .put(PETAL, tex(OrnPlants.MODID + ":block/" + petalTex))
+                            .put(PETAL_SMALL, tex(OrnPlants.MODID + ":block/" + petalSmallTex))
+                            .put(TextureSlot.STEM, tex(OrnPlants.MODID + ":block/" + stemTex)),
                     g.modelOutput);
         }
 
@@ -1070,7 +1088,7 @@ public class ModModelProvider extends ModelProvider {
                                 half == DoubleBlockHalf.LOWER ? bottom : tops[age]))));
     }
 
-    private static void bamboo(BlockModelGenerators g, Block bamboo, String base, Block sapling, Block potted) {
+    private static void bamboo(BlockModelGenerators g, ItemModelGenerators itemModels, Block bamboo, String base, Block sapling, Block potted) {
         // 竹竿 4 型号 × 2 age
         for (int i = 1; i <= 4; i++) {
             for (int age = 0; age <= 1; age++) {
@@ -1086,24 +1104,24 @@ public class ModModelProvider extends ModelProvider {
         // 叶子
         ModelTemplate smallLeaves = new ModelTemplate(
                 Optional.of(Identifier.parse("minecraft:block/bamboo_small_leaves")),
-                Optional.empty(), TextureSlot.create("texture"), TextureSlot.create("particle"));
+                Optional.empty(), TextureSlot.TEXTURE, TextureSlot.PARTICLE);
         smallLeaves.createWithSuffix(bamboo, "_small_leaves",
                 new TextureMapping()
-                        .put(TextureSlot.create("texture"), tex(OrnPlants.MODID + ":block/" + base + "_small_leaves"))
-                        .put(TextureSlot.create("particle"), tex(OrnPlants.MODID + ":block/" + base + "_small_leaves")),
+                        .put(TextureSlot.TEXTURE, tex(OrnPlants.MODID + ":block/" + base + "_small_leaves"))
+                        .put(TextureSlot.PARTICLE, tex(OrnPlants.MODID + ":block/" + base + "_small_leaves")),
                 g.modelOutput);
 
         ModelTemplate largeLeaves = new ModelTemplate(
                 Optional.of(Identifier.parse("minecraft:block/bamboo_large_leaves")),
-                Optional.empty(), TextureSlot.create("texture"), TextureSlot.create("particle"));
+                Optional.empty(), TextureSlot.TEXTURE, TextureSlot.PARTICLE);
         largeLeaves.createWithSuffix(bamboo, "_large_leaves",
                 new TextureMapping()
-                        .put(TextureSlot.create("texture"), tex(OrnPlants.MODID + ":block/" + base + "_large_leaves"))
-                        .put(TextureSlot.create("particle"), tex(OrnPlants.MODID + ":block/" + base + "_large_leaves")),
+                        .put(TextureSlot.TEXTURE, tex(OrnPlants.MODID + ":block/" + base + "_large_leaves"))
+                        .put(TextureSlot.PARTICLE, tex(OrnPlants.MODID + ":block/" + base + "_large_leaves")),
                 g.modelOutput);
 
-        // item model 手动指向 age0 模型
-        g.registerSimpleItemModel(bamboo.asItem(), Identifier.parse(OrnPlants.MODID + ":block/" + base + "1_age0"));
+        // item model
+        itemModels.generateFlatItem(bamboo.asItem(), ModelTemplates.FLAT_ITEM);
 
         // 树苗（tinted cross，纹理用 _stage0）
         g.createCrossBlockWithDefaultItem(sapling, BlockModelGenerators.PlantType.TINTED,
@@ -1113,11 +1131,11 @@ public class ModModelProvider extends ModelProvider {
         ModelTemplate pottedTemplate = new ModelTemplate(
                 Optional.of(Identifier.parse("minecraft:block/potted_bamboo")),
                 Optional.empty(),
-                TextureSlot.create("bamboo"), TextureSlot.create("leaf"));
+                BAMBOO_SLOT, LEAF);
         Identifier pottedModel = pottedTemplate.create(potted,
                 new TextureMapping()
-                        .put(TextureSlot.create("bamboo"), tex(OrnPlants.MODID + ":block/" + base + "_stalk"))
-                        .put(TextureSlot.create("leaf"), tex(OrnPlants.MODID + ":block/" + base + "_singleleaf")),
+                        .put(BAMBOO_SLOT, tex(OrnPlants.MODID + ":block/" + base + "_stalk"))
+                        .put(LEAF, tex(OrnPlants.MODID + ":block/" + base + "_singleleaf")),
                 g.modelOutput);
         g.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(potted, BlockModelGenerators.plainVariant(pottedModel)));
     }
@@ -1129,24 +1147,24 @@ public class ModModelProvider extends ModelProvider {
         ModelTemplate bottomTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/banana_bottom")),
                 Optional.empty(),
-                TextureSlot.create("leaf"), TextureSlot.create("stem"));
+                LEAF, TextureSlot.STEM);
         ModelTemplate topTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/banana_top")),
                 Optional.empty(),
-                TextureSlot.create("leaf"), TextureSlot.create("leaf_1"),
-                TextureSlot.create("leaf_2"), TextureSlot.create("stem"));
+                LEAF, LEAF_1,
+                LEAF_2, TextureSlot.STEM);
 
         Identifier bottomModel = bottomTpl.createWithSuffix(block, "_bottom",
                 new TextureMapping()
-                        .put(TextureSlot.create("leaf"), tex(OrnPlants.MODID + ":block/" + base + "_bottom_leaf"))
-                        .put(TextureSlot.create("stem"), tex(OrnPlants.MODID + ":block/" + base + "_bottom_stem")),
+                        .put(LEAF, tex(OrnPlants.MODID + ":block/" + base + "_bottom_leaf"))
+                        .put(TextureSlot.STEM, tex(OrnPlants.MODID + ":block/" + base + "_bottom_stem")),
                 g.modelOutput);
         Identifier topModel = topTpl.createWithSuffix(block, "_top",
                 new TextureMapping()
-                        .put(TextureSlot.create("leaf"), tex(OrnPlants.MODID + ":block/" + base + "_top_leaf"))
-                        .put(TextureSlot.create("leaf_1"), tex(OrnPlants.MODID + ":block/" + base + "_top_leaf_1"))
-                        .put(TextureSlot.create("leaf_2"), tex(OrnPlants.MODID + ":block/" + base + "_top_leaf_2"))
-                        .put(TextureSlot.create("stem"), tex(OrnPlants.MODID + ":block/" + base + "_top_stem")),
+                        .put(LEAF, tex(OrnPlants.MODID + ":block/" + base + "_top_leaf"))
+                        .put(LEAF_1, tex(OrnPlants.MODID + ":block/" + base + "_top_leaf_1"))
+                        .put(LEAF_2, tex(OrnPlants.MODID + ":block/" + base + "_top_leaf_2"))
+                        .put(TextureSlot.STEM, tex(OrnPlants.MODID + ":block/" + base + "_top_stem")),
                 g.modelOutput);
 
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
@@ -1160,7 +1178,7 @@ public class ModModelProvider extends ModelProvider {
 
     private static void leafPile(BlockModelGenerators g, Block block) {
         Identifier model = LEAF_PILE.create(block,
-                new TextureMapping().put(TextureSlot.create("leaf"), TextureMapping.getBlockTexture(block)),
+                new TextureMapping().put(LEAF, TextureMapping.getBlockTexture(block)),
                 g.modelOutput);
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block, BlockModelGenerators.plainVariant(model))
                 .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
@@ -1172,21 +1190,21 @@ public class ModModelProvider extends ModelProvider {
         Material tex = tex(OrnPlants.MODID + ":block/" + base);
 
         TextureMapping mapping = new TextureMapping()
-                .put(TextureSlot.create("front"), tex)
-                .put(TextureSlot.create("back"), tex)
-                .put(TextureSlot.create("side"), tex)
-                .put(TextureSlot.create("silk"), tex);
+                .put(TextureSlot.FRONT, tex)
+                .put(TextureSlot.BACK, tex)
+                .put(TextureSlot.SIDE, tex)
+                .put(SILK, tex);
 
         ModelTemplate baseTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/xiangnang")),
                 Optional.empty(),
-                TextureSlot.create("front"), TextureSlot.create("back"),
-                TextureSlot.create("side"), TextureSlot.create("silk"));
+                TextureSlot.FRONT, TextureSlot.BACK,
+                TextureSlot.SIDE, SILK);
         ModelTemplate hangingTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/xiangnang_hanging")),
                 Optional.empty(),
-                TextureSlot.create("front"), TextureSlot.create("back"),
-                TextureSlot.create("side"), TextureSlot.create("silk"));
+                TextureSlot.FRONT, TextureSlot.BACK,
+                TextureSlot.SIDE, SILK);
 
         Identifier baseModel = baseTpl.create(block, mapping, g.modelOutput);
         Identifier hangingModel = hangingTpl.createWithSuffix(block, "_hanging", mapping, g.modelOutput);

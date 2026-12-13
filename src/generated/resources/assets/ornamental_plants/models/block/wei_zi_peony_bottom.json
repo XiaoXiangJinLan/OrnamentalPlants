@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "ornamental_plants:block/wei_zi_peony_bottom"
+  }
+}

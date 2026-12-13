@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ornamental_plants:block/chinese_parasol_slab"
+    },
+    "type=double": {
+      "model": "ornamental_plants:block/chinese_parasol_planks"
+    },
+    "type=top": {
+      "model": "ornamental_plants:block/chinese_parasol_slab_top"
+    }
+  }
+}

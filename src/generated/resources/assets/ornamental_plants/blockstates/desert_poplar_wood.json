@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ornamental_plants:block/desert_poplar_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ornamental_plants:block/desert_poplar_wood"
+    },
+    "axis=z": {
+      "model": "ornamental_plants:block/desert_poplar_wood",
+      "x": 90
+    }
+  }
+}

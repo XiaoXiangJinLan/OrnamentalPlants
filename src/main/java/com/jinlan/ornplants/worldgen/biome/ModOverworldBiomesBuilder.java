@@ -90,7 +90,7 @@ public class ModOverworldBiomesBuilder {
     };
 
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_MOD = new ResourceKey[][]{
-            {ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,      null},
+            {ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  null},
             {ModBiomes.PEONY_SEA,           ModBiomes.PEONY_SEA,           ModBiomes.COLORED_FOREST,      ModBiomes.COLORED_FOREST,      ModBiomes.LONGEVITY_FOREST},
             {ModBiomes.FLOWERS_GROVE,       ModBiomes.FLOWERS_GROVE,       ModBiomes.CAMELLIA_VALLEY,     ModBiomes.CAMELLIA_VALLEY,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
             {null,                          null,                          null,                          ModBiomes.WISTERIA_VALLEY,     ModBiomes.WISTERIA_VALLEY},

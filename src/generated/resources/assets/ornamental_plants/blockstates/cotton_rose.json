@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ornamental_plants:block/cotton_rose_bottom"
+    },
+    "half=upper": {
+      "model": "ornamental_plants:block/cotton_rose_top"
+    }
+  }
+}

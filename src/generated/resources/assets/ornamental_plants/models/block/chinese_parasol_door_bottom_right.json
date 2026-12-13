@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "ornamental_plants:block/chinese_parasol_door_bottom",
+    "top": "ornamental_plants:block/chinese_parasol_door_top"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/bamboo_large_leaves",
+  "textures": {
+    "particle": "ornamental_plants:block/black_bamboo_large_leaves",
+    "texture": "ornamental_plants:block/black_bamboo_large_leaves"
+  }
+}

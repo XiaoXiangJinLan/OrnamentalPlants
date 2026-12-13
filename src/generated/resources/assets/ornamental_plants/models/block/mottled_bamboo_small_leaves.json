@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/bamboo_small_leaves",
+  "textures": {
+    "particle": "ornamental_plants:block/mottled_bamboo_small_leaves",
+    "texture": "ornamental_plants:block/mottled_bamboo_small_leaves"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:muxue_grass"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:tall_muxue_grass",
+            "Properties": {
+              "half": "lower",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 4
+        }
+      ]
+    }
+  }
+}

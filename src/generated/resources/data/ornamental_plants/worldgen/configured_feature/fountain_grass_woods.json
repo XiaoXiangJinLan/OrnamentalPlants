@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:fountain_grass"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:purple_fountain_grass"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

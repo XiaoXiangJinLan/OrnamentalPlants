@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ornamental_plants:block/purple_leaf_plum_slab"
+    },
+    "type=double": {
+      "model": "ornamental_plants:block/purple_leaf_plum_planks"
+    },
+    "type=top": {
+      "model": "ornamental_plants:block/purple_leaf_plum_slab_top"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ornamental_plants:block/double_pink_mei_log",
+    "side": "ornamental_plants:block/double_pink_mei_log"
+  }
+}

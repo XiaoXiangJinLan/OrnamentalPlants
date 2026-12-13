@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ornamental_plants:block/osmanthus_slab"
+    },
+    "type=double": {
+      "model": "ornamental_plants:block/osmanthus_planks"
+    },
+    "type=top": {
+      "model": "ornamental_plants:block/osmanthus_slab_top"
+    }
+  }
+}

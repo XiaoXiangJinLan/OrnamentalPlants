@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ornamental_plants:block/gold_sand"
+      },
+      {
+        "model": "ornamental_plants:block/gold_sand",
+        "y": 90
+      },
+      {
+        "model": "ornamental_plants:block/gold_sand",
+        "y": 180
+      },
+      {
+        "model": "ornamental_plants:block/gold_sand",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "ornamental_plants:block/pink_crape_myrtle_bottom"
+  }
+}

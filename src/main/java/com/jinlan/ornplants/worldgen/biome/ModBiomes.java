@@ -7,6 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BiomeDefaultFeatures;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.data.worldgen.placement.AquaticPlacements;
+import net.minecraft.data.worldgen.placement.VegetationPlacements;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
@@ -22,8 +23,8 @@ import net.minecraft.world.level.biome.MobSpawnSettings;
 import net.minecraft.world.level.levelgen.GenerationStep;
 
 public class ModBiomes {
-    public static final ResourceKey<Biome> RED_MEI_FOREST = ResourceKey.create(Registries.BIOME,
-            Identifier.parse(OrnPlants.MODID + ":" + "red_mei_forest"));
+    public static final ResourceKey<Biome> WHITE_SNOW_RED_MEI = ResourceKey.create(Registries.BIOME,
+            Identifier.parse(OrnPlants.MODID + ":" + "white_snow_red_mei"));
     public static final ResourceKey<Biome> FRAGRANT_SNOW_SEA = ResourceKey.create(Registries.BIOME,
             Identifier.parse(OrnPlants.MODID + ":" + "fragrant_snow_sea"));
     public static final ResourceKey<Biome> SNOW_GREETS_SPRING = ResourceKey.create(Registries.BIOME,
@@ -94,8 +95,8 @@ public class ModBiomes {
             Identifier.parse(OrnPlants.MODID + ":" + "purple_land"));
     public static final ResourceKey<Biome> YELLOW_LAND = ResourceKey.create(Registries.BIOME,
             Identifier.parse(OrnPlants.MODID + ":" + "yellow_land"));
-    public static final ResourceKey<Biome> THE_LAND_OF_ABUNDANCE = ResourceKey.create(Registries.BIOME,
-            Identifier.parse(OrnPlants.MODID + ":" + "the_land_of_abundance"));
+    public static final ResourceKey<Biome> TIANFU_GUO = ResourceKey.create(Registries.BIOME,
+            Identifier.parse(OrnPlants.MODID + ":" + "tianfu_guo"));
     public static final ResourceKey<Biome> PURPLE_CLOUD = ResourceKey.create(Registries.BIOME,
             Identifier.parse(OrnPlants.MODID + ":" + "purple_cloud"));
     public static final ResourceKey<Biome> SPRING_RIVER = ResourceKey.create(Registries.BIOME,
@@ -128,7 +129,7 @@ public class ModBiomes {
             Identifier.parse(OrnPlants.MODID + ":" + "suyu_caves"));
 
     public static void bootstrap(BootstrapContext<Biome> context) {
-        context.register(RED_MEI_FOREST, meiForest(context, true, false));
+        context.register(WHITE_SNOW_RED_MEI, meiForest(context, true, false));
         context.register(FRAGRANT_SNOW_SEA, meiForest(context, false, false));
         context.register(SNOW_GREETS_SPRING, meiForest(context, false, true));
         context.register(HANDONG_LAYUE, coldBiome(context));
@@ -160,7 +161,7 @@ public class ModBiomes {
         context.register(MISCANTHUS_FIELDS, miscanthusFields(context, false));
         context.register(GINKGO_FOREST, miscanthusFields(context, true));
         context.register(CROPS_GREEN, plainBiome(context, true));
-        context.register(THE_LAND_OF_ABUNDANCE, plainBiome(context, false));
+        context.register(TIANFU_GUO, plainBiome(context, false));
         context.register(PINK_LAND, landBiome(context, true, false, false));
         context.register(WHITE_LAND, landBiome(context, false, true, false));
         context.register(PURPLE_LAND, landBiome(context, false, false, true));
@@ -182,7 +183,7 @@ public class ModBiomes {
         context.register(SUYU_CAVES, cavesBiome(context, true));
     }
 
-    private static Biome.BiomeBuilder baseBiome(float temperature, float downfall, int waterColor, int waterFogColor, int skyColor, int fogColor) {
+    private static Biome.BiomeBuilder baseBiome(float temperature, float downfall, int waterFogColor, int skyColor, int fogColor) {
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(true)
                 .temperature(temperature)
@@ -191,7 +192,7 @@ public class ModBiomes {
                 .setAttribute(EnvironmentAttributes.SKY_COLOR, skyColor)
                 .setAttribute(EnvironmentAttributes.FOG_COLOR, fogColor)
                 .setAttribute(EnvironmentAttributes.AMBIENT_SOUNDS, AmbientSounds.LEGACY_CAVE_SETTINGS)
-                .specialEffects(new BiomeSpecialEffects.Builder().waterColor(waterColor).build());
+                .specialEffects(new BiomeSpecialEffects.Builder().waterColor(4159204).build());
     }
 
     public static void globalOverworldGeneration(BiomeGenerationSettings.Builder builder) {
@@ -246,7 +247,7 @@ public class ModBiomes {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FERN_1);
         }
         float f = isSpring ? 0.05f : 0.0f;
-        return baseBiome(f,0.8f, 4159204, 329011, 8560639, 12638463)
+        return baseBiome(f,0.8f, 329011, 8560639, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -268,7 +269,7 @@ public class ModBiomes {
         BiomeDefaultFeatures.addDefaultSoftDisks(biomeBuilder);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.WINTERSWEET_COLD);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FERN_1);
-        return baseBiome(-0.4f, 0.4f, 4159204, 329011, 8560639, 12638463)
+        return baseBiome(-0.4f, 0.4f, 329011, 8560639, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -306,9 +307,10 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, AquaticPlacements.SEAGRASS_RIVER);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.PEACH_PETALS);
 
-        return baseBiome(0.6f, 0.8f, 0x93A0F3, 0x925F9B, 0xFFCCDD, 0xFFE5EA)
+        return baseBiome(0.6f, 0.8f, 0x925F9B, 0xFFCCDD, 0xFFE5EA)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
+                .specialEffects((new BiomeSpecialEffects.Builder()).waterColor(0x93A0F3).build())
                 .build();
     }
 
@@ -353,7 +355,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.WINTER_CYMBIDIUM_FOREST_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FOREST_1);
 
-        return baseBiome(0.7f, 0.8f, 4159204, 329011, 7972607, 12638463)
+        return baseBiome(0.7f, 0.8f, 329011, 7972607, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .build();
@@ -400,10 +402,10 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FOREST_2);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
 
-        return baseBiome(0.5f, 0.6f, 4159204, 329011, 7972607, 12638463)
+        return baseBiome(0.5f, 0.6f, 329011, 7972607, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .grassColorOverride(isColored ? 16763904 : 0xFFAF00).foliageColorOverride(0xF58931).build())
+                        .waterColor(4159204).grassColorOverride(isColored ? 16763904 : 0xFFAF00).foliageColorOverride(0xF58931).build())
                 .build();
     }
 
@@ -500,11 +502,11 @@ public class ModBiomes {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_GROVE);
         }
 
-        return baseBiome(0.7f, 0.8f, 6141935, 6141935, 8103167, 12638463)
+        return baseBiome(0.7f, 0.8f, 6141935, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .foliageColorOverride(0xFFB0B0).build())
+                        .waterColor(6141935).foliageColorOverride(0xFFB0B0).build())
                 .build();
     }
 
@@ -540,7 +542,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_VALLY);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
 
-        return baseBiome(0.7f, 0.8f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(0.7f, 0.8f, 329011, 8103167, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -562,7 +564,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_HIGHLAND);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
 
-        return baseBiome(0.5f, 0.4f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(0.5f, 0.4f, 329011, 8103167, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -602,10 +604,10 @@ public class ModBiomes {
         }
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.7f, 0.4f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.7f, 0.4f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .foliageColorOverride(0xFFCDEB).build())
+                        .waterColor(4159204).foliageColorOverride(0xFFCDEB).build())
                 .build();
     }
 
@@ -648,7 +650,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.7f, 0.4f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.7f, 0.4f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -677,7 +679,9 @@ public class ModBiomes {
         BiomeDefaultFeatures.addDefaultOres(biomeBuilder);
         BiomeDefaultFeatures.addDefaultSoftDisks(biomeBuilder);
         BiomeDefaultFeatures.addDefaultMushrooms(biomeBuilder);
-        BiomeDefaultFeatures.addDefaultExtraVegetation(biomeBuilder, true);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, VegetationPlacements.PATCH_PUMPKIN);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, VegetationPlacements.PATCH_SUGAR_CANE);
+        BiomeDefaultFeatures.addMangroveSwampExtraVegetation(biomeBuilder);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.LOTUS_PLACED);
         if (isYunmeng) {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.SUMMER_CYMBIDIUM_YUNMENG_PLACED);
@@ -691,9 +695,8 @@ public class ModBiomes {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FURONG);
         }
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_FERN_2);
-        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, AquaticPlacements.SEAGRASS_SWAMP);
 
-        return baseBiome(0.5f, 0.8f, 4159204, 329011, 8233983, 12638463)
+        return baseBiome(0.5f, 0.8f, 329011, 8233983, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_SWAMP))
                 .setAttribute(EnvironmentAttributes.INCREASED_FIRE_BURNOUT, true)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
@@ -734,7 +737,7 @@ public class ModBiomes {
         }
         float t = isGold ? 1.5f : 2.0f;
         float f = isTamarisk ? 0.2f : 0.0f;
-        return baseBiome(t, f, 4159204, 329011, 7254527, 12638463)
+        return baseBiome(t, f, 329011, 7254527, 12638463)
                 .hasPrecipitation(false)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_DESERT))
                 .setAttribute(EnvironmentAttributes.SNOW_GOLEM_MELTS, true)
@@ -779,10 +782,10 @@ public class ModBiomes {
         }
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.7f, 0.4f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.7f, 0.4f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .foliageColorOverride(0xE00A0A).build())
+                        .waterColor(4159204).foliageColorOverride(0xE00A0A).build())
                 .build();
     }
 
@@ -822,10 +825,10 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.7f, 0.4f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.7f, 0.4f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .grassColorOverride(11983713).foliageColorOverride(11983713).build())
+                        .waterColor(4159204).grassColorOverride(11983713).foliageColorOverride(11983713).build())
                 .build();
     }
 
@@ -861,7 +864,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.SMALL_CAMPHOR_WOODS_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_WOODS);
 
-        return baseBiome(0.6f, 0.8f, 4159204, 329011, 7972607, 12638463)
+        return baseBiome(0.6f, 0.8f, 329011, 7972607, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .build();
@@ -891,10 +894,10 @@ public class ModBiomes {
         }
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.7f, 0.7f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.7f, 0.7f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .grassColorOverride(0xEBE17D).foliageColorOverride(0xECC333).build())
+                        .waterColor(4159204).grassColorOverride(0xEBE17D).foliageColorOverride(0xECC333).build())
                 .build();
     }
 
@@ -934,7 +937,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
 
-        return baseBiome(0.8f, 0.8f, 4159204, 329011, 7907327, 12638463)
+        return baseBiome(0.8f, 0.8f, 329011, 7907327, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
     }
 
@@ -981,12 +984,13 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.LOCAL_MODIFICATIONS, ModPlacedFeatures.GLOWSTONE_GRASS);
 
         BiomeSpecialEffects.Builder effectsBuilder = new BiomeSpecialEffects.Builder();
+        effectsBuilder.waterColor(4159204);
         if (isBlue) {
             effectsBuilder.foliageColorOverride(0xA7A7E9);
         } else if (!isWhite) {
             effectsBuilder.foliageColorOverride(0xAF8EDA);
         }
-        return baseBiome(0.9f, 0.9f, 4159204, 329011, 7842047, 12638463)
+        return baseBiome(0.9f, 0.9f, 329011, 7842047, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .setAttribute(EnvironmentAttributes.INCREASED_FIRE_BURNOUT, true)
                 .specialEffects(effectsBuilder.build())
@@ -1015,11 +1019,11 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.PURPLE_MOTH_ORCHID_CLOUD_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_WOODS);
 
-        return baseBiome(0.7f, 0.6f, 4159204, 329011, 0xCAA8E5, 0xEFD7F7)
+        return baseBiome(0.7f, 0.6f, 329011, 0xCAA8E5, 0xEFD7F7)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .foliageColorOverride(0xD06E96).build())
+                        .waterColor(4159204).foliageColorOverride(0xD06E96).build())
                 .build();
     }
 
@@ -1066,11 +1070,12 @@ public class ModBiomes {
 
         float f = isSnow ? 0.0f : 0.5f;
         BiomeSpecialEffects.Builder effectsBuilder = new BiomeSpecialEffects.Builder();
+        effectsBuilder.waterColor(isSnow ? 3750089 : 4159204);
         if (isAutumn) {
             effectsBuilder.grassColorOverride(0xFFE050);
             effectsBuilder.foliageColorOverride(0xE03010);
         }
-        return baseBiome(f, 0.6f, isSnow ? 3750089 : 4159204, 329011, isSnow ? 0xA3C0FF : 8103167, 12638463)
+        return baseBiome(f, 0.6f, 329011, isSnow ? 0xA3C0FF : 8103167, 12638463)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects(effectsBuilder.build())
                 .build();
@@ -1100,7 +1105,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.CHINESE_ROSE_PENGLAI_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_WOODS);
 
-        return baseBiome(0.5f, 0.5f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(0.5f, 0.5f, 329011, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .setAttribute(EnvironmentAttributes.INCREASED_FIRE_BURNOUT, true)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
@@ -1129,7 +1134,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GREEN_CALYX_MEI_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.FLAVESCENS_MEI_PLACED);
 
-        return baseBiome(-0.1f, 0.8f, 4159204, 329011, 8495359, 12638463)
+        return baseBiome(-0.1f, 0.8f, 329011, 8495359, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_GROVE))
                 .setAttribute(EnvironmentAttributes.INCREASED_FIRE_BURNOUT, true)
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build()).build();
@@ -1156,11 +1161,11 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.SPRING_PETALS_PATCH_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_WOODS);
 
-        return baseBiome(0.5f, 0.8f, 6141935, 6141935, 8103167, 12638463)
+        return baseBiome(0.5f, 0.8f, 6141935, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .grassColorOverride(11983713).foliageColorOverride(11983713).build())
+                        .waterColor(6141935).grassColorOverride(11983713).foliageColorOverride(11983713).build())
                 .build();
     }
 
@@ -1197,7 +1202,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_HIGHLAND);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
 
-        return baseBiome(0.5f, 0.4f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(0.5f, 0.4f, 329011, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .build();
@@ -1236,7 +1241,7 @@ public class ModBiomes {
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_HIGHLAND);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.TALL_GRASS);
 
-        return baseBiome(0.5f, 0.5f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(0.5f, 0.5f, 329011, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_FLOWER_FOREST))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .build();
@@ -1280,7 +1285,7 @@ public class ModBiomes {
         }
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.GRASS_PLAIN);
         float f = isWhite ? 0.3f : 0.5f;
-        return baseBiome(f, 0.5f, 4159204, 329011, 8103167, 12638463)
+        return baseBiome(f, 0.5f, 329011, 8103167, 12638463)
                 .setAttribute(EnvironmentAttributes.BACKGROUND_MUSIC, new BackgroundMusic(SoundEvents.MUSIC_BIOME_LUSH_CAVES))
                 .generationSettings(biomeBuilder.build()).mobSpawnSettings(spawnBuilder.build())
                 .build();

@@ -1,0 +1,17 @@
+{
+  "feature": "ornamental_plants:red_weeping_mei_key",
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": {
+          "Name": "ornamental_plants:red_weeping_mei_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        }
+      }
+    }
+  ]
+}

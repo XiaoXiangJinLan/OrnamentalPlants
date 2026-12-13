@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "ornamental_plants:block/green_calyx_mei_planks",
+    "side": "ornamental_plants:block/green_calyx_mei_planks",
+    "top": "ornamental_plants:block/green_calyx_mei_planks"
+  }
+}

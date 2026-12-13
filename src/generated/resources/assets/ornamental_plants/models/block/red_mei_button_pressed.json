@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "ornamental_plants:block/red_mei_planks"
+  }
+}

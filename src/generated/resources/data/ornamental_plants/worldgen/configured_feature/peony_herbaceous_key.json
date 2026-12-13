@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ornamental_plants:peony"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:light_red_peony"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:light_purple_peony"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ornamental_plants:light_yellow_peony"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

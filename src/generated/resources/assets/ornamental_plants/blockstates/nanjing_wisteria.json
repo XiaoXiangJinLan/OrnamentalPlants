@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "top=false": {
+      "model": "ornamental_plants:block/nanjing_wisteria"
+    },
+    "top=true": {
+      "model": "ornamental_plants:block/nanjing_wisteria_top"
+    }
+  }
+}

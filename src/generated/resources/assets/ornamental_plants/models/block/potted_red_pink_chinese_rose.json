@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "ornamental_plants:block/potted_red_pink_chinese_rose"
+  }
+}

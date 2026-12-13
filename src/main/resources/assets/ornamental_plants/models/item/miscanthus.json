@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "ornamental_plants:block/miscanthus_top_0"
+    "layer0": "ornamental_plants:block/miscanthus_top"
   }
 }

@@ -813,7 +813,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
 
         this.tag(ModTags.Blocks.MOTTLED_BAMBOO_PLANTABLE_ON)
                 .addTag(BlockTags.SAND)
-                .addTag(BlockTags.DIRT)
+                .addTag(BlockTags.SUPPORTS_VEGETATION)
                 .add(ModBlocks.MOTTLED_BAMBOO.get())
                 .add(ModBlocks.MOTTLED_BAMBOO_SAPLING.get())
                 .add(Blocks.GRAVEL)
@@ -821,7 +821,7 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
 
         this.tag(ModTags.Blocks.BLACK_BAMBOO_PLANTABLE_ON)
                 .addTag(BlockTags.SAND)
-                .addTag(BlockTags.DIRT)
+                .addTag(BlockTags.SUPPORTS_VEGETATION)
                 .add(ModBlocks.BLACK_BAMBOO.get())
                 .add(ModBlocks.BLACK_BAMBOO_SAPLING.get())
                 .add(Blocks.GRAVEL)

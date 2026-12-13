@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "ornamental_plants:block/ginkgo_door_bottom",
+    "top": "ornamental_plants:block/ginkgo_door_top"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ornamental_plants:block/crabapple_plate_2",
+  "textures": {
+    "crabapple": "ornamental_plants:block/golden_crabapple_age_1",
+    "plate": "ornamental_plants:block/plate"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "ornamental_plants:block/xiangnang_hanging",
+  "textures": {
+    "back": "ornamental_plants:block/mei_xiangnang",
+    "front": "ornamental_plants:block/mei_xiangnang",
+    "side": "ornamental_plants:block/mei_xiangnang",
+    "silk": "ornamental_plants:block/mei_xiangnang"
+  }
+}

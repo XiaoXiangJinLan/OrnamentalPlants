@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ornamental_plants:block/ginkgo_log_top",
+    "side": "ornamental_plants:block/ginkgo_log"
+  }
+}
