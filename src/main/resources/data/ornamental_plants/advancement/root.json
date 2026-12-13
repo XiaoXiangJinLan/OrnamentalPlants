@@ -12,7 +12,7 @@
     }
   },
   "display": {
-    "background": "ornamental_plants:textures/gui/advancement/florilegium.png",
+    "background": "ornamental_plants:textures/gui/advancements/florilegium.png",
     "description": {
       "translate": "advancement.ornamentalplants.root.description"
     },
