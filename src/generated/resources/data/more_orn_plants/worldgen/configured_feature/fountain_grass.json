@@ -60,8 +60,8 @@
         }
       ]
     },
-    "tries": 36,
-    "xz_spread": 3,
+    "tries": 66,
+    "xz_spread": 9,
     "y_spread": 2
   }
 }
