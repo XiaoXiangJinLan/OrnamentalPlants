@@ -72,6 +72,10 @@
     ],
     [
       "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
       "more_orn_plants:red_camellia_placed",
       "more_orn_plants:tall_red_camellia_placed",
       "more_orn_plants:camellia_tree_placed",

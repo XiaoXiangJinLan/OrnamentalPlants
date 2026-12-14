@@ -202,6 +202,9 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS = registerKey("fountain_grass");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_GROVE = registerKey("fountain_grass_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_WOODS = registerKey("fountain_grass_woods");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_WOODS_2 = registerKey("fountain_grass_woods_2");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_WOODS = registerKey("purple_fountain_grass_woods");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_WOODS_2 = registerKey("purple_fountain_grass_woods_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_FOUNTAIN_GRASS_LAND = registerKey("pink_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_LAND = registerKey("purple_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_FOUNTAIN_GRASS_LAND = registerKey("white_fountain_grass_land");
@@ -1385,12 +1388,33 @@ public class ModVegetationFeatures {
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
 
-        register(context, FOUNTAIN_GRASS_WOODS, Feature.FLOWER, new RandomPatchConfiguration(32, 6, 4,
+        register(context, FOUNTAIN_GRASS_WOODS, Feature.FLOWER, new RandomPatchConfiguration(128, 6, 3,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(new WeightedStateProvider(
                                 SimpleWeightedRandomList.<BlockState>builder()
-                                        .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 2)
+                                        .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 9)
                                         .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())),
+                        BlockPredicate.allOf(
+                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
+                                BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
+        register(context, FOUNTAIN_GRASS_WOODS_2, Feature.FLOWER, new RandomPatchConfiguration(16, 6, 3,
+                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.FOUNTAIN_GRASS.get())),
+                        BlockPredicate.allOf(
+                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
+                                BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
+        register(context, PURPLE_FOUNTAIN_GRASS_WOODS, Feature.FLOWER, new RandomPatchConfiguration(128, 6, 3,
+                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(new WeightedStateProvider(
+                                SimpleWeightedRandomList.<BlockState>builder()
+                                        .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                                        .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 9).build())),
+                        BlockPredicate.allOf(
+                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
+                                BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
+        register(context, PURPLE_FOUNTAIN_GRASS_WOODS_2, Feature.FLOWER, new RandomPatchConfiguration(16, 6, 3,
+                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_FOUNTAIN_GRASS.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
@@ -1421,7 +1445,7 @@ public class ModVegetationFeatures {
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
 
-        register(context, FOUNTAIN_GRASS, Feature.FLOWER, new RandomPatchConfiguration(36, 3, 2,
+        register(context, FOUNTAIN_GRASS, Feature.FLOWER, new RandomPatchConfiguration(66, 9, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(new WeightedStateProvider(
                                 SimpleWeightedRandomList.<BlockState>builder()

@@ -2,8 +2,8 @@
   "feature": "more_orn_plants:fountain_grass_woods",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 18
+      "type": "minecraft:rarity_filter",
+      "chance": 2
     },
     {
       "type": "minecraft:in_square"
