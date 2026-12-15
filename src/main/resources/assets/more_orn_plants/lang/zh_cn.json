@@ -1150,6 +1150,7 @@
   "more_orn_plants.configuration.caiyunSwordThunderMultiplier": "彩云剑雷雨伤害倍率",
   "more_orn_plants.configuration.baihuaSwordFlowerMultiplier": "百花剑花朵增伤倍率",
   "more_orn_plants.configuration.baihuaSwordFloralBiomeMultiplier": "百花剑群系增伤倍率",
+  "more_orn_plants.configuration.useBalancedWeaponDamage": "武器数值平衡",
 
   "death.attack.more_orn_plants.biome_damage": "%1$s 遭天诛地灭",
   "death.attack.more_orn_plants.biome_damage.player": "%1$s 在 %2$s 的注视下遭天诛地灭",

@@ -1150,6 +1150,7 @@
   "more_orn_plants.configuration.caiyunSwordThunderMultiplier": "彩云劍雷雨",
   "more_orn_plants.configuration.baihuaSwordFlowerMultiplier": "百花劍花朵",
   "more_orn_plants.configuration.baihuaSwordFloralBiomeMultiplier": "百花劍群系",
+  "more_orn_plants.configuration.useBalancedWeaponDamage": "武器平衡",
 
   "death.attack.more_orn_plants.biome_damage": "%1$s 遭天誅地滅",
   "death.attack.more_orn_plants.biome_damage.player": "%1$s 与 %2$s 缠斗之际，遭天誅地滅",

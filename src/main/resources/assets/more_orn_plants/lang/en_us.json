@@ -1150,6 +1150,7 @@
   "more_orn_plants.configuration.caiyunSwordThunderMultiplier": "Caiyun Sword Thunder Multiplier",
   "more_orn_plants.configuration.baihuaSwordFlowerMultiplier": "Baihua Sword Flower Multiplier",
   "more_orn_plants.configuration.baihuaSwordFloralBiomeMultiplier": "Baihua Sword Floral Biome Multiplier",
+  "more_orn_plants.configuration.useBalancedWeaponDamage": "Balanced Weapon Damage",
 
   "death.attack.more_orn_plants.biome_damage": "%1$s was erased by the force of the biome",
   "death.attack.more_orn_plants.biome_damage.player": "%1$s was erased by the force of the biome while fighting %2$s",
