@@ -65,16 +65,16 @@ public class QunfangWorldBiomesBuilder {
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_MOD = new ResourceKey[][]{
             {ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST,        ModBiomes.RED_MEI_FOREST,      ModBiomes.RED_MEI_FOREST},
             {ModBiomes.PEONY_SEA,           ModBiomes.SNOW_WOODS,          ModBiomes.GINKGO_FOREST,         ModBiomes.COLORED_FOREST,      ModBiomes.LONGEVITY_FOREST},
-            {ModBiomes.FLOWERS_FIELDS,      ModBiomes.FLOWERS_GROVE,       ModBiomes.CAMELLIA_VALLEY,       ModBiomes.CAMELLIA_VALLEY,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {ModBiomes.CAMELLIA_VALLEY,     ModBiomes.CAMELLIA_VALLEY,     ModBiomes.FLOWERS_FIELDS,        ModBiomes.FLOWERS_GROVE,       ModBiomes.THE_PEACH_BLOSSOM_SPRING},
             {ModBiomes.CROPS_GREEN,         ModBiomes.DONGLI_SCENERY,      ModBiomes.THE_LAND_OF_ABUNDANCE, ModBiomes.WISTERIA_VALLEY,     ModBiomes.WISTERIA_VALLEY},
             {ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS,   ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS}
     };
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_VARIANT_MOD = new ResourceKey[][]{
-            {ModBiomes.SNOW_GREETS_SPRING,  ModBiomes.SNOW_GREETS_SPRING, ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,    ModBiomes.SNOW_GREETS_SPRING},
-            {ModBiomes.PEONY_MEADOWS,       ModBiomes.CHINABERRY_WOODS,   ModBiomes.SWEETGUM_WOODS,       ModBiomes.WUTONG_FOREST,         ModBiomes.EVERGREEN_FOREST},
-            {ModBiomes.CRABAPPLE_GROVE,     ModBiomes.CRABAPPLE_GROVE,    ModBiomes.PINK_CAMELLIA_VALLEY, ModBiomes.RED_CAMELLIA_VALLEY,   ModBiomes.THE_PEACH_BLOSSOM_SPRING},
-            {ModBiomes.CHINESE_ROSE_FIELDS, ModBiomes.DONGLI_SCENERY,     ModBiomes.CRAPE_MYRTLE_GARDEN,  ModBiomes.WHITE_WISTERIA_VALLEY, ModBiomes.BLUE_WISTERIA_VALLEY},
-            {ModBiomes.TAMARISK_FIELDS,     ModBiomes.TAMARISK_FIELDS,    ModBiomes.TAMARISK_FIELDS,      ModBiomes.TAMARISK_FIELDS,       ModBiomes.TAMARISK_FIELDS}
+            {ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,    ModBiomes.SNOW_GREETS_SPRING},
+            {ModBiomes.PEONY_MEADOWS,        ModBiomes.CHINABERRY_WOODS,     ModBiomes.SWEETGUM_WOODS,       ModBiomes.WUTONG_FOREST,         ModBiomes.EVERGREEN_FOREST},
+            {ModBiomes.PINK_CAMELLIA_VALLEY, ModBiomes.RED_CAMELLIA_VALLEY,  ModBiomes.CRABAPPLE_GROVE,      ModBiomes.CRABAPPLE_GROVE,       ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {ModBiomes.CHINESE_ROSE_FIELDS,  ModBiomes.DONGLI_SCENERY,       ModBiomes.CRAPE_MYRTLE_GARDEN,  ModBiomes.WHITE_WISTERIA_VALLEY, ModBiomes.BLUE_WISTERIA_VALLEY},
+            {ModBiomes.TAMARISK_FIELDS,      ModBiomes.TAMARISK_FIELDS,      ModBiomes.TAMARISK_FIELDS,      ModBiomes.TAMARISK_FIELDS,       ModBiomes.TAMARISK_FIELDS}
     };
     private final ResourceKey<Biome>[][] PLATEAU_BIOMES_MOD = new ResourceKey[][]{
             {ModBiomes.HANDONG_LAYUE, ModBiomes.HANDONG_LAYUE, ModBiomes.HANDONG_LAYUE,     ModBiomes.HANDONG_LAYUE,     ModBiomes.HANDONG_LAYUE},
@@ -107,7 +107,7 @@ public class QunfangWorldBiomesBuilder {
     private final ResourceKey<Biome>[][] RIVER_BIOMES = new ResourceKey[][]{
             {ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE},
             {ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.AUTUMN_RIVER,    ModBiomes.AUTUMN_RIVER,    ModBiomes.LOTUS_RIVER},
-            {ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.LOTUS_RIVER,     ModBiomes.LOTUS_RIVER,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {ModBiomes.LOTUS_RIVER,     ModBiomes.LOTUS_RIVER,     ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.THE_PEACH_BLOSSOM_SPRING},
             {ModBiomes.SPRING_RIVER,    ModBiomes.AUTUMN_RIVER,    ModBiomes.LOTUS_RIVER,     Biomes.RIVER,              Biomes.RIVER},
             {Biomes.RIVER,              Biomes.RIVER,              Biomes.RIVER,              Biomes.RIVER,              Biomes.RIVER}
     };

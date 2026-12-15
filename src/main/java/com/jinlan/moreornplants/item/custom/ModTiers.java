@@ -17,7 +17,7 @@ public enum ModTiers implements Tier {
     ZIYING(4, 1695, 5.0F, 2.0F, 13, () -> Ingredient.of(ModItems.ZIYING_BEAD.get())),
     SUYU(4, 1695, 6.0F, 2.0F, 12, () -> Ingredient.of(ModItems.SUYU_BEAD.get())),
     ZIYU_YUANYANG(4, 1695, 5.0F, 3.0F, 12, () -> Ingredient.of(ModItems.ZIYU_YUANYANG_BEAD.get())),
-    BAIHUA(4, 100, 3.0F, 1.0F, 15, () -> Ingredient.of(ItemTags.FLOWERS));
+    BAIHUA(4, 200, 3.0F, 1.0F, 15, () -> Ingredient.of(ItemTags.FLOWERS));
 
     private final int level;
     private final int uses;

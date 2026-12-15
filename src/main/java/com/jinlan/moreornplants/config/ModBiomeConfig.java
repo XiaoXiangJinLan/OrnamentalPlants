@@ -93,6 +93,8 @@ public class ModBiomeConfig {
     public static final ForgeConfigSpec.ConfigValue<Double> BAIHUA_SWORD_FLOWER_MULTIPLIER;
     public static final ForgeConfigSpec.ConfigValue<Double> BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER;
 
+    public static final ForgeConfigSpec.BooleanValue USE_BALANCED_WEAPON_DAMAGE;
+
     static {
         // 生物群系启用设置
         BUILDER.push("Biome Enable Settings");
@@ -352,6 +354,10 @@ public class ModBiomeConfig {
         BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER = BUILDER
                 .comment("百花剑群系增伤倍率")
                 .define("baihuaSwordFloralBiomeMultiplier", 9.0);
+
+        USE_BALANCED_WEAPON_DAMAGE = BUILDER
+                .comment("使用数值平衡版本")
+                .define("useBalancedWeaponDamage", false);
         BUILDER.pop();
 
         SPEC = BUILDER.build();
