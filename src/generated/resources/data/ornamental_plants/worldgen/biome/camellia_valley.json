@@ -74,6 +74,12 @@
     ],
     [
       "minecraft:glow_lichen",
+      "minecraft:patch_bush",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_pumpkin",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_firefly_bush_near_water",
       "ornamental_plants:white_camellia_placed",
       "ornamental_plants:tall_white_camellia_placed",
       "ornamental_plants:white_camellia_tree_placed",

@@ -63,7 +63,7 @@ public class ModOverworldBiomesBuilder {
     private final ResourceKey<Biome>[][] PLATEAU_BIOMES = new ResourceKey[][]{
             {Biomes.SNOWY_PLAINS,    Biomes.SNOWY_PLAINS,    Biomes.SNOWY_PLAINS, Biomes.SNOWY_TAIGA,     Biomes.SNOWY_TAIGA},
             {Biomes.MEADOW,          Biomes.MEADOW,          Biomes.FOREST,       Biomes.TAIGA,           Biomes.OLD_GROWTH_SPRUCE_TAIGA},
-            {Biomes.MEADOW,          Biomes.MEADOW,          Biomes.MEADOW,       Biomes.MEADOW,          Biomes.DARK_FOREST},
+            {Biomes.MEADOW,          Biomes.MEADOW,          Biomes.MEADOW,       Biomes.MEADOW,          Biomes.PALE_GARDEN},
             {Biomes.SAVANNA_PLATEAU, Biomes.SAVANNA_PLATEAU, Biomes.FOREST,       Biomes.FOREST,          Biomes.JUNGLE},
             {Biomes.BADLANDS,        Biomes.BADLANDS,        Biomes.BADLANDS,     Biomes.WOODED_BADLANDS, Biomes.WOODED_BADLANDS}
     };
@@ -92,16 +92,16 @@ public class ModOverworldBiomesBuilder {
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_MOD = new ResourceKey[][]{
             {ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  ModBiomes.WHITE_SNOW_RED_MEI,  null},
             {ModBiomes.PEONY_SEA,           ModBiomes.PEONY_SEA,           ModBiomes.COLORED_FOREST,      ModBiomes.COLORED_FOREST,      ModBiomes.LONGEVITY_FOREST},
-            {ModBiomes.FLOWERS_GROVE,       ModBiomes.FLOWERS_GROVE,       ModBiomes.CAMELLIA_VALLEY,     ModBiomes.CAMELLIA_VALLEY,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {ModBiomes.CAMELLIA_VALLEY,     ModBiomes.CAMELLIA_VALLEY,     ModBiomes.FLOWERS_GROVE,       ModBiomes.FLOWERS_GROVE,       ModBiomes.THE_PEACH_BLOSSOM_SPRING},
             {null,                          null,                          null,                          ModBiomes.WISTERIA_VALLEY,     ModBiomes.WISTERIA_VALLEY},
             {ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS, ModBiomes.DESERT_POPLAR_WOODS}
     };
     private final ResourceKey<Biome>[][] MIDDLE_BIOMES_VARIANT_MOD = new ResourceKey[][]{
-            {ModBiomes.SNOW_GREETS_SPRING, ModBiomes.SNOW_GREETS_SPRING, ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,    null},
-            {ModBiomes.PEONY_MEADOWS,      ModBiomes.PEONY_MEADOWS,      ModBiomes.WUTONG_FOREST,        ModBiomes.WUTONG_FOREST,         null},
-            {ModBiomes.CRABAPPLE_GROVE,    ModBiomes.CRABAPPLE_GROVE,    ModBiomes.PINK_CAMELLIA_VALLEY, ModBiomes.RED_CAMELLIA_VALLEY,   ModBiomes.THE_PEACH_BLOSSOM_SPRING},
-            {null,                         null,                         null,                           ModBiomes.WHITE_WISTERIA_VALLEY, ModBiomes.BLUE_WISTERIA_VALLEY},
-            {ModBiomes.GOLD_COUNTRY,       ModBiomes.GOLD_COUNTRY,       ModBiomes.GOLD_COUNTRY,         ModBiomes.GOLD_COUNTRY,          ModBiomes.GOLD_COUNTRY}
+            {ModBiomes.SNOW_GREETS_SPRING,   ModBiomes.SNOW_GREETS_SPRING,  ModBiomes.SNOW_GREETS_SPRING, ModBiomes.SNOW_GREETS_SPRING,    null},
+            {ModBiomes.PEONY_MEADOWS,        ModBiomes.PEONY_MEADOWS,       ModBiomes.WUTONG_FOREST,      ModBiomes.WUTONG_FOREST,         null},
+            {ModBiomes.PINK_CAMELLIA_VALLEY, ModBiomes.RED_CAMELLIA_VALLEY, ModBiomes.CRABAPPLE_GROVE,    ModBiomes.CRABAPPLE_GROVE,       ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {null,                           null,                          null,                         ModBiomes.WHITE_WISTERIA_VALLEY, ModBiomes.BLUE_WISTERIA_VALLEY},
+            {ModBiomes.GOLD_COUNTRY,         ModBiomes.GOLD_COUNTRY,        ModBiomes.GOLD_COUNTRY,       ModBiomes.GOLD_COUNTRY,          ModBiomes.GOLD_COUNTRY}
     };
     private final ResourceKey<Biome>[][] PLATEAU_BIOMES_MOD = new ResourceKey[][]{
             {null,                                 null,                                 null,                   null,                   null},
@@ -127,7 +127,7 @@ public class ModOverworldBiomesBuilder {
     private final ResourceKey<Biome>[][] RIVER_BIOMES_MOD = new ResourceKey[][]{
             {ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE, ModBiomes.JIANGTIAN_MUXUE},
             {ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.AUTUMN_RIVER,    ModBiomes.AUTUMN_RIVER,    ModBiomes.LOTUS_RIVER},
-            {ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.LOTUS_RIVER,     ModBiomes.LOTUS_RIVER,     ModBiomes.THE_PEACH_BLOSSOM_SPRING},
+            {ModBiomes.LOTUS_RIVER,     ModBiomes.LOTUS_RIVER,     ModBiomes.SPRING_RIVER,    ModBiomes.SPRING_RIVER,    ModBiomes.THE_PEACH_BLOSSOM_SPRING},
             {null,                      null,                      null,                      null,                      null},
             {null,                      null,                      null,                      null,                      null}
     };

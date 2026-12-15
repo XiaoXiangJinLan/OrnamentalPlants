@@ -96,6 +96,8 @@ public class ModBiomeConfig {
     public static final ModConfigSpec.ConfigValue<Double> BAIHUA_SWORD_FLOWER_MULTIPLIER;
     public static final ModConfigSpec.ConfigValue<Double> BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER;
 
+    public static final ModConfigSpec.BooleanValue USE_BALANCED_WEAPON_DAMAGE;
+
     static {
         // 生物群系启用设置
         BUILDER.push("Biome Enable Settings");
@@ -295,6 +297,10 @@ public class ModBiomeConfig {
         BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER = BUILDER
                 .comment("Damage multiplier for Baihua Sword in floral biomes")
                 .define("baihuaSwordFloralBiomeMultiplier", 9.0);
+
+        USE_BALANCED_WEAPON_DAMAGE = BUILDER
+                .comment("Use balanced weapon damage values")
+                .define("useBalancedWeaponDamage", false);
         BUILDER.pop();
 
         SPEC = BUILDER.build();

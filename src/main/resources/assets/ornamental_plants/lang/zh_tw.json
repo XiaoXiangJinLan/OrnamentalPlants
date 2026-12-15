@@ -1161,6 +1161,7 @@
   "ornamental_plants.configuration.caiyunSwordThunderMultiplier": "彩雲劍雷雨傷害倍率",
   "ornamental_plants.configuration.baihuaSwordFlowerMultiplier": "百花劍花朵增傷倍率",
   "ornamental_plants.configuration.baihuaSwordFloralBiomeMultiplier": "百花劍羣系增傷倍率",
+  "ornamental_plants.configuration.useBalancedWeaponDamage": "武器數值平衡",
 
   "death.attack.ornamental_plants.biome_damage": "%1$s 遭天誅地滅",
   "death.attack.ornamental_plants.biome_damage.player": "%1$s 在 %2$s 的注視下遭天誅地滅",

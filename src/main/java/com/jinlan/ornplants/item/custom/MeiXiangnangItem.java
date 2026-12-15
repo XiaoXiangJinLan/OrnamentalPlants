@@ -17,7 +17,7 @@ public class MeiXiangnangItem extends BlockItem {
     private final int effectAmplifier;
 
     public MeiXiangnangItem(Block block, Properties properties, int effectDuration, int effectAmplifier) {
-        super(block, properties);
+        super(block, properties.useBlockDescriptionPrefix());
         this.effectDuration = effectDuration;
         this.effectAmplifier = effectAmplifier;
     }

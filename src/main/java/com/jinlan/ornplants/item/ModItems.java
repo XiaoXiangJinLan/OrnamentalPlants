@@ -15,78 +15,78 @@ public class ModItems {
             DeferredRegister.createItems(OrnPlants.MODID);
 
     public static final DeferredItem<Item> RED_MEI_SIGN =
-            ITEMS.registerItem("red_mei_sign", p -> new SignItem(ModBlocks.RED_MEI_SIGN.get(), ModBlocks.RED_MEI_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("red_mei_sign", p -> new SignItem(ModBlocks.RED_MEI_SIGN.get(), ModBlocks.RED_MEI_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> WHITE_MEI_SIGN =
-            ITEMS.registerItem("white_mei_sign", p -> new SignItem(ModBlocks.WHITE_MEI_SIGN.get(), ModBlocks.WHITE_MEI_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("white_mei_sign", p -> new SignItem(ModBlocks.WHITE_MEI_SIGN.get(), ModBlocks.WHITE_MEI_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> GREEN_CALYX_MEI_SIGN =
-            ITEMS.registerItem("green_calyx_mei_sign", p -> new SignItem(ModBlocks.GREEN_CALYX_MEI_SIGN.get(), ModBlocks.GREEN_CALYX_MEI_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("green_calyx_mei_sign", p -> new SignItem(ModBlocks.GREEN_CALYX_MEI_SIGN.get(), ModBlocks.GREEN_CALYX_MEI_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DOUBLE_PINK_MEI_SIGN =
-            ITEMS.registerItem("double_pink_mei_sign", p -> new SignItem(ModBlocks.DOUBLE_PINK_MEI_SIGN.get(), ModBlocks.DOUBLE_PINK_MEI_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("double_pink_mei_sign", p -> new SignItem(ModBlocks.DOUBLE_PINK_MEI_SIGN.get(), ModBlocks.DOUBLE_PINK_MEI_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CRABAPPLE_SIGN =
-            ITEMS.registerItem("crabapple_sign", p -> new SignItem(ModBlocks.CRABAPPLE_SIGN.get(), ModBlocks.CRABAPPLE_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("crabapple_sign", p -> new SignItem(ModBlocks.CRABAPPLE_SIGN.get(), ModBlocks.CRABAPPLE_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> APRICOT_SIGN =
-            ITEMS.registerItem("apricot_sign", p -> new SignItem(ModBlocks.APRICOT_SIGN.get(), ModBlocks.APRICOT_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("apricot_sign", p -> new SignItem(ModBlocks.APRICOT_SIGN.get(), ModBlocks.APRICOT_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PEACH_SIGN =
-            ITEMS.registerItem("peach_sign", p -> new SignItem(ModBlocks.PEACH_SIGN.get(), ModBlocks.PEACH_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("peach_sign", p -> new SignItem(ModBlocks.PEACH_SIGN.get(), ModBlocks.PEACH_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PEAR_SIGN =
-            ITEMS.registerItem("pear_sign", p -> new SignItem(ModBlocks.PEAR_SIGN.get(), ModBlocks.PEAR_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("pear_sign", p -> new SignItem(ModBlocks.PEAR_SIGN.get(), ModBlocks.PEAR_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PURPLE_LEAF_PLUM_SIGN =
-            ITEMS.registerItem("purple_leaf_plum_sign", p -> new SignItem(ModBlocks.PURPLE_LEAF_PLUM_SIGN.get(), ModBlocks.PURPLE_LEAF_PLUM_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("purple_leaf_plum_sign", p -> new SignItem(ModBlocks.PURPLE_LEAF_PLUM_SIGN.get(), ModBlocks.PURPLE_LEAF_PLUM_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> OSMANTHUS_SIGN =
-            ITEMS.registerItem("osmanthus_sign", p -> new SignItem(ModBlocks.OSMANTHUS_SIGN.get(), ModBlocks.OSMANTHUS_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("osmanthus_sign", p -> new SignItem(ModBlocks.OSMANTHUS_SIGN.get(), ModBlocks.OSMANTHUS_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> GINKGO_SIGN =
-            ITEMS.registerItem("ginkgo_sign", p -> new SignItem(ModBlocks.GINKGO_SIGN.get(), ModBlocks.GINKGO_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("ginkgo_sign", p -> new SignItem(ModBlocks.GINKGO_SIGN.get(), ModBlocks.GINKGO_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CHINESE_PARASOL_SIGN =
-            ITEMS.registerItem("chinese_parasol_sign", p -> new SignItem(ModBlocks.CHINESE_PARASOL_SIGN.get(), ModBlocks.CHINESE_PARASOL_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("chinese_parasol_sign", p -> new SignItem(ModBlocks.CHINESE_PARASOL_SIGN.get(), ModBlocks.CHINESE_PARASOL_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> SWEETGUM_SIGN =
-            ITEMS.registerItem("sweetgum_sign", p -> new SignItem(ModBlocks.SWEETGUM_SIGN.get(), ModBlocks.SWEETGUM_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("sweetgum_sign", p -> new SignItem(ModBlocks.SWEETGUM_SIGN.get(), ModBlocks.SWEETGUM_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CAMPHOR_SIGN =
-            ITEMS.registerItem("camphor_sign", p -> new SignItem(ModBlocks.CAMPHOR_SIGN.get(), ModBlocks.CAMPHOR_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("camphor_sign", p -> new SignItem(ModBlocks.CAMPHOR_SIGN.get(), ModBlocks.CAMPHOR_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DOVE_TREE_SIGN =
-            ITEMS.registerItem("dove_tree_sign", p -> new SignItem(ModBlocks.DOVE_TREE_SIGN.get(), ModBlocks.DOVE_TREE_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("dove_tree_sign", p -> new SignItem(ModBlocks.DOVE_TREE_SIGN.get(), ModBlocks.DOVE_TREE_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CHINABERRY_SIGN =
-            ITEMS.registerItem("chinaberry_sign", p -> new SignItem(ModBlocks.CHINABERRY_SIGN.get(), ModBlocks.CHINABERRY_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("chinaberry_sign", p -> new SignItem(ModBlocks.CHINABERRY_SIGN.get(), ModBlocks.CHINABERRY_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DESERT_POPLAR_SIGN =
-            ITEMS.registerItem("desert_poplar_sign", p -> new SignItem(ModBlocks.DESERT_POPLAR_SIGN.get(), ModBlocks.DESERT_POPLAR_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("desert_poplar_sign", p -> new SignItem(ModBlocks.DESERT_POPLAR_SIGN.get(), ModBlocks.DESERT_POPLAR_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CRAPE_MYRTLE_SIGN =
-            ITEMS.registerItem("crape_myrtle_sign", p -> new SignItem(ModBlocks.CRAPE_MYRTLE_SIGN.get(), ModBlocks.CRAPE_MYRTLE_WALL_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("crape_myrtle_sign", p -> new SignItem(ModBlocks.CRAPE_MYRTLE_SIGN.get(), ModBlocks.CRAPE_MYRTLE_WALL_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
 
     public static final DeferredItem<Item> RED_MEI_HANGING_SIGN =
-            ITEMS.registerItem("red_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.RED_MEI_HANGING_SIGN.get(), ModBlocks.RED_MEI_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("red_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.RED_MEI_HANGING_SIGN.get(), ModBlocks.RED_MEI_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> WHITE_MEI_HANGING_SIGN =
-            ITEMS.registerItem("white_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.WHITE_MEI_HANGING_SIGN.get(), ModBlocks.WHITE_MEI_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("white_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.WHITE_MEI_HANGING_SIGN.get(), ModBlocks.WHITE_MEI_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> GREEN_CALYX_MEI_HANGING_SIGN =
-            ITEMS.registerItem("green_calyx_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.GREEN_CALYX_MEI_HANGING_SIGN.get(), ModBlocks.GREEN_CALYX_MEI_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("green_calyx_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.GREEN_CALYX_MEI_HANGING_SIGN.get(), ModBlocks.GREEN_CALYX_MEI_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DOUBLE_PINK_MEI_HANGING_SIGN =
-            ITEMS.registerItem("double_pink_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.DOUBLE_PINK_MEI_HANGING_SIGN.get(), ModBlocks.DOUBLE_PINK_MEI_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("double_pink_mei_hanging_sign", p -> new HangingSignItem(ModBlocks.DOUBLE_PINK_MEI_HANGING_SIGN.get(), ModBlocks.DOUBLE_PINK_MEI_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CRABAPPLE_HANGING_SIGN =
-            ITEMS.registerItem("crabapple_hanging_sign", p -> new HangingSignItem(ModBlocks.CRABAPPLE_HANGING_SIGN.get(), ModBlocks.CRABAPPLE_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("crabapple_hanging_sign", p -> new HangingSignItem(ModBlocks.CRABAPPLE_HANGING_SIGN.get(), ModBlocks.CRABAPPLE_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> APRICOT_HANGING_SIGN =
-            ITEMS.registerItem("apricot_hanging_sign", p -> new HangingSignItem(ModBlocks.APRICOT_HANGING_SIGN.get(), ModBlocks.APRICOT_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("apricot_hanging_sign", p -> new HangingSignItem(ModBlocks.APRICOT_HANGING_SIGN.get(), ModBlocks.APRICOT_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PEACH_HANGING_SIGN =
-            ITEMS.registerItem("peach_hanging_sign", p -> new HangingSignItem(ModBlocks.PEACH_HANGING_SIGN.get(), ModBlocks.PEACH_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("peach_hanging_sign", p -> new HangingSignItem(ModBlocks.PEACH_HANGING_SIGN.get(), ModBlocks.PEACH_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PEAR_HANGING_SIGN =
-            ITEMS.registerItem("pear_hanging_sign", p -> new HangingSignItem(ModBlocks.PEAR_HANGING_SIGN.get(), ModBlocks.PEAR_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("pear_hanging_sign", p -> new HangingSignItem(ModBlocks.PEAR_HANGING_SIGN.get(), ModBlocks.PEAR_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> PURPLE_LEAF_PLUM_HANGING_SIGN =
-            ITEMS.registerItem("purple_leaf_plum_hanging_sign", p -> new HangingSignItem(ModBlocks.PURPLE_LEAF_PLUM_HANGING_SIGN.get(), ModBlocks.PURPLE_LEAF_PLUM_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("purple_leaf_plum_hanging_sign", p -> new HangingSignItem(ModBlocks.PURPLE_LEAF_PLUM_HANGING_SIGN.get(), ModBlocks.PURPLE_LEAF_PLUM_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> OSMANTHUS_HANGING_SIGN =
-            ITEMS.registerItem("osmanthus_hanging_sign", p -> new HangingSignItem(ModBlocks.OSMANTHUS_HANGING_SIGN.get(), ModBlocks.OSMANTHUS_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("osmanthus_hanging_sign", p -> new HangingSignItem(ModBlocks.OSMANTHUS_HANGING_SIGN.get(), ModBlocks.OSMANTHUS_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> GINKGO_HANGING_SIGN =
-            ITEMS.registerItem("ginkgo_hanging_sign", p -> new HangingSignItem(ModBlocks.GINKGO_HANGING_SIGN.get(), ModBlocks.GINKGO_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("ginkgo_hanging_sign", p -> new HangingSignItem(ModBlocks.GINKGO_HANGING_SIGN.get(), ModBlocks.GINKGO_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CHINESE_PARASOL_HANGING_SIGN =
-            ITEMS.registerItem("chinese_parasol_hanging_sign", p -> new HangingSignItem(ModBlocks.CHINESE_PARASOL_HANGING_SIGN.get(), ModBlocks.CHINESE_PARASOL_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("chinese_parasol_hanging_sign", p -> new HangingSignItem(ModBlocks.CHINESE_PARASOL_HANGING_SIGN.get(), ModBlocks.CHINESE_PARASOL_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> SWEETGUM_HANGING_SIGN =
-            ITEMS.registerItem("sweetgum_hanging_sign", p -> new HangingSignItem(ModBlocks.SWEETGUM_HANGING_SIGN.get(), ModBlocks.SWEETGUM_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("sweetgum_hanging_sign", p -> new HangingSignItem(ModBlocks.SWEETGUM_HANGING_SIGN.get(), ModBlocks.SWEETGUM_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CAMPHOR_HANGING_SIGN =
-            ITEMS.registerItem("camphor_hanging_sign", p -> new HangingSignItem(ModBlocks.CAMPHOR_HANGING_SIGN.get(), ModBlocks.CAMPHOR_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("camphor_hanging_sign", p -> new HangingSignItem(ModBlocks.CAMPHOR_HANGING_SIGN.get(), ModBlocks.CAMPHOR_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DOVE_TREE_HANGING_SIGN =
-            ITEMS.registerItem("dove_tree_hanging_sign", p -> new HangingSignItem(ModBlocks.DOVE_TREE_HANGING_SIGN.get(), ModBlocks.DOVE_TREE_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("dove_tree_hanging_sign", p -> new HangingSignItem(ModBlocks.DOVE_TREE_HANGING_SIGN.get(), ModBlocks.DOVE_TREE_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CHINABERRY_HANGING_SIGN =
-            ITEMS.registerItem("chinaberry_hanging_sign", p -> new HangingSignItem(ModBlocks.CHINABERRY_HANGING_SIGN.get(), ModBlocks.CHINABERRY_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("chinaberry_hanging_sign", p -> new HangingSignItem(ModBlocks.CHINABERRY_HANGING_SIGN.get(), ModBlocks.CHINABERRY_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> DESERT_POPLAR_HANGING_SIGN =
-            ITEMS.registerItem("desert_poplar_hanging_sign", p -> new HangingSignItem(ModBlocks.DESERT_POPLAR_HANGING_SIGN.get(), ModBlocks.DESERT_POPLAR_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("desert_poplar_hanging_sign", p -> new HangingSignItem(ModBlocks.DESERT_POPLAR_HANGING_SIGN.get(), ModBlocks.DESERT_POPLAR_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
     public static final DeferredItem<Item> CRAPE_MYRTLE_HANGING_SIGN =
-            ITEMS.registerItem("crape_myrtle_hanging_sign", p -> new HangingSignItem(ModBlocks.CRAPE_MYRTLE_HANGING_SIGN.get(), ModBlocks.CRAPE_MYRTLE_WALL_HANGING_SIGN.get(), p.stacksTo(16)));
+            ITEMS.registerItem("crape_myrtle_hanging_sign", p -> new HangingSignItem(ModBlocks.CRAPE_MYRTLE_HANGING_SIGN.get(), ModBlocks.CRAPE_MYRTLE_WALL_HANGING_SIGN.get(), p.useBlockDescriptionPrefix().stacksTo(16)));
 
     public static final DeferredItem<Item> RED_MEI_BOAT =
             ITEMS.registerItem("red_mei_boat", p -> new ModBoatItem(ModEntities.RED_MEI_BOAT.get(), p.stacksTo(1)));
@@ -181,19 +181,19 @@ public class ModItems {
             ITEMS.registerItem("crape_myrtle_wood", p -> new CrapeMyrtleLogBlockItem(ModBlocks.CRAPE_MYRTLE_WOOD.get(), p));
 
     public static final DeferredItem<Item> ORNAMENTAL_PEACH_PETALS =
-            ITEMS.registerItem("ornamental_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), p));
+            ITEMS.registerItem("ornamental_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> WILD_PEACH_PETALS =
-            ITEMS.registerItem("wild_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.WILD_PEACH_PETALS.get(), p));
+            ITEMS.registerItem("wild_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.WILD_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> CHINESE_PARASOL_LEAF_0 =
-            ITEMS.registerItem("chinese_parasol_leaf_0", p -> new PlaceOnWaterBlockItem(ModBlocks.CHINESE_PARASOL_LEAF_0.get(), p));
+            ITEMS.registerItem("chinese_parasol_leaf_0", p -> new PlaceOnWaterBlockItem(ModBlocks.CHINESE_PARASOL_LEAF_0.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> CHINESE_PARASOL_LEAF_1 =
-            ITEMS.registerItem("chinese_parasol_leaf_1", p -> new PlaceOnWaterBlockItem(ModBlocks.CHINESE_PARASOL_LEAF_1.get(), p));
+            ITEMS.registerItem("chinese_parasol_leaf_1", p -> new PlaceOnWaterBlockItem(ModBlocks.CHINESE_PARASOL_LEAF_1.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> SWEETGUM_LEAF_0 =
-            ITEMS.registerItem("sweetgum_leaf_0", p -> new PlaceOnWaterBlockItem(ModBlocks.SWEETGUM_LEAF_0.get(), p));
+            ITEMS.registerItem("sweetgum_leaf_0", p -> new PlaceOnWaterBlockItem(ModBlocks.SWEETGUM_LEAF_0.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> SWEETGUM_LEAF_1 =
-            ITEMS.registerItem("sweetgum_leaf_1", p -> new PlaceOnWaterBlockItem(ModBlocks.SWEETGUM_LEAF_1.get(), p));
+            ITEMS.registerItem("sweetgum_leaf_1", p -> new PlaceOnWaterBlockItem(ModBlocks.SWEETGUM_LEAF_1.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> GINKGO_LEAF =
-            ITEMS.registerItem("ginkgo_leaf", p -> new PlaceOnWaterBlockItem(ModBlocks.GINKGO_LEAF.get(), p));
+            ITEMS.registerItem("ginkgo_leaf", p -> new PlaceOnWaterBlockItem(ModBlocks.GINKGO_LEAF.get(), p.useBlockDescriptionPrefix()));
 
     public static final DeferredItem<Item> BAMBOO_STICK =
             ITEMS.registerItem("bamboo_stick", p -> new BambooStickItem(ModBlocks.BAMBOO_STICK.get(), p));

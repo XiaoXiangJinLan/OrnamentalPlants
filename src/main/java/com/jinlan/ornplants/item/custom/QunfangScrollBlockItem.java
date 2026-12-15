@@ -12,7 +12,7 @@ import java.util.function.Consumer;
 
 public class QunfangScrollBlockItem extends BlockItem {
     public QunfangScrollBlockItem(Block pBlock, Properties pProperties) {
-        super(pBlock, pProperties);
+        super(pBlock, pProperties.useBlockDescriptionPrefix());
     }
 
     @Override

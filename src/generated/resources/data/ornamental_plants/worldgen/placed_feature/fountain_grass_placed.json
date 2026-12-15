@@ -2,10 +2,8 @@
   "feature": "ornamental_plants:fountain_grass",
   "placement": [
     {
-      "type": "minecraft:noise_threshold_count",
-      "above_noise": 2,
-      "below_noise": 1,
-      "noise_level": 0.6
+      "type": "minecraft:rarity_filter",
+      "chance": 2
     },
     {
       "type": "minecraft:in_square"
@@ -19,14 +17,14 @@
     },
     {
       "type": "minecraft:count",
-      "count": 36
+      "count": 66
     },
     {
       "type": "minecraft:random_offset",
       "xz_spread": {
         "type": "minecraft:trapezoid",
-        "max": 3,
-        "min": -3,
+        "max": 9,
+        "min": -9,
         "plateau": 0
       },
       "y_spread": {

@@ -13,8 +13,6 @@ public class BaihuaCatRenderer extends CatRenderer {
     private static final Identifier DEFAULT_TEXTURE = Identifier.fromNamespaceAndPath(
             OrnPlants.MODID, "textures/entity/baihua_cat/baihua_cat.png");
 
-    private static final boolean USE_BABY_TEXTURE = false;
-
     public BaihuaCatRenderer(EntityRendererProvider.Context context) {
         super(context);
         this.addLayer(new BaihuaCatEyesLayer(this));
@@ -30,7 +28,7 @@ public class BaihuaCatRenderer extends CatRenderer {
         String key = baihuaCat.getTextureKey();
         if (key != null && !key.isEmpty()) {
             String base = "standard".equals(key) ? "baihua_cat" : "baihua_cat_" + key;
-            String fileName = base + (state.isBaby && USE_BABY_TEXTURE ? "_baby.png" : ".png");
+            String fileName = base + (state.isBaby ? "_baby.png" : ".png");
             state.texture = Identifier.fromNamespaceAndPath(
                     OrnPlants.MODID, "textures/entity/baihua_cat/" + fileName);
         } else {

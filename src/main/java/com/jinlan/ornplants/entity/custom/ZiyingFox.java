@@ -136,8 +136,7 @@ public class ZiyingFox extends TamableAnimal {
     protected void registerGoals() {
         // 攻击目标
         this.landTargetGoal = new NearestAttackableTargetGoal<>(
-                this, Animal.class, 10, false, false,
-                (target, _) -> target instanceof Chicken || target instanceof Rabbit
+                this, Animal.class, 10, false, false, (target, _) -> target instanceof Chicken || target instanceof Rabbit
         );
         this.turtleEggTargetGoal = new NearestAttackableTargetGoal<>(this, Turtle.class, 10, false, false, Turtle.BABY_ON_LAND_SELECTOR);
         this.fishTargetGoal = new NearestAttackableTargetGoal<>(
@@ -193,7 +192,7 @@ public class ZiyingFox extends TamableAnimal {
         this.targetSelector.addGoal(2, new OwnerHurtTargetGoal(this));
         this.targetSelector.addGoal(3, new HurtByTargetGoal(this).setAlertOthers());
 
-        this.targetSelector.addGoal(5, new NearestAttackableTargetGoal<>(this, Monster.class, true,
+        this.targetSelector.addGoal(4, new NearestAttackableTargetGoal<>(this, Monster.class, true,
                 (target, _) -> !(target instanceof Creeper) && !(target instanceof TamableAnimal && ((TamableAnimal) target).isTame())
         ));
     }
@@ -366,10 +365,10 @@ public class ZiyingFox extends TamableAnimal {
         // 如果未驯服，则添加这些攻击目标
         if (!this.isTame()) {
             if (this.landTargetGoal != null) {
-                this.targetSelector.addGoal(4, this.landTargetGoal);
+                this.targetSelector.addGoal(5, this.landTargetGoal);
             }
             if (this.turtleEggTargetGoal != null) {
-                this.targetSelector.addGoal(4, this.turtleEggTargetGoal);
+                this.targetSelector.addGoal(5, this.turtleEggTargetGoal);
             }
             if (this.fishTargetGoal != null) {
                 this.targetSelector.addGoal(6, this.fishTargetGoal);

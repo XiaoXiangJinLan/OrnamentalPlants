@@ -12,12 +12,11 @@
     }
   },
   "display": {
-    "background": "ornamental_plants:textures/gui/advancements/florilegium.png",
+    "background": "ornamental_plants:gui/advancements/florilegium",
     "description": {
       "translate": "advancement.ornamentalplants.root.description"
     },
     "icon": {
-      "count": 1,
       "id": "ornamental_plants:two_qiao_peony"
     },
     "title": {

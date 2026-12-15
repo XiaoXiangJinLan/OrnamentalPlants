@@ -40,15 +40,11 @@ public class ModVegetationFeatures {
     //flower
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_FOREST = registerKey("chrysanthemum_forest");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_KEY = registerKey("chrysanthemum_key");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_LAND = registerKey("chrysanthemum_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> XIHU_LIUYUE_KEY = registerKey("xihu_liuyue_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CHRYSANTHEMUM_KEY = registerKey("white_chrysanthemum_key");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CHRYSANTHEMUM_LAND = registerKey("white_chrysanthemum_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> BLACK_CHRYSANTHEMUM_KEY = registerKey("black_chrysanthemum_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_CHRYSANTHEMUM_KEY = registerKey("purple_chrysanthemum_key");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_CHRYSANTHEMUM_LAND = registerKey("purple_chrysanthemum_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CHRYSANTHEMUM_KEY = registerKey("pink_chrysanthemum_key");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CHRYSANTHEMUM_LAND = registerKey("pink_chrysanthemum_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_GROVE = registerKey("chrysanthemum_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_DONGLI = registerKey("chrysanthemum_dongli");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CHRYSANTHEMUM_DONGLI_2 = registerKey("chrysanthemum_dongli_2");
@@ -160,12 +156,7 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> HOLLYHOCK_TIANFU = registerKey("hollyhock_tianfu");
     public static final ResourceKey<ConfiguredFeature<?, ?>> HARDY_BANANA_KEY = registerKey("hardy_banana_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> BRANCHY_TAMARISK_KEY = registerKey("branchy_tamarisk");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BRANCHY_TAMARISK_2 = registerKey("branchy_tamarisk_2");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BRANCHY_TAMARISK_3 = registerKey("branchy_tamarisk_3");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BRANCHY_TAMARISK_GROVE = registerKey("branchy_tamarisk_grove");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BRANCHY_TAMARISK_LAND = registerKey("branchy_tamarisk_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_BRANCHY_TAMARISK = registerKey("golden_branchy_tamarisk");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_BRANCHY_TAMARISK_2 = registerKey("golden_branchy_tamarisk_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> MUXUE_GRASS_KEY = registerKey("muxue_grass_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> TALL_MUXUE_GRASS_KEY = registerKey("tall_muxue_grass_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WISTERIA = registerKey("wisteria");
@@ -195,6 +186,7 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> TALL_FLOWERS_GROVE_2 = registerKey("tall_flowers_grove_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ROSE_BUSH = registerKey("rose_bush");
     public static final ResourceKey<ConfiguredFeature<?, ?>> DANDELION = registerKey("dandelion");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_DANDELION = registerKey("golden_dandelion");
     public static final ResourceKey<ConfiguredFeature<?, ?>> BLUE_ORCHID_VALLEY = registerKey("blue_orchid_valley");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ALLIUM = registerKey("allium");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_TULIP = registerKey("white_tulip");
@@ -203,6 +195,9 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS = registerKey("fountain_grass");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_GROVE = registerKey("fountain_grass_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_WOODS = registerKey("fountain_grass_woods");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> FOUNTAIN_GRASS_WOODS_2 = registerKey("fountain_grass_woods_2");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_WOODS = registerKey("purple_fountain_grass_woods");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_WOODS_2 = registerKey("purple_fountain_grass_woods_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_FOUNTAIN_GRASS_LAND = registerKey("pink_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_FOUNTAIN_GRASS_LAND = registerKey("purple_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_FOUNTAIN_GRASS_LAND = registerKey("white_fountain_grass_land");
@@ -271,54 +266,48 @@ public class ModVegetationFeatures {
             }
         }
         register(context, PEACH_PETALS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(peachPetalsBuilder)));
-        register(context, SMALL_FLOWERS_PEACH, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.BLUE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.CHARMING_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CHINESE_AZALEA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 2)
-                                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1).build())));
-        register(context, TALL_FLOWERS_PEACH, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 2)
-                                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 2)
-                                .add(ModBlocks.COTTON_ROSE.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 2).build())));
+        register(context, SMALL_FLOWERS_PEACH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 2)
+                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.BLUE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.CHARMING_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.CHINESE_AZALEA.get().defaultBlockState(), 1)
+                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 2)
+                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 2)
+                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1).build())));
+        register(context, TALL_FLOWERS_PEACH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 2)
+                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 2)
+                .add(ModBlocks.COTTON_ROSE.get().defaultBlockState(), 2)
+                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 2).build())));
 
-        register(context, CYMBIDIUM_RIVER, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 2)
-                                .add(ModBlocks.SUMMER_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.AUTUMN_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WINTER_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 2)
-                                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 1).build())));
+        register(context, CYMBIDIUM_RIVER, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 2)
+                .add(ModBlocks.SUMMER_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.AUTUMN_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.WINTER_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 2)
+                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 1).build())));
         WeightedList.Builder<BlockState> peachPetalsRiverBuilder = WeightedList.builder();
         for(int i = 1; i <= 4; ++i) {
             for (Direction direction : Direction.Plane.HORIZONTAL) {
@@ -350,32 +339,26 @@ public class ModVegetationFeatures {
         register(context, LEAF_RIVER_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(flowerBedPatchBuilder(ModBlocks.GINKGO_LEAF.get()))));
         register(context, WATERLILY_RIVER, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.LILY_PAD)));
 
-        register(context, PEONY_TREE_PENGLAI, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.TWO_QIAO_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.VERSICOLOR_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, PEONY_PENGLAI, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.COLORFUL_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LIGHT_COLORFUL_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.INK_COLORFUL_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.RED_WHITE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_WHITE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.YELLOW_WHITE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_WHITE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WU_HUA_LONG_YU_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, CHINESE_ROSE_PENGLAI, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.RED_PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.RED_YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.RED_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.YELLOW_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_TREE_PENGLAI, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.TWO_QIAO_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.VERSICOLOR_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_PENGLAI, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.COLORFUL_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.LIGHT_COLORFUL_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.INK_COLORFUL_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.RED_WHITE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_WHITE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.YELLOW_WHITE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_WHITE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.WU_HUA_LONG_YU_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_PENGLAI, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.RED_PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.RED_YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.RED_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.YELLOW_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
 
         register(context, SUMMER_CYMBIDIUM_YUNMENG, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.SUMMER_CYMBIDIUM.get())));
 
@@ -384,23 +367,19 @@ public class ModVegetationFeatures {
         register(context, WINTER_CYMBIDIUM_FOREST, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WINTER_CYMBIDIUM.get())));
         register(context, HARDY_BANANA_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.HARDY_BANANA.get())));
         register(context, LILY_OF_THE_VALLEY_FOREST, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.LILY_OF_THE_VALLEY)));
-        register(context, ORCHID_FOREST, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 2)
-                                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
+        register(context, ORCHID_FOREST, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 2)
+                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
 
-        register(context, CHRYSANTHEMUM_FOREST, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
+        register(context, CHRYSANTHEMUM_FOREST, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
 
         register(context, CHRYSANTHEMUM_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CHRYSANTHEMUM.get())));
         register(context, XIHU_LIUYUE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.XIHU_LIUYUE.get())));
@@ -433,174 +412,127 @@ public class ModVegetationFeatures {
         register(context, GLOWSTONE_1, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.GLOWSTONE)));
         register(context, GLOWSTONE_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.GLOWSTONE)));
 
-        register(context, FLOWER_SNOW_SPRING, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 3)
-                                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 1)
-                                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 2)
-                                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 2)
-                                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 3)
-                                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1).build())));
+        register(context, FLOWER_SNOW_SPRING, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 3)
+                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 1)
+                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 2)
+                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 2)
+                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 2)
+                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 3)
+                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 1).build())));
 
-        register(context, CHRYSANTHEMUM_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLD_BACKED_SCARLET_MUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GREEN_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.VIOLET_PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LIGHT_PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
-        register(context, CYMBIDIUM, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.SUMMER_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.AUTUMN_CYMBIDIUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WINTER_CYMBIDIUM.get().defaultBlockState(), 1).build())));
-        register(context, PEONY_TREE_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 3)
-                                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 3)
-                                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 3)
-                                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LUOYANG_RED_PEONY.get().defaultBlockState(), 3)
-                                .add(ModBlocks.VERSICOLOR_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.TWO_QIAO_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, PEONY_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.RED_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PURPLE_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.YELLOW_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.BLUE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GREEN_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.INK_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WU_HUA_LONG_YU_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, LIGHT_PEONY_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.LIGHT_PINK_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, INK_PEONY_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.VIOLET_PINK_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.INK_RED_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.INK_PURPLE_PEONY.get().defaultBlockState(), 1)
-                                .add(ModBlocks.OCHRE_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
-        register(context, CHINESE_ROSE_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
-        register(context, CRAPE_MYRTLE_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 2)
-                                .add(ModBlocks.RED_CRAPE_MYRTLE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 1).build())));
+        register(context, CHRYSANTHEMUM_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLD_BACKED_SCARLET_MUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.GREEN_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.VIOLET_PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.LIGHT_PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
+        register(context, CYMBIDIUM, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.SPRING_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.SUMMER_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.AUTUMN_CYMBIDIUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.WINTER_CYMBIDIUM.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_TREE_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 3)
+                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 3)
+                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 3)
+                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.LUOYANG_RED_PEONY.get().defaultBlockState(), 3)
+                .add(ModBlocks.VERSICOLOR_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.TWO_QIAO_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.RED_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.PURPLE_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.YELLOW_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.BLUE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.GREEN_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.INK_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.WU_HUA_LONG_YU_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, LIGHT_PEONY_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.LIGHT_PINK_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, INK_PEONY_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.VIOLET_PINK_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.INK_RED_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.INK_PURPLE_PEONY.get().defaultBlockState(), 1)
+                .add(ModBlocks.OCHRE_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, CRAPE_MYRTLE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 2)
+                .add(ModBlocks.RED_CRAPE_MYRTLE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 1).build())));
         register(context, COTTON_ROSE_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.COTTON_ROSE.get())));
-        register(context, CAMELLIA_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 4)
-                                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 5).build())));
-        register(context, PINK_CAMELLIA_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 4)
-                                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 5).build())));
-        register(context, WHITE_CAMELLIA_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 4)
-                                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 5).build())));
-        register(context, AZALEA_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.RED_AZALEA.get().defaultBlockState(), 3)
-                                .add(ModBlocks.MAYING_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.DEWDROP_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CHARMING_RHODODENDRON.get().defaultBlockState(), 3)
-                                .add(ModBlocks.GREAT_WHITE_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PURPLE_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PINK_RHODODENDRON.get().defaultBlockState(), 2)
-                                .add(ModBlocks.CHINESE_AZALEA.get().defaultBlockState(), 2).build())));
-        register(context, CHINESE_NARCISSUS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 3)
-                                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 2).build())));
-        register(context, HOLLYHOCK_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.ORANGE_HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_HOLLYHOCK.get().defaultBlockState(), 1).build())));
-        register(context, MOTH_ORCHID_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
-        register(context, BRANCHY_TAMARISK_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BRANCHY_TAMARISK.get())));
-        register(context, FOUNTAIN_GRASS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
-        register(context, TALL_FLOWERS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.ROSE_BUSH.defaultBlockState(), 1)
-                                .add(Blocks.PEONY.defaultBlockState(), 1).build())));
-        register(context, TALL_FLOWERS_GROVE_2, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.LILAC.defaultBlockState(), 1)
-                                .add(Blocks.SUNFLOWER.defaultBlockState(), 1).build())));
-        register(context, SMALL_FLOWERS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.DANDELION.defaultBlockState(), 1)
-                                .add(Blocks.POPPY.defaultBlockState(), 1)
-                                .add(Blocks.ALLIUM.defaultBlockState(), 1).build())));
-        register(context, SMALL_BLUE_FLOWERS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 1)
-                                .add(Blocks.CORNFLOWER.defaultBlockState(), 1).build())));
-        register(context, SMALL_WHITE_FLOWERS_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.OXEYE_DAISY.defaultBlockState(), 1)
-                                .add(Blocks.LILY_OF_THE_VALLEY.defaultBlockState(), 1)
-                                .add(Blocks.AZURE_BLUET.defaultBlockState(), 1).build())));
-        register(context, TULIP_GROVE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.RED_TULIP.defaultBlockState(), 1)
-                                .add(Blocks.ORANGE_TULIP.defaultBlockState(), 1)
-                                .add(Blocks.WHITE_TULIP.defaultBlockState(), 1)
-                                .add(Blocks.PINK_TULIP.defaultBlockState(), 1).build())));
+        register(context, CAMELLIA_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CAMELLIA.get().defaultBlockState(), 4)
+                .add(ModBlocks.TALL_CAMELLIA.get().defaultBlockState(), 5).build())));
+        register(context, PINK_CAMELLIA_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PINK_CAMELLIA.get().defaultBlockState(), 4)
+                .add(ModBlocks.TALL_PINK_CAMELLIA.get().defaultBlockState(), 5).build())));
+        register(context, WHITE_CAMELLIA_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.WHITE_CAMELLIA.get().defaultBlockState(), 4)
+                .add(ModBlocks.TALL_WHITE_CAMELLIA.get().defaultBlockState(), 5).build())));
+        register(context, AZALEA_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.RED_AZALEA.get().defaultBlockState(), 3)
+                .add(ModBlocks.MAYING_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.DEWDROP_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.CHARMING_RHODODENDRON.get().defaultBlockState(), 3)
+                .add(ModBlocks.GREAT_WHITE_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.PURPLE_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.PINK_RHODODENDRON.get().defaultBlockState(), 2)
+                .add(ModBlocks.CHINESE_AZALEA.get().defaultBlockState(), 2).build())));
+        register(context, CHINESE_NARCISSUS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_NARCISSUS.get().defaultBlockState(), 3)
+                .add(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get().defaultBlockState(), 2).build())));
+        register(context, HOLLYHOCK_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.ORANGE_HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_HOLLYHOCK.get().defaultBlockState(), 1).build())));
+        register(context, MOTH_ORCHID_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 2)
+                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
+        register(context, FOUNTAIN_GRASS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
+        register(context, TALL_FLOWERS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.ROSE_BUSH.defaultBlockState(), 1)
+                .add(Blocks.PEONY.defaultBlockState(), 1).build())));
+        register(context, TALL_FLOWERS_GROVE_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.LILAC.defaultBlockState(), 1)
+                .add(Blocks.SUNFLOWER.defaultBlockState(), 1).build())));
+        register(context, SMALL_FLOWERS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.DANDELION.defaultBlockState(), 1)
+                .add(Blocks.POPPY.defaultBlockState(), 1)
+                .add(Blocks.ALLIUM.defaultBlockState(), 1).build())));
+        register(context, SMALL_BLUE_FLOWERS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.BLUE_ORCHID.defaultBlockState(), 1)
+                .add(Blocks.CORNFLOWER.defaultBlockState(), 1).build())));
+        register(context, SMALL_WHITE_FLOWERS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.OXEYE_DAISY.defaultBlockState(), 1)
+                .add(Blocks.LILY_OF_THE_VALLEY.defaultBlockState(), 1)
+                .add(Blocks.AZURE_BLUET.defaultBlockState(), 1).build())));
+        register(context, TULIP_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.RED_TULIP.defaultBlockState(), 1)
+                .add(Blocks.ORANGE_TULIP.defaultBlockState(), 1)
+                .add(Blocks.WHITE_TULIP.defaultBlockState(), 1)
+                .add(Blocks.PINK_TULIP.defaultBlockState(), 1).build())));
         WeightedList.Builder<BlockState> oxalisBuilder = WeightedList.builder();
         for(int i = 1; i <= 4; ++i) {
             for(Direction direction : Direction.Plane.HORIZONTAL) {
@@ -634,21 +566,17 @@ public class ModVegetationFeatures {
         register(context, ZHAO_PINK_PEONY_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.ZHAO_PINK_PEONY.get())));
         register(context, DOU_GREEN_PEONY_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.DOU_GREEN_PEONY.get())));
         register(context, LUOYANG_RED_PEONY_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LUOYANG_RED_PEONY.get())));
-        register(context, PEONY_HERBACEOUS_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PEONY.get().defaultBlockState(), 5)
-                                .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 2)
-                                .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_HERBACEOUS_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PEONY.get().defaultBlockState(), 5)
+                .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 2)
+                .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
 
-        register(context, PEONY_TREE_MEADOWS, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 20)
-                                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 20)
-                                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 59)
-                                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1).build())));
+        register(context, PEONY_TREE_MEADOWS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 20)
+                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 20)
+                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 59)
+                .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1).build())));
         register(context, PEONY_PINK_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PEONY.get())));
         register(context, PEONY_LIGHT_PINK_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_PINK_PEONY.get())));
         register(context, PEONY_RED_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_RED_PEONY.get())));
@@ -664,13 +592,11 @@ public class ModVegetationFeatures {
         register(context, BLACK_BAMBOO_KEY, ModBambooFeatures.BLACK_BAMBOO.get(), new ProbabilityFeatureConfiguration(0.0F));
         register(context, BLACK_BAMBOO_GALLERY_KEY, ModBambooFeatures.BLACK_BAMBOO.get(), new ProbabilityFeatureConfiguration(0.0F));
         register(context, BLACK_BAMBOO_SAPLING_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BLACK_BAMBOO_SAPLING.get())));
-        register(context, MOTH_ORCHID_TEM_MILE, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
+        register(context, MOTH_ORCHID_TEM_MILE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.WHITE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_MOTH_ORCHID.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLDEN_MOTH_ORCHID.get().defaultBlockState(), 1).build())));
 
         WeightedList.Builder<BlockState> lotusBuilder = WeightedList.builder();
         lotusBuilder.add(ModBlocks.LOTUS_LEAF.get().defaultBlockState().setValue(LotusBlock.AGE, 3),82);
@@ -693,56 +619,40 @@ public class ModVegetationFeatures {
         register(context, LOTUS_RIVER, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(lotusBuilder2.build())));
 
         register(context, MUXUE_GRASS_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.MUXUE_GRASS.get())));
-        register(context, TALL_MUXUE_GRASS_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.MUXUE_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.TALL_MUXUE_GRASS.get().defaultBlockState(), 4).build())));
+        register(context, TALL_MUXUE_GRASS_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.MUXUE_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.TALL_MUXUE_GRASS.get().defaultBlockState(), 4).build())));
 
-        register(context, CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 9)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 9)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
         register(context, PINK_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PINK_CHINESE_ROSE.get())));
-        register(context, CHINESE_ROSE_KEY_2, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
-        register(context, PURPLE_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 9)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
-        register(context, YELLOW_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 9)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
-        register(context, WHITE_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 8).build())));
-        register(context, CHINESE_ROSE_KEY_3, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_KEY_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, PURPLE_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 9)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, YELLOW_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 9)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, WHITE_CHINESE_ROSE_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 8).build())));
+        register(context, CHINESE_ROSE_KEY_3, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
         register(context, ROSE_BUSH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.ROSE_BUSH)));
 
-        register(context, CHINESE_ROSE_WOODS_KEY, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 5)
-                                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 3)
-                                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_WOODS_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 5)
+                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 2)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 3)
+                .add(ModBlocks.YELLOW_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
 
         register(context, SMALL_CRAPE_MYRTLE_GARDEN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_SAPLING.get())));
         register(context, SMALL_RED_CRAPE_MYRTLE_GARDEN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_SAPLING.get())));
@@ -753,26 +663,25 @@ public class ModVegetationFeatures {
         register(context, PINK_CRAPE_MYRTLE_GARDEN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PINK_CRAPE_MYRTLE.get())));
         register(context, WHITE_CRAPE_MYRTLE_GARDEN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE.get())));
 
-        register(context, CHRYSANTHEMUM_DONGLI, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.BLACK_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
-        register(context, CHRYSANTHEMUM_DONGLI_2, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
-                                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.GOLD_BACKED_SCARLET_MUM.get().defaultBlockState(), 1).build())));
+        register(context, CHRYSANTHEMUM_DONGLI, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.BLACK_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHRYSANTHEMUM.get().defaultBlockState(), 1).build())));
+        register(context, CHRYSANTHEMUM_DONGLI_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHRYSANTHEMUM.get().defaultBlockState(), 1)
+                .add(ModBlocks.XIHU_LIUYUE.get().defaultBlockState(), 1)
+                .add(ModBlocks.GOLD_BACKED_SCARLET_MUM.get().defaultBlockState(), 1).build())));
 
-        register(context, FOUNTAIN_GRASS_WOODS, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 2)
-                                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
+        register(context, FOUNTAIN_GRASS_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 9)
+                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
+        register(context, FOUNTAIN_GRASS_WOODS_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.FOUNTAIN_GRASS.get())));
+        register(context, PURPLE_FOUNTAIN_GRASS_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 9).build())));
+        register(context, PURPLE_FOUNTAIN_GRASS_WOODS_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_FOUNTAIN_GRASS.get())));
 
         register(context, LILY_OF_THE_VALLEY_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.LILY_OF_THE_VALLEY)));
         register(context, CHINESE_NARCISSUS_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CHINESE_NARCISSUS.get())));
@@ -780,50 +689,38 @@ public class ModVegetationFeatures {
 
         register(context, PURPLE_MOTH_ORCHID_CLOUD, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_MOTH_ORCHID.get())));
 
-        register(context, FOUNTAIN_GRASS, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
-        register(context, CHINESE_ROSE_PLAIN, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
-                                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
+        register(context, FOUNTAIN_GRASS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.PURPLE_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_FOUNTAIN_GRASS.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_FOUNTAIN_GRASS.get().defaultBlockState(), 1).build())));
+        register(context, CHINESE_ROSE_PLAIN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_CHINESE_ROSE.get().defaultBlockState(), 1)
+                .add(ModBlocks.BAOHUA_CHINESE_ROSE.get().defaultBlockState(), 1).build())));
         register(context, MISCANTHUS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.MISCANTHUS.get())));
         register(context, AUTUMN_CYMBIDIUM_PLAIN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.AUTUMN_CYMBIDIUM.get())));
-        register(context, FLOWERS_PLAIN, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.DANDELION.defaultBlockState(), 1)
-                                .add(Blocks.ALLIUM.defaultBlockState(), 1).build())));
+        register(context, FLOWERS_PLAIN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.DANDELION.defaultBlockState(), 1)
+                .add(Blocks.ALLIUM.defaultBlockState(), 1).build())));
 
         register(context, COTTON_ROSE_TIANFU, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.COTTON_ROSE.get())));
         register(context, BAMBOO_KEY, Feature.BAMBOO, new ProbabilityFeatureConfiguration(0.0F));
-        register(context, HOLLYHOCK_TIANFU, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.PINK_HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.ORANGE_HOLLYHOCK.get().defaultBlockState(), 1)
-                                .add(ModBlocks.WHITE_HOLLYHOCK.get().defaultBlockState(), 1).build())));
+        register(context, HOLLYHOCK_TIANFU, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.PINK_HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.ORANGE_HOLLYHOCK.get().defaultBlockState(), 1)
+                .add(ModBlocks.WHITE_HOLLYHOCK.get().defaultBlockState(), 1).build())));
 
-        register(context, BRANCHY_TAMARISK_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BRANCHY_TAMARISK.get())));
         register(context, PINK_MOTH_ORCHID_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PINK_MOTH_ORCHID.get())));
-        register(context, PINK_CHRYSANTHEMUM_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PINK_CHRYSANTHEMUM.get())));
         register(context, PINK_FOUNTAIN_GRASS_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PINK_FOUNTAIN_GRASS.get())));
         register(context, PINK_WOOD_SORREL_PATCH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(flowerBedPatchBuilder(ModBlocks.PINK_WOOD_SORREL.get()))));
 
         register(context, WHITE_MOTH_ORCHID_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_MOTH_ORCHID.get())));
-        register(context, WHITE_CHRYSANTHEMUM_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_CHRYSANTHEMUM.get())));
         register(context, WHITE_FOUNTAIN_GRASS_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_FOUNTAIN_GRASS.get())));
         register(context, WHITE_TULIP, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.WHITE_TULIP)));
         register(context, WHITE_WOOD_SORREL_PATCH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(flowerBedPatchBuilder(ModBlocks.WHITE_WOOD_SORREL.get()))));
 
-        register(context, CHRYSANTHEMUM_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CHRYSANTHEMUM.get())));
         register(context, GOLDEN_MOTH_ORCHID_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GOLDEN_MOTH_ORCHID.get())));
         register(context, GOLDEN_CHINESE_NARCISSUS_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GOLDEN_CHINESE_NARCISSUS.get())));
         register(context, DANDELION, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.DANDELION)));
@@ -831,16 +728,13 @@ public class ModVegetationFeatures {
 
         register(context, PURPLE_FOUNTAIN_GRASS_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_FOUNTAIN_GRASS.get())));
         register(context, PURPLE_MOTH_ORCHID_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_MOTH_ORCHID.get())));
-        register(context, PURPLE_CHRYSANTHEMUM_LAND, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_CHRYSANTHEMUM.get())));
         register(context, ALLIUM, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.ALLIUM)));
 
         register(context, GOLDEN_MISCANTHUS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GOLDEN_MISCANTHUS.get())));
 
         register(context, BRANCHY_TAMARISK_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BRANCHY_TAMARISK.get())));
-        register(context, BRANCHY_TAMARISK_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BRANCHY_TAMARISK.get())));
-        register(context, BRANCHY_TAMARISK_3, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BRANCHY_TAMARISK.get())));
         register(context, GOLDEN_BRANCHY_TAMARISK, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GOLDEN_BRANCHY_TAMARISK.get())));
-        register(context, GOLDEN_BRANCHY_TAMARISK_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.GOLDEN_BRANCHY_TAMARISK.get())));
+        register(context, GOLDEN_DANDELION, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.GOLDEN_DANDELION)));
 
         register(context, PURPLE_MOTH_ORCHID_VALLEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PURPLE_MOTH_ORCHID.get())));
         register(context, WHITE_MOTH_ORCHID_VALLEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_MOTH_ORCHID.get())));
@@ -854,11 +748,10 @@ public class ModVegetationFeatures {
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CHINESE_WISTERIA_PLANT.get().defaultBlockState().setValue(WisteriaPlantBlock.TOP, true))).toPlace()),
                         BlockColumnConfiguration.layer(
-                                new WeightedListInt(
-                                        WeightedList.<IntProvider>builder()
-                                                .add(UniformInt.of(0, 18), 2)
-                                                .add(UniformInt.of(0, 12), 3)
-                                                .add(UniformInt.of(0, 6), 10).build()),
+                                new WeightedListInt(WeightedList.<IntProvider>builder()
+                                        .add(UniformInt.of(0, 18), 2)
+                                        .add(UniformInt.of(0, 12), 3)
+                                        .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.CHINESE_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         RandomizedIntStateProvider randomizedintstateprovider2 = new RandomizedIntStateProvider(
@@ -869,11 +762,10 @@ public class ModVegetationFeatures {
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get().defaultBlockState().setValue(WisteriaPlantBlock.TOP, true))).toPlace()),
                         BlockColumnConfiguration.layer(
-                                new WeightedListInt(
-                                        WeightedList.<IntProvider>builder()
-                                                .add(UniformInt.of(0, 18), 2)
-                                                .add(UniformInt.of(0, 12), 3)
-                                                .add(UniformInt.of(0, 6), 10).build()),
+                                new WeightedListInt(WeightedList.<IntProvider>builder()
+                                        .add(UniformInt.of(0, 18), 2)
+                                        .add(UniformInt.of(0, 12), 3)
+                                        .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider2)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         RandomizedIntStateProvider randomizedintstateprovider3 = new RandomizedIntStateProvider(
@@ -884,11 +776,10 @@ public class ModVegetationFeatures {
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get().defaultBlockState().setValue(WisteriaPlantBlock.TOP, true))).toPlace()),
                         BlockColumnConfiguration.layer(
-                                new WeightedListInt(
-                                        WeightedList.<IntProvider>builder()
-                                                .add(UniformInt.of(0, 18), 2)
-                                                .add(UniformInt.of(0, 12), 3)
-                                                .add(UniformInt.of(0, 6), 10).build()),
+                                new WeightedListInt(WeightedList.<IntProvider>builder()
+                                        .add(UniformInt.of(0, 18), 2)
+                                        .add(UniformInt.of(0, 12), 3)
+                                        .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider3)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         RandomizedIntStateProvider randomizedintstateprovider4 = new RandomizedIntStateProvider(
@@ -899,11 +790,10 @@ public class ModVegetationFeatures {
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.RED_CHINESE_WISTERIA_PLANT.get().defaultBlockState().setValue(WisteriaPlantBlock.TOP, true))).toPlace()),
                         BlockColumnConfiguration.layer(
-                                new WeightedListInt(
-                                        WeightedList.<IntProvider>builder()
-                                                .add(UniformInt.of(0, 18), 2)
-                                                .add(UniformInt.of(0, 12), 3)
-                                                .add(UniformInt.of(0, 6), 10).build()),
+                                new WeightedListInt(WeightedList.<IntProvider>builder()
+                                        .add(UniformInt.of(0, 18), 2)
+                                        .add(UniformInt.of(0, 12), 3)
+                                        .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.RED_CHINESE_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider4)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         RandomizedIntStateProvider randomizedintstateprovider5 = new RandomizedIntStateProvider(
@@ -914,11 +804,10 @@ public class ModVegetationFeatures {
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA_PLANT.get().defaultBlockState().setValue(WisteriaPlantBlock.TOP, true))).toPlace()),
                         BlockColumnConfiguration.layer(
-                                new WeightedListInt(
-                                        WeightedList.<IntProvider>builder()
-                                                .add(UniformInt.of(0, 18), 2)
-                                                .add(UniformInt.of(0, 12), 3)
-                                                .add(UniformInt.of(0, 6), 10).build()),
+                                new WeightedListInt(WeightedList.<IntProvider>builder()
+                                        .add(UniformInt.of(0, 18), 2)
+                                        .add(UniformInt.of(0, 12), 3)
+                                        .add(UniformInt.of(0, 6), 10).build()),
                                 new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA_PLANT.get())).toPlace()),
                         BlockColumnConfiguration.layer(ConstantInt.of(1), randomizedintstateprovider5)), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
         register(context, ZIYING_BEADLIGHT_CAVES, Feature.BLOCK_COLUMN, new BlockColumnConfiguration(
@@ -927,75 +816,65 @@ public class ModVegetationFeatures {
         register(context, SUYU_BEADLIGHT_CAVES, Feature.BLOCK_COLUMN, new BlockColumnConfiguration(
                 List.of(BlockColumnConfiguration.layer(ConstantInt.of(1),
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.SUYU_BEADLIGHT.get())).toPlace())), Direction.DOWN, BlockPredicate.ONLY_IN_AIR_PREDICATE, true));
-        register(context, CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
-                new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 10)
-                                .add(ModBlocks.CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
-                                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
-                                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
+        register(context, CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.CRAPE_MYRTLE.get().defaultBlockState(), 10)
+                .add(ModBlocks.CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
+                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
+                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
         register(context, MOSS_PATCH_1, Feature.VEGETATION_PATCH, new VegetationPatchConfiguration(
                 BlockTags.MOSS_REPLACEABLE, BlockStateProvider.simple(Blocks.MOSS_BLOCK),
                 PlacementUtils.inlinePlaced(holdergetter.getOrThrow(CRAPE_MYRTLE_CAVES)),
                 CaveSurface.FLOOR,
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
-        register(context, RED_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
-                new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.RED_CRAPE_MYRTLE.get().defaultBlockState(), 10)
-                                .add(ModBlocks.RED_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
-                                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
-                                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
+        register(context, RED_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.RED_CRAPE_MYRTLE.get().defaultBlockState(), 10)
+                .add(ModBlocks.RED_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
+                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
+                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
         register(context, MOSS_PATCH_2, Feature.VEGETATION_PATCH, new VegetationPatchConfiguration(
                 BlockTags.MOSS_REPLACEABLE, BlockStateProvider.simple(Blocks.MOSS_BLOCK),
                 PlacementUtils.inlinePlaced(holdergetter.getOrThrow(RED_CRAPE_MYRTLE_CAVES)),
                 CaveSurface.FLOOR,
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
-        register(context, PINK_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
-                new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 10)
-                                .add(ModBlocks.PINK_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
-                                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
-                                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
+        register(context, PINK_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.PINK_CRAPE_MYRTLE.get().defaultBlockState(), 10)
+                .add(ModBlocks.PINK_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
+                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
+                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
         register(context, MOSS_PATCH_3, Feature.VEGETATION_PATCH, new VegetationPatchConfiguration(
                 BlockTags.MOSS_REPLACEABLE, BlockStateProvider.simple(Blocks.MOSS_BLOCK),
                 PlacementUtils.inlinePlaced(holdergetter.getOrThrow(PINK_CRAPE_MYRTLE_CAVES)),
                 CaveSurface.FLOOR,
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
-        register(context, WHITE_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
-                new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 10)
-                                .add(ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
-                                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
-                                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
+        register(context, WHITE_CRAPE_MYRTLE_CAVES, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 10)
+                .add(ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
+                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
+                .add(ModBlocks.ZIYING_BEADLIGHT.get().defaultBlockState(), 1))));
         register(context, MOSS_PATCH_4, Feature.VEGETATION_PATCH, new VegetationPatchConfiguration(
                 BlockTags.MOSS_REPLACEABLE, BlockStateProvider.simple(Blocks.MOSS_BLOCK),
                 PlacementUtils.inlinePlaced(holdergetter.getOrThrow(WHITE_CRAPE_MYRTLE_CAVES)),
                 CaveSurface.FLOOR,
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
-        register(context, WHITE_CRAPE_MYRTLE_CAVES_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(
-                new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 10)
-                                .add(ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
-                                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
-                                .add(ModBlocks.SUYU_BEADLIGHT.get().defaultBlockState(), 1))));
+        register(context, WHITE_CRAPE_MYRTLE_CAVES_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(ModBlocks.WHITE_CRAPE_MYRTLE.get().defaultBlockState(), 10)
+                .add(ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get().defaultBlockState(), 50)
+                .add(Blocks.MOSS_CARPET.defaultBlockState(), 20)
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 10)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 4)
+                .add(ModBlocks.SUYU_BEADLIGHT.get().defaultBlockState(), 1))));
         register(context, MOSS_PATCH_5, Feature.VEGETATION_PATCH, new VegetationPatchConfiguration(
                 BlockTags.MOSS_REPLACEABLE, BlockStateProvider.simple(Blocks.MOSS_BLOCK),
                 PlacementUtils.inlinePlaced(holdergetter.getOrThrow(WHITE_CRAPE_MYRTLE_CAVES_2)),
@@ -1004,40 +883,28 @@ public class ModVegetationFeatures {
                 UniformInt.of(4, 7), 0.3F));
 
         register(context, GRASS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SHORT_GRASS)));
-        register(context, GRASS_WOODS, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 7)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 1).build())));
-        register(context, GRASS_FOREST_1, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 9)
-                                .add(Blocks.FERN.defaultBlockState(), 1).build())));
-        register(context, GRASS_FOREST_2, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 7)
-                                .add(Blocks.FERN.defaultBlockState(), 1).build())));
-        register(context, GRASS_FERN, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 5)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 1)
-                                .add(Blocks.FERN.defaultBlockState(), 2)
-                                .add(Blocks.LARGE_FERN.defaultBlockState(), 2).build())));
-        register(context, GRASS_FERN_1, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 4)
-                                .add(Blocks.FERN.defaultBlockState(), 1).build())));
-        register(context, GRASS_FERN_2, Feature.SIMPLE_BLOCK,
-                new SimpleBlockConfiguration(new WeightedStateProvider(
-                        WeightedList.<BlockState>builder()
-                                .add(Blocks.SHORT_GRASS.defaultBlockState(), 6)
-                                .add(Blocks.TALL_GRASS.defaultBlockState(), 1)
-                                .add(Blocks.FERN.defaultBlockState(), 2)
-                                .add(Blocks.LARGE_FERN.defaultBlockState(), 1).build())));
+        register(context, GRASS_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 7)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 1).build())));
+        register(context, GRASS_FOREST_1, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 9)
+                .add(Blocks.FERN.defaultBlockState(), 1).build())));
+        register(context, GRASS_FOREST_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 7)
+                .add(Blocks.FERN.defaultBlockState(), 1).build())));
+        register(context, GRASS_FERN, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 5)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 1)
+                .add(Blocks.FERN.defaultBlockState(), 2)
+                .add(Blocks.LARGE_FERN.defaultBlockState(), 2).build())));
+        register(context, GRASS_FERN_1, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 4)
+                .add(Blocks.FERN.defaultBlockState(), 1).build())));
+        register(context, GRASS_FERN_2, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
+                .add(Blocks.SHORT_GRASS.defaultBlockState(), 6)
+                .add(Blocks.TALL_GRASS.defaultBlockState(), 1)
+                .add(Blocks.FERN.defaultBlockState(), 2)
+                .add(Blocks.LARGE_FERN.defaultBlockState(), 1).build())));
         register(context, GRASS_0, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SHORT_GRASS)));
         register(context, TALL_GRASS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.TALL_GRASS)));
         register(context, DEAD_BUSH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.DEAD_BUSH)));

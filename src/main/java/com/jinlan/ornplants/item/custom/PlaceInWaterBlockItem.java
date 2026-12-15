@@ -12,7 +12,7 @@ import net.minecraft.world.phys.BlockHitResult;
 
 public class PlaceInWaterBlockItem extends BlockItem {
     public PlaceInWaterBlockItem(Block block, Properties properties) {
-        super(block, properties);
+        super(block, properties.useBlockDescriptionPrefix());
     }
 
     @Override

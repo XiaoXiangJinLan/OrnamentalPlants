@@ -11,7 +11,7 @@ import org.jetbrains.annotations.NotNull;
 
 public class BambooStickItem extends BlockItem {
     public BambooStickItem(Block block, Properties properties) {
-        super(block, properties);
+        super(block, properties.useBlockDescriptionPrefix());
     }
 
     @Override

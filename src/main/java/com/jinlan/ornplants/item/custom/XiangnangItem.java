@@ -10,20 +10,19 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
-import org.jetbrains.annotations.Nullable;
 
 public class XiangnangItem extends BlockItem {
     private final int effectDuration; // 效果持续时间（tick）
     private final int effectAmplifier; // 效果等级（0为基础等级）
 
     public XiangnangItem(Block block, Properties properties, int effectDuration, int effectAmplifier) {
-        super(block, properties);
+        super(block, properties.useBlockDescriptionPrefix());
         this.effectDuration = effectDuration;
         this.effectAmplifier = effectAmplifier;
     }
 
     @Override
-    public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, @Nullable EquipmentSlot slot) {
+    public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, EquipmentSlot slot) {
         super.inventoryTick(stack, level, entity, slot);
 
         if (entity instanceof LivingEntity livingEntity) {

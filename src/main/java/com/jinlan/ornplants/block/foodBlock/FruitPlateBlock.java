@@ -22,7 +22,6 @@ import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import org.jetbrains.annotations.NotNull;
 
 public class FruitPlateBlock extends HorizontalDirectionalBlock {
     public static final MapCodec<FruitPlateBlock> CODEC = simpleCodec(FruitPlateBlock::new);
@@ -33,7 +32,7 @@ public class FruitPlateBlock extends HorizontalDirectionalBlock {
     }
 
     @Override
-    protected @NotNull MapCodec<FruitPlateBlock> codec() {
+    protected MapCodec<FruitPlateBlock> codec() {
         return CODEC;
     }
 
@@ -70,31 +69,18 @@ public class FruitPlateBlock extends HorizontalDirectionalBlock {
             }
             return level.isClientSide() ? InteractionResult.CONSUME : InteractionResult.SUCCESS;
         }
-        return InteractionResult.PASS;
-    }
-
-    @Override
-    protected @NotNull InteractionResult useWithoutItem(@NotNull BlockState state, @NotNull Level level,
-                                                        @NotNull BlockPos pos, @NotNull Player player,
-                                                        @NotNull BlockHitResult hitResult) {
-        IntegerProperty countProp = getCountProperty();
-        Item fruitItem = getFruitItem();
-        if (countProp == null || fruitItem == null) {
-            return InteractionResult.PASS;
-        }
-        int count = state.getValue(countProp);
-        if (count <= 0) {
-            return InteractionResult.PASS;
-        }
-        if (!level.isClientSide()) {
-            ItemStack fruit = new ItemStack(fruitItem);
-            if (!player.getInventory().add(fruit)) {
-                player.drop(fruit, false);
+        if (stack.isEmpty() && count > 0) {
+            if (!level.isClientSide()) {
+                ItemStack fruit = new ItemStack(fruitItem);
+                if (!player.getInventory().add(fruit)) {
+                    player.drop(fruit, false);
+                }
+                level.setBlock(pos, state.setValue(countProp, count - 1), 3);
+                level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 0.5F, 1.0F);
             }
-            level.setBlock(pos, state.setValue(countProp, count - 1), 3);
-            level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 0.5F, 1.0F);
+            return level.isClientSide() ? InteractionResult.CONSUME : InteractionResult.SUCCESS;
         }
-        return level.isClientSide() ? InteractionResult.CONSUME : InteractionResult.SUCCESS;
+        return InteractionResult.PASS;
     }
 
     @Override
@@ -109,7 +95,7 @@ public class FruitPlateBlock extends HorizontalDirectionalBlock {
     }
 
     @Override
-    protected boolean hasAnalogOutputSignal(@NotNull BlockState state) {
+    protected boolean hasAnalogOutputSignal(BlockState state) {
         return true;
     }
 
@@ -124,13 +110,12 @@ public class FruitPlateBlock extends HorizontalDirectionalBlock {
     }
 
     @Override
-    @NotNull
-    public VoxelShape getShape(@NotNull BlockState state, @NotNull BlockGetter level, @NotNull BlockPos pos, @NotNull CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return SHAPE;
     }
 
     @Override
-    protected boolean isPathfindable(@NotNull BlockState state, @NotNull PathComputationType pathComputationType) {
+    protected boolean isPathfindable(BlockState state, PathComputationType pathComputationType) {
         return false;
     }
 }

@@ -26,6 +26,9 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
         this.tag(BlockTags.SAND)
                 .add(ModBlocks.GOLD_SAND.get());
 
+        this.tag(BlockTags.SUPPORTS_VEGETATION)
+                .add(ModBlocks.GOLD_SAND.get());
+
         this.tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(ModBlocks.MOTTLED_BAMBOO.get(), ModBlocks.BLACK_BAMBOO.get())
                 .add(ModBlocks.FOUNTAIN_GRASS.get(), ModBlocks.PURPLE_FOUNTAIN_GRASS.get(), ModBlocks.PINK_FOUNTAIN_GRASS.get(), ModBlocks.WHITE_FOUNTAIN_GRASS.get())

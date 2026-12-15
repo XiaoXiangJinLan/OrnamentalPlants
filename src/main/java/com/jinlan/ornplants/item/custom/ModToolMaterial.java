@@ -23,7 +23,7 @@ public final class ModToolMaterial {
     public static final ToolMaterial CAIYUN =
             new ToolMaterial(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 6666, 0.0F, 3.0F, 15, null);
     public static final ToolMaterial BAIHUA =
-            new ToolMaterial(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 100, 3.0F, 1.0F, 15, ItemTags.FLOWERS);
+            new ToolMaterial(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 200, 3.0F, 1.0F, 15, ItemTags.FLOWERS);
 
     private ModToolMaterial() {}
 }

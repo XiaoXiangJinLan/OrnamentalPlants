@@ -134,15 +134,12 @@ public class BaihuaCat extends Cat {
 
     public Identifier getEyesTextureLocation() {
         String key = this.getTextureKey();
-        String baseName;
-        if (key == null || key.isEmpty() || "standard".equals(key)) {
-            baseName = "baihua_cat_eyes.png";
-        } else {
-            baseName = "baihua_cat_" + key + "_eyes.png";
-        }
-        String suffix = this.isBaby() ? "_baby_eyes.png" : "_eyes.png";
-        String fileName = baseName + suffix;
-        return Identifier.fromNamespaceAndPath(OrnPlants.MODID, "textures/entity/baihua_cat/" + fileName);
+        String base = (key == null || key.isEmpty() || "standard".equals(key))
+                ? "baihua_cat"
+                : "baihua_cat_" + key;
+        String fileName = base + (this.isBaby() ? "_baby_eyes.png" : "_eyes.png");
+        return Identifier.fromNamespaceAndPath(OrnPlants.MODID,
+                "textures/entity/baihua_cat/" + fileName);
     }
 
     public DyeColor getCollarColor() {

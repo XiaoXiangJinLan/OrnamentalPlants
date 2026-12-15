@@ -3,6 +3,8 @@ package com.jinlan.ornplants.client;
 import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.block.QunfangPortalBlock;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.phys.AABB;
@@ -59,19 +61,22 @@ public class ClientPortalOverlay {
         if (portalTicks <= 0) return;
 
         float progress = portalTicks / (float) FADE_IN_TICKS;
-        float alpha = progress * (MAX_ALPHA / 255.0F);
-        if (alpha <= 0) return;
+        if (progress <= 0) return;
 
-        int width  = event.getGuiGraphics().guiWidth();
-        int height = event.getGuiGraphics().guiHeight();
+        int alpha = (int) (progress * MAX_ALPHA);
+        int color = (alpha << 24) | 0xFFFFFF;
 
-        // 全屏拉伸纹理：屏幕 (0,0) 到 (width,height)，纹理 (0,0) 到 (TEX_SIZE,TEX_SIZE)
-        event.getGuiGraphics().blit(
+        GuiGraphicsExtractor gui = event.getGuiGraphics();  // 26.1 中返回的就是 GuiGraphicsExtractor
+
+        gui.blit(
+                RenderPipelines.GUI_TEXTURED,
                 TEXTURE,
                 0, 0,
-                width, height,
-                0, 0,
-                TEX_SIZE, TEX_SIZE
+                0.0F, 0.0F,
+                gui.guiWidth(), gui.guiHeight(),   // 目标：全屏
+                TEX_SIZE, TEX_SIZE,                // 取样区域：整张 512×512
+                TEX_SIZE, TEX_SIZE,                // 纹理实际尺寸
+                color                              // ARGB 透明度，实现淡入渐变
         );
     }
 }

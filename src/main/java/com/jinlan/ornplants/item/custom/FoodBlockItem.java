@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.Block;
 
 public class FoodBlockItem extends BlockItem {
     public FoodBlockItem(Block block, Properties properties) {
-        super(block, properties);
+        super(block, properties.useBlockDescriptionPrefix());
     }
 
     @Override

@@ -81,6 +81,7 @@
     ],
     [
       "minecraft:glow_lichen",
+      "minecraft:patch_bush",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
@@ -88,6 +89,9 @@
       "minecraft:patch_firefly_bush_near_water",
       "ornamental_plants:autumn_cymbidium_plain_placed",
       "ornamental_plants:fountain_grass_woods",
+      "ornamental_plants:fountain_grass_woods_2",
+      "ornamental_plants:purple_fountain_grass_woods",
+      "ornamental_plants:purple_fountain_grass_woods_2",
       "ornamental_plants:chinaberry_woods_placed",
       "ornamental_plants:chinaberry_small_placed",
       "ornamental_plants:camphor_woods_placed",
