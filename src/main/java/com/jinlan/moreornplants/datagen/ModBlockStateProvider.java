@@ -1,6 +1,8 @@
 package com.jinlan.moreornplants.datagen;
 
 import com.jinlan.moreornplants.MoreOrnPlants;
+import com.jinlan.moreornplants.block.BambooBlocks.BlackBambooSaplingBlock;
+import com.jinlan.moreornplants.block.BambooBlocks.MottledBambooSaplingBlock;
 import com.jinlan.moreornplants.block.ModBlocks;
 import com.jinlan.moreornplants.block.FlowerBlocks.ModFlowerPetalsBlock;
 import com.jinlan.moreornplants.block.FlowerBlocks.WaterLotusBlock;
@@ -14,6 +16,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraftforge.client.model.generators.*;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -964,10 +967,10 @@ public class ModBlockStateProvider extends BlockStateProvider {
         simpleBlock(ModBlocks.POTTED_CUT_COTTON_ROSE.get(), models().singleTexture("potted_cut_cotton_rose", new ResourceLocation("flower_pot_cross"), "plant",
                 blockTexture(ModBlocks.CUT_COTTON_ROSE.get())).renderType("cutout"));
 
-        saplingBlock(ModBlocks.MOTTLED_BAMBOO_SAPLING, true);
+        ageSaplingBlock(ModBlocks.MOTTLED_BAMBOO_SAPLING, MottledBambooSaplingBlock.AGE, "mottled_bamboo");
         bambooModelsOnly(ModBlocks.MOTTLED_BAMBOO);
         pottedBambooBlock(ModBlocks.POTTED_MOTTLED_BAMBOO);
-        saplingBlock(ModBlocks.BLACK_BAMBOO_SAPLING, true);
+        ageSaplingBlock(ModBlocks.BLACK_BAMBOO_SAPLING, BlackBambooSaplingBlock.AGE, "black_bamboo");
         bambooModelsOnly(ModBlocks.BLACK_BAMBOO);
         pottedBambooBlock(ModBlocks.POTTED_BLACK_BAMBOO);
 
@@ -1094,29 +1097,27 @@ public class ModBlockStateProvider extends BlockStateProvider {
                 .modelForState().modelFile(topModel).addModel();
     }
 
-    private void saplingBlock(RegistryObject<Block> blockRegistryObject, boolean tinted) {
-        if (tinted) {
-            String baseName = null;
-            if (blockRegistryObject.getId() != null) {
-                baseName = blockRegistryObject.getId().getPath();
-            }
-            String textureName = null;
-            if (baseName != null) {
-                textureName = baseName.replace("_sapling", "_stage0");
-            }
-            simpleBlock(blockRegistryObject.get(),
-                    models().withExistingParent(Objects.requireNonNull(ForgeRegistries.BLOCKS.getKey(blockRegistryObject.get())).getPath(),
-                                    new ResourceLocation("block/tinted_cross"))
-                            .texture("cross", modLoc("block/" + textureName))
-                            .renderType("cutout"));
+    private void ageSaplingBlock(RegistryObject<? extends Block> block, IntegerProperty ageProperty, String textureBase) {
+        String modelBase;
+        if (block.getId() != null) {
+            modelBase = block.getId().getPath();
         } else {
-            simpleBlock(blockRegistryObject.get(),
-                models().cross(Objects.requireNonNull(ForgeRegistries.BLOCKS.getKey(blockRegistryObject.get())).getPath(),blockTexture(blockRegistryObject.get())).renderType("cutout"));
+            modelBase = null;
         }
+
+        getVariantBuilder(block.get()).forAllStates(state -> {
+            int age = state.getValue(ageProperty);
+            ModelFile model = models().withExistingParent(modelBase + "_age" + age,
+                            new ResourceLocation("block/tinted_cross"))
+                    .texture("cross", modLoc("block/" + textureBase + "_stage" + age))
+                    .renderType("cutout");
+            return ConfiguredModel.builder().modelFile(model).build();
+        });
     }
 
     private void saplingBlock(RegistryObject<Block> blockRegistryObject) {
-        saplingBlock(blockRegistryObject, false);
+        simpleBlock(blockRegistryObject.get(),
+                models().cross(Objects.requireNonNull(ForgeRegistries.BLOCKS.getKey(blockRegistryObject.get())).getPath(),blockTexture(blockRegistryObject.get())).renderType("cutout"));
     }
 
     private void flowerBlock(RegistryObject<Block> blockRegistryObject) {

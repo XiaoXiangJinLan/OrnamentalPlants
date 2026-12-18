@@ -163,6 +163,6 @@ public class MottledBambooStalkBlock extends BambooStalkBlock {
         if (chosenDir == null) {
             return;
         }
-        level.setBlock(pos.relative(chosenDir), ModBlocks.BLACK_BAMBOO_SAPLING.get().defaultBlockState(), 3);
+        level.setBlock(pos.relative(chosenDir), ModBlocks.BLACK_BAMBOO_SAPLING.get().defaultBlockState().setValue(MottledBambooSaplingBlock.AGE, 0), 3);
     }
 }
