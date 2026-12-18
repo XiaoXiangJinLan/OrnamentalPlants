@@ -1,5 +1,7 @@
 package com.jinlan.ornplants.datagen;
 
+import com.jinlan.ornplants.block.BambooBlocks.BlackBambooSaplingBlock;
+import com.jinlan.ornplants.block.BambooBlocks.MottledBambooSaplingBlock;
 import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
 import com.jinlan.ornplants.block.ModBlocks;
 import com.jinlan.ornplants.block.WeepingBlocks.PeachBlock;
@@ -907,10 +909,44 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         this.add(ModBlocks.POTTED_CUT_COTTON_ROSE.get(), createPotFlowerItemTable(ModBlocks.CUT_COTTON_ROSE));
 
         this.dropSelf(ModBlocks.MOTTLED_BAMBOO.get());
-        this.dropOther(ModBlocks.MOTTLED_BAMBOO_SAPLING.get(), ModItems.PEELED_BAMBOO_SHOOTS);
+        this.add(ModBlocks.MOTTLED_BAMBOO_SAPLING.get(), block -> LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get())
+                                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(MottledBambooSaplingBlock.AGE, 0))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get())
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(MottledBambooSaplingBlock.AGE, 1))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get()))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(MottledBambooSaplingBlock.AGE, 2)))));
         this.add(ModBlocks.POTTED_MOTTLED_BAMBOO.get(), createPotFlowerItemTable(ModBlocks.MOTTLED_BAMBOO));
         this.dropSelf(ModBlocks.BLACK_BAMBOO.get());
-        this.dropOther(ModBlocks.BLACK_BAMBOO_SAPLING.get(), ModItems.PEELED_BAMBOO_SHOOTS);
+        this.add(ModBlocks.BLACK_BAMBOO_SAPLING.get(), block -> LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get())
+                                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(BlackBambooSaplingBlock.AGE, 0))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get())
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(BlackBambooSaplingBlock.AGE, 1))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ModItems.PEELED_BAMBOO_SHOOTS.get()))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(BlackBambooSaplingBlock.AGE, 2)))));
         this.add(ModBlocks.POTTED_BLACK_BAMBOO.get(), createPotFlowerItemTable(ModBlocks.BLACK_BAMBOO));
 
         List<Block> lotuses = List.of(

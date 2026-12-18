@@ -4,7 +4,10 @@
     "to_place": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "ornamental_plants:black_bamboo_sapling"
+        "Name": "ornamental_plants:black_bamboo_sapling",
+        "Properties": {
+          "age": "2"
+        }
       }
     }
   }

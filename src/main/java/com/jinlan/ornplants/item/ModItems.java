@@ -247,9 +247,9 @@ public class ModItems {
             ITEMS.registerItem("baihua_sword", p -> new BaihuaSwordItem(p.sword(ModToolMaterial.BAIHUA, 3.0F, -2.0F)));
 
     public static final DeferredItem<Item> MOTTLED_BAMBOO =
-            ITEMS.registerItem("mottled_bamboo", p -> new modBambooBlockItem(ModBlocks.MOTTLED_BAMBOO.get(), p));
+            ITEMS.registerItem("mottled_bamboo", p -> new ModBambooBlockItem(ModBlocks.MOTTLED_BAMBOO.get(), p));
     public static final DeferredItem<Item> BLACK_BAMBOO =
-            ITEMS.registerItem("black_bamboo", p -> new modBambooBlockItem(ModBlocks.BLACK_BAMBOO.get(), p));
+            ITEMS.registerItem("black_bamboo", p -> new ModBambooBlockItem(ModBlocks.BLACK_BAMBOO.get(), p));
     public static final DeferredItem<Item> PEELED_BAMBOO_SHOOTS =
             ITEMS.registerItem("peeled_bamboo_shoots", p -> new Item(p.food(ModFoods.PEELED_BAMBOO_SHOOTS, ModConsumables.PEELED_BAMBOO_SHOOTS)));
     public static final DeferredItem<Item> BAMBOO_SHOOTS_SOUP =

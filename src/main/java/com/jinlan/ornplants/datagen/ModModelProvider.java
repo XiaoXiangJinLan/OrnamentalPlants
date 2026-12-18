@@ -1145,9 +1145,18 @@ public class ModModelProvider extends ModelProvider {
         // item model
         itemModels.generateFlatItem(bamboo.asItem(), ModelTemplates.FLAT_ITEM);
 
-        // 树苗（tinted cross，纹理用 _stage0）
-        g.createCrossBlockWithDefaultItem(sapling, BlockModelGenerators.PlantType.TINTED,
-                TextureMapping.cross(tex(OrnPlants.MODID + ":block/" + base + "_stage0")));
+        // 树苗（tinted cross）
+        Identifier[] saplingModels = new Identifier[3];
+        for (int age = 0; age <= 2; age++) {
+            saplingModels[age] = ModelTemplates.CROSS.createWithSuffix(
+                    sapling, "_stage" + age,
+                    TextureMapping.cross(tex(OrnPlants.MODID + ":block/" + base + "_stage" + age)),
+                    g.modelOutput);
+        }
+        g.blockStateOutput.accept(MultiVariantGenerator.dispatch(sapling).with(PropertyDispatch.initial(BlockStateProperties.AGE_2)
+                        .select(0, BlockModelGenerators.plainVariant(saplingModels[0]))
+                        .select(1, BlockModelGenerators.plainVariant(saplingModels[1]))
+                        .select(2, BlockModelGenerators.plainVariant(saplingModels[2]))));
 
         // 花盆（potted_bamboo 父模型，bamboo + leaf 槽）
         ModelTemplate pottedTemplate = new ModelTemplate(

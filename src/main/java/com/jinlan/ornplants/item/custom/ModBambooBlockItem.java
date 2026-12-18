@@ -10,8 +10,8 @@ import net.minecraft.world.level.block.Block;
 
 import java.util.function.Consumer;
 
-public class modBambooBlockItem extends BlockItem {
-    public modBambooBlockItem(Block block, Properties properties) {
+public class ModBambooBlockItem extends BlockItem {
+    public ModBambooBlockItem(Block block, Properties properties) {
         super(block, properties.useBlockDescriptionPrefix());
     }
 
