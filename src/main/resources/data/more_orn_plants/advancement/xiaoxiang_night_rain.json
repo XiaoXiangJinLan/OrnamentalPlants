@@ -1,8 +1,8 @@
 {
   "parent": "more_orn_plants:the_frost_defiant",
   "criteria": {
-    "visit_furong_guo": {
-      "trigger": "minecraft:location",
+    "visit_furong_guo_at_rainy_night": {
+      "trigger": "more_orn_plants:rainy_night",
       "conditions": {
         "player": [
           {
@@ -20,19 +20,19 @@
   },
   "display": {
     "description": {
-      "translate": "advancement.moreornplants.furong_guo.description"
+      "translate": "advancement.moreornplants.xiaoxiang_night_rain.description"
     },
     "icon": {
       "count": 1,
       "id": "more_orn_plants:mottled_bamboo"
     },
     "title": {
-      "translate": "advancement.moreornplants.furong_guo.title"
+      "translate": "advancement.moreornplants.xiaoxiang_night_rain.title"
     }
   },
   "requirements": [
     [
-      "visit_furong_guo"
+      "visit_furong_guo_at_rainy_night"
     ]
   ],
   "rewards": {

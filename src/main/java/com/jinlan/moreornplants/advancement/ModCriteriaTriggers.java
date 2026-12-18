@@ -13,6 +13,8 @@ public class ModCriteriaTriggers {
 
     public static final DeferredHolder<CriterionTrigger<?>, MoonlightTrigger> FLOWERS_AND_MOON =
             TRIGGERS.register("flowers_and_moon", MoonlightTrigger::new);
+    public static final DeferredHolder<CriterionTrigger<?>, RainyNightTrigger> RAINY_NIGHT =
+            TRIGGERS.register("rainy_night", RainyNightTrigger::new);
 
     public static void register(IEventBus eventBus) {
         TRIGGERS.register(eventBus);

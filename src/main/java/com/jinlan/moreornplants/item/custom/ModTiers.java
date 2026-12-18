@@ -17,9 +17,9 @@ public enum ModTiers implements Tier {
     PEACH(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.PEACH_LOGS)),
     CAMPHOR(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.CAMPHOR_LOGS)),
     CHINESE_PARASOL(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.CHINESE_PARASOL_LOGS)),
-    ZIYING(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 5.0F, 2.0F, 13, () -> Ingredient.of(ModItems.ZIYING_BEAD)),
-    SUYU(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 6.0F, 2.0F, 12, () -> Ingredient.of(ModItems.SUYU_BEAD)),
-    ZIYU_YUANYANG(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 5.0F, 3.0F, 12, () -> Ingredient.of(ModItems.ZIYU_YUANYANG_BEAD)),
+    ZIYING(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 7.0F, 2.0F, 12, () -> Ingredient.of(ModItems.ZIYING_BEAD)),
+    SUYU(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 6.0F, 2.0F, 14, () -> Ingredient.of(ModItems.SUYU_BEAD)),
+    ZIYU_YUANYANG(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1695, 6.5F, 3.0F, 13, () -> Ingredient.of(ModItems.ZIYU_YUANYANG_BEAD)),
     BAIHUA(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 200, 3.0F, 1.0F, 15, () -> Ingredient.of(ItemTags.FLOWERS));
 
     private final TagKey<Block> incorrectBlocksForDrops;

@@ -76,6 +76,7 @@ public class ModBiomeConfig {
     public static final ModConfigSpec.BooleanValue ENABLE_CAVES_BIOME_HURT_ENEMY;
     public static final ModConfigSpec.BooleanValue ENABLE_PEACH_BIOME_HURT_ENEMY;
     public static final ModConfigSpec.BooleanValue ENABLE_PEACH_BIOME_AUTO_CURE;
+    public static final ModConfigSpec.BooleanValue ENABLE_PEACEFUL_RAINY_NIGHT;
     public static final ModConfigSpec.BooleanValue ENABLE_BIOME_NO_ENEMY;
     public static final ModConfigSpec.BooleanValue ENABLE_BIOME_SPEED_CROP;
     public static final ModConfigSpec.BooleanValue ENABLE_MOD_FOX_SPAWN;
@@ -242,6 +243,8 @@ public class ModBiomeConfig {
                 .define("enablePeachBiomeHurtEnemy", true);
         ENABLE_PEACH_BIOME_AUTO_CURE = BUILDER
                 .define("enablePeachBiomeAutoCure", true);
+        ENABLE_PEACEFUL_RAINY_NIGHT = BUILDER
+                .define("enablePeacefulRainyNight", true);
         ENABLE_BIOME_NO_ENEMY = BUILDER
                 .define("enableBiomeNoEnemy", true);
         ENABLE_BIOME_SPEED_CROP = BUILDER

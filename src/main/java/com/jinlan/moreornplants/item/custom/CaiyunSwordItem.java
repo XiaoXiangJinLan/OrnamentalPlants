@@ -21,7 +21,7 @@ public class CaiyunSwordItem extends ZhuiyueSwordItem{
 
         if (attacker.level().isNight() && !attacker.level().isRaining() && !attacker.level().isThundering()) {
             int currentDamage = stack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 55);
+            int newDamage = Math.max(0, currentDamage - 67);
             stack.setDamageValue(newDamage);
         }
     }

@@ -757,22 +757,22 @@ public class ModPlacedFeatures {
         register(context, WEEPING_CRABAPPLE_PEONY, configuredFeatures.getOrThrow(ModTreeFeatures.WEEPING_CRABAPPLE_BEES_1),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 1), ModBlocks.UPRIGHT_CRABAPPLE_SAPLING.get()));
         register(context, PEONY_SEA_YELLOW, configuredFeatures.getOrThrow(ModVegetationFeatures.YAO_HUANG_PEONY_KEY),
-                List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
-        register(context, PEONY_SEA_PURPLE, configuredFeatures.getOrThrow(ModVegetationFeatures.WEI_ZI_PEONY_KEY),
-                List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
-        register(context, PEONY_SEA_PINK, configuredFeatures.getOrThrow(ModVegetationFeatures.ZHAO_PINK_PEONY_KEY),
-                List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
-        register(context, PEONY_SEA_GREEN, configuredFeatures.getOrThrow(ModVegetationFeatures.DOU_GREEN_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+        register(context, PEONY_SEA_PURPLE, configuredFeatures.getOrThrow(ModVegetationFeatures.WEI_ZI_PEONY_KEY),
+                List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+        register(context, PEONY_SEA_PINK, configuredFeatures.getOrThrow(ModVegetationFeatures.ZHAO_PINK_PEONY_KEY),
+                List.of(NoiseThresholdCountPlacement.of(-0.1D, 1, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+        register(context, PEONY_SEA_GREEN, configuredFeatures.getOrThrow(ModVegetationFeatures.DOU_GREEN_PEONY_KEY),
+                List.of(RarityFilter.onAverageOnceEvery(7), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PEONY_SEA_RED, configuredFeatures.getOrThrow(ModVegetationFeatures.LUOYANG_RED_PEONY_KEY),
-                List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+                List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PEONY_SEA_HERBACEOUS_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_HERBACEOUS_KEY),
-                List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+                List.of(NoiseThresholdCountPlacement.of(-0.1D, 3, 2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
         register(context, UPRIGHT_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.UPRIGHT_CRABAPPLE_BEES_1),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.01f, 1), ModBlocks.UPRIGHT_CRABAPPLE_SAPLING.get()));
         register(context, WHITE_CRABAPPLE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CRABAPPLE_BEES_1),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.01f, 1), ModBlocks.WHITE_CRABAPPLE_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.02f, 1), ModBlocks.WHITE_CRABAPPLE_SAPLING.get()));
         register(context, PEONY_MEADOWS, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_TREE_MEADOWS),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, PEONY_PINK_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.PEONY_PINK_KEY),

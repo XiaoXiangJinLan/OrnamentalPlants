@@ -61,10 +61,20 @@ public class ZhuiyueSwordItem extends Item {
     public void postHurtEnemy(ItemStack stack, @NotNull LivingEntity target, @NotNull LivingEntity attacker) {
         stack.hurtAndBreak(1, attacker, EquipmentSlot.MAINHAND);
 
-        if (attacker.level().isNight() && attacker.level().getMoonPhase() == 0) {
-            int currentDamage = stack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 99);
-            stack.setDamageValue(newDamage);
+        if (attacker.level().isNight()) {
+            int moonPhase = attacker.level().getMoonPhase();
+            int repair = 0;
+            switch (moonPhase) {
+                case 0 -> repair = 100;
+                case 1, 7 -> repair = 51;
+                case 2, 6 -> repair = 11;
+                case 3, 5 -> repair = 1;
+            }
+            if (repair > 0) {
+                int currentDamage = stack.getDamageValue();
+                int newDamage = Math.max(0, currentDamage - repair);
+                stack.setDamageValue(newDamage);
+            }
         }
     }
 

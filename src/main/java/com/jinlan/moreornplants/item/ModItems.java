@@ -237,7 +237,7 @@ public class ModItems {
     public static final DeferredItem<Item> ZHUIYUE_SWORD =
             ITEMS.register("zhuiyue_sword", () -> new ZhuiyueSwordItem(new Item.Properties().durability(9999)));
     public static final DeferredItem<Item> CAIYUN_SWORD =
-            ITEMS.register("caiyun_sword", () -> new CaiyunSwordItem(new Item.Properties().durability(5555)));
+            ITEMS.register("caiyun_sword", () -> new CaiyunSwordItem(new Item.Properties().durability(6666)));
     public static final DeferredItem<Item> BAIHUA_SWORD =
             ITEMS.register("baihua_sword", () -> new BaihuaSwordItem(ModTiers.BAIHUA, new Item.Properties().attributes(SwordItem.createAttributes(ModTiers.BAIHUA, 3, -2.0F))));
 

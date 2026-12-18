@@ -1029,42 +1029,42 @@ public class ModVegetationFeatures {
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
 
-        register(context, YAO_HUANG_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(162, 6, 2,
+        register(context, YAO_HUANG_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 5, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.YAO_HUANG_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, WEI_ZI_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(162, 6, 2,
+        register(context, WEI_ZI_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 5, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WEI_ZI_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, ZHAO_PINK_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(162, 6, 2,
+        register(context, ZHAO_PINK_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 5, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.ZHAO_PINK_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, DOU_GREEN_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(162, 6, 2,
+        register(context, DOU_GREEN_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 5, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.DOU_GREEN_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, LUOYANG_RED_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(162, 6, 2,
+        register(context, LUOYANG_RED_PEONY_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 5, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LUOYANG_RED_PEONY.get())),
                         BlockPredicate.allOf(
                                 BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
                                 BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
                                 BlockPredicate.matchesTag(Direction.DOWN.getNormal(), BlockTags.DIRT)))));
-        register(context, PEONY_HERBACEOUS_KEY, Feature.FLOWER, new RandomPatchConfiguration(72, 8, 4,
+        register(context, PEONY_HERBACEOUS_KEY, Feature.FLOWER, new RandomPatchConfiguration(172, 6, 2,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
                         new SimpleBlockConfiguration(new WeightedStateProvider(
                                 SimpleWeightedRandomList.<BlockState>builder()
