@@ -45,11 +45,21 @@ public class ZhuiyueSwordItem extends Item {
     }
 
     public boolean hurtEnemy(ItemStack pStack, @NotNull LivingEntity pTarget, @NotNull LivingEntity pAttacker) {
-        pStack.hurtAndBreak(1, pAttacker, (p_43296_) -> p_43296_.broadcastBreakEvent(EquipmentSlot.MAINHAND));
-        if (pAttacker.level().isNight() && pAttacker.level().getMoonPhase() == 0) {
-            int currentDamage = pStack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 99);
-            pStack.setDamageValue(newDamage);
+        pStack.hurtAndBreak(1, pAttacker, e -> e.broadcastBreakEvent(EquipmentSlot.MAINHAND));
+        Level level = pAttacker.level();
+        if (level.isNight()) {
+            int phase = level.getMoonPhase();
+            int repair = switch (phase) {
+                case 0 -> 100;
+                case 1, 7 -> 50;
+                case 2, 6 -> 10;
+                case 3, 5 -> 1;
+                default -> 0;
+            };
+            if (repair > 0) {
+                int newDamage = Math.max(0, pStack.getDamageValue() - repair);
+                pStack.setDamageValue(newDamage);
+            }
         }
         return true;
     }

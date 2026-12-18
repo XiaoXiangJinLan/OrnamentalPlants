@@ -1,7 +1,7 @@
 {
   "parent": "more_orn_plants:the_frost_defiant",
   "criteria": {
-    "visit_furong_guo": {
+    "visit_furong_guo_at_rainy_night": {
       "conditions": {
         "player": [
           {
@@ -15,13 +15,13 @@
           }
         ]
       },
-      "trigger": "minecraft:location"
+      "trigger": "more_orn_plants:rainy_night"
     }
   },
   "display": {
     "announce_to_chat": true,
     "description": {
-      "translate": "advancement.moreornplants.furong_guo.description"
+      "translate": "advancement.moreornplants.xiaoxiang_night_rain.description"
     },
     "frame": "task",
     "hidden": false,
@@ -30,12 +30,12 @@
     },
     "show_toast": true,
     "title": {
-      "translate": "advancement.moreornplants.furong_guo.title"
+      "translate": "advancement.moreornplants.xiaoxiang_night_rain.title"
     }
   },
   "requirements": [
     [
-      "visit_furong_guo"
+      "visit_furong_guo_at_rainy_night"
     ]
   ],
   "rewards": {

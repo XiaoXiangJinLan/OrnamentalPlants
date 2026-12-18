@@ -41,6 +41,7 @@ import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.EntityLeaveLevelEvent;
+import net.minecraftforge.event.entity.living.LivingChangeTargetEvent;
 import net.minecraftforge.event.entity.living.LivingEvent;
 import net.minecraftforge.event.entity.living.MobSpawnEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
@@ -241,6 +242,18 @@ public class ModEvents {
     }
 
     @SubscribeEvent
+    public static void onLivingChangeTarget(LivingChangeTargetEvent event) {
+        if (!ModBiomeConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get()) return;
+        LivingEntity entity = event.getEntity();
+        Level level = entity.level();
+        if (level.isClientSide()) return;
+        Holder<Biome> biome = level.getBiome(entity.blockPosition());
+        if ((level.isNight() || level.isRaining()) && biome.is(ModTags.Biomes.RAINY_NIGHT_PEACEFUL)) {
+            event.setCanceled(true);
+        }
+    }
+
+    @SubscribeEvent
     public static void onMobSpawnPositionCheck(MobSpawnEvent.PositionCheck event) {
         var level = event.getLevel();
         var mob = event.getEntity();
@@ -380,6 +393,7 @@ public class ModEvents {
             ServerPlayer player = (ServerPlayer) event.player;
             if (player.tickCount % 20 == 0) {
                 ModCriteriaTriggers.FLOWERS_AND_MOON.trigger(player);
+                ModCriteriaTriggers.RAINY_NIGHT.trigger(player);
             }
         }
     }

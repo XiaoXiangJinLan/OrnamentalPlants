@@ -14,9 +14,9 @@ public enum ModTiers implements Tier {
     PEACH(0, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.PEACH_LOGS)),
     CAMPHOR(0, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.CAMPHOR_LOGS)),
     CHINESE_PARASOL(0, 59, 2.0F, 0.0F, 15, () -> Ingredient.of(ModTags.Items.CHINESE_PARASOL_LOGS)),
-    ZIYING(4, 1695, 5.0F, 2.0F, 13, () -> Ingredient.of(ModItems.ZIYING_BEAD.get())),
-    SUYU(4, 1695, 6.0F, 2.0F, 12, () -> Ingredient.of(ModItems.SUYU_BEAD.get())),
-    ZIYU_YUANYANG(4, 1695, 5.0F, 3.0F, 12, () -> Ingredient.of(ModItems.ZIYU_YUANYANG_BEAD.get())),
+    ZIYING(4, 1695, 7.0F, 2.0F, 12, () -> Ingredient.of(ModItems.ZIYING_BEAD.get())),
+    SUYU(4, 1695, 6.0F, 2.0F, 14, () -> Ingredient.of(ModItems.SUYU_BEAD.get())),
+    ZIYU_YUANYANG(4, 1695, 6.5F, 3.0F, 13, () -> Ingredient.of(ModItems.ZIYU_YUANYANG_BEAD.get())),
     BAIHUA(4, 200, 3.0F, 1.0F, 15, () -> Ingredient.of(ItemTags.FLOWERS));
 
     private final int level;

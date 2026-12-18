@@ -95,6 +95,7 @@ public class ModTags {
         public static final TagKey<Biome> NO_ENEMY = tag("no_enemy");
         public static final TagKey<Biome> HARVEST = tag("harvest");
         public static final TagKey<Biome> FLOWERS_AND_MOON = tag("flowers_and_moon");
+        public static final TagKey<Biome> RAINY_NIGHT_PEACEFUL = tag("rainy_night_peaceful");
         public static final TagKey<Biome> BAIHUA_CAT_SPAWNS = tag("baihua_cat_spawns");
         public static final TagKey<Biome> PINK_BAIHUA_CAT = tag("has_baihua_cat_variant/pink_baihua_cat");
         public static final TagKey<Biome> BLUE_BAIHUA_CAT = tag("has_baihua_cat_variant/blue_baihua_cat");

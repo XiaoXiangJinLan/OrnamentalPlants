@@ -241,7 +241,7 @@ public class ModItems {
     public static final RegistryObject<Item> ZHUIYUE_SWORD =
             ITEMS.register("zhuiyue_sword", () -> new ZhuiyueSwordItem(new Item.Properties().durability(9999)));
     public static final RegistryObject<Item> CAIYUN_SWORD =
-            ITEMS.register("caiyun_sword", () -> new CaiyunSwordItem(new Item.Properties().durability(5555)));
+            ITEMS.register("caiyun_sword", () -> new CaiyunSwordItem(new Item.Properties().durability(6666)));
     public static final RegistryObject<Item> BAIHUA_SWORD =
             ITEMS.register("baihua_sword", () -> new BaihuaSwordItem(ModTiers.BAIHUA, 3, -2.0F, new Item.Properties()));
 

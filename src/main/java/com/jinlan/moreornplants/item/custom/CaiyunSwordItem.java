@@ -21,7 +21,7 @@ public class CaiyunSwordItem extends ZhuiyueSwordItem{
         pStack.hurtAndBreak(1, pAttacker, (p_43296_) -> p_43296_.broadcastBreakEvent(EquipmentSlot.MAINHAND));
         if (pAttacker.level().isNight() && !pAttacker.level().isRaining() && !pAttacker.level().isThundering()) {
             int currentDamage = pStack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 55);
+            int newDamage = Math.max(0, currentDamage - 67);
             pStack.setDamageValue(newDamage);
         }
         return true;

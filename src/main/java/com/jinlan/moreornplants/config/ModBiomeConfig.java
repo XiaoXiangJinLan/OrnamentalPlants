@@ -68,6 +68,7 @@ public class ModBiomeConfig {
     public static final ForgeConfigSpec.BooleanValue ENABLE_CAVES_BIOME_HURT_ENEMY;
     public static final ForgeConfigSpec.BooleanValue ENABLE_PEACH_BIOME_HURT_ENEMY;
     public static final ForgeConfigSpec.BooleanValue ENABLE_PEACH_BIOME_AUTO_CURE;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_PEACEFUL_RAINY_NIGHT;
     public static final ForgeConfigSpec.BooleanValue ENABLE_BIOME_NO_ENEMY;
     public static final ForgeConfigSpec.BooleanValue ENABLE_BIOME_SPEED_CROP;
     public static final ForgeConfigSpec.BooleanValue ENABLE_MOD_FOX_SPAWN;
@@ -282,6 +283,9 @@ public class ModBiomeConfig {
         ENABLE_PEACH_BIOME_AUTO_CURE = BUILDER
                 .comment("是否让世外桃源疗愈僵尸村民")
                 .define("enablePeachBiomeAutoCure", true);
+        ENABLE_PEACEFUL_RAINY_NIGHT = BUILDER
+                .comment("是否让生物在雨夜无攻击性")
+                .define("enablePeacefulRainyNight", true);
         ENABLE_BIOME_NO_ENEMY = BUILDER
                 .comment("是否让群系不生成敌对生物")
                 .define("enableBiomeNoEnemy", true);
