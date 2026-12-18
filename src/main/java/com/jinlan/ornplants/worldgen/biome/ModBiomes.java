@@ -152,8 +152,8 @@ public class ModBiomes {
         context.register(DESERT_POPLAR_WOODS, desertBiome(context, false, false));
         context.register(TAMARISK_FIELDS, desertBiome(context, false, true));
         context.register(GOLD_COUNTRY, desertBiome(context, true, false));
-        context.register(CHINESE_ROSE_FIELDS, roseFields(context, false));
-        context.register(SWEETGUM_WOODS, roseFields(context, true));
+        context.register(CHINESE_ROSE_FIELDS, roseBiome(context, false));
+        context.register(SWEETGUM_WOODS, roseBiome(context, true));
         context.register(DONGLI_SCENERY, flowersFields(context, false));
         context.register(CRAPE_MYRTLE_GARDEN, flowersFields(context, true));
         context.register(CHINABERRY_WOODS, flowersWoods(context, false));
@@ -578,7 +578,8 @@ public class ModBiomes {
         MobSpawnSettings.Builder spawnBuilder = new MobSpawnSettings.Builder();
 
         BiomeDefaultFeatures.plainsSpawns(spawnBuilder);
-        spawnBuilder.addSpawn(MobCategory.CREATURE, 4, new MobSpawnSettings.SpawnerData(EntityType.RABBIT, 2, 3))
+        spawnBuilder.addSpawn(MobCategory.CREATURE, 5, new MobSpawnSettings.SpawnerData(EntityType.HORSE, 2, 6))
+                .addSpawn(MobCategory.CREATURE, 4, new MobSpawnSettings.SpawnerData(EntityType.RABBIT, 2, 3))
                 .addSpawn(MobCategory.CREATURE, 6, new MobSpawnSettings.SpawnerData(ModEntities.BAIHUA_CAT.get(), 1, 2));
 
         BiomeGenerationSettings.Builder biomeBuilder =
@@ -671,10 +672,8 @@ public class ModBiomes {
                 .addSpawn(MobCategory.WATER_CREATURE, 2, new MobSpawnSettings.SpawnerData(EntityType.SQUID, 1, 4))
                 .addSpawn(MobCategory.WATER_AMBIENT, 5, new MobSpawnSettings.SpawnerData(EntityType.SALMON, 1, 5));
         if (isYunmeng) {
-            BiomeDefaultFeatures.commonSpawns(spawnBuilder, 70);
-            spawnBuilder.addSpawn(MobCategory.CREATURE, 40, new MobSpawnSettings.SpawnerData(EntityType.PARROT, 1, 2))
-                    .addSpawn(MobCategory.MONSTER, 1, new MobSpawnSettings.SpawnerData(EntityType.SLIME, 1, 1))
-                    .addSpawn(MobCategory.MONSTER, 30, new MobSpawnSettings.SpawnerData(EntityType.BOGGED, 4, 4));
+            BiomeDefaultFeatures.swampSpawns(spawnBuilder, 70);
+            spawnBuilder.addSpawn(MobCategory.CREATURE, 40, new MobSpawnSettings.SpawnerData(EntityType.PARROT, 1, 2));
         } else {
             BiomeDefaultFeatures.caveSpawns(spawnBuilder);
         }
@@ -753,16 +752,16 @@ public class ModBiomes {
                 .build();
     }
 
-    private static Biome roseFields(BootstrapContext<Biome> context, boolean isWoods) {
+    private static Biome roseBiome(BootstrapContext<Biome> context, boolean isWoods) {
         MobSpawnSettings.Builder spawnBuilder = new MobSpawnSettings.Builder();
 
-        BiomeDefaultFeatures.farmAnimals(spawnBuilder);
-        BiomeDefaultFeatures.commonSpawns(spawnBuilder);
         if (isWoods) {
+            BiomeDefaultFeatures.farmAnimals(spawnBuilder);
+            BiomeDefaultFeatures.commonSpawns(spawnBuilder);
             spawnBuilder.addSpawn(MobCategory.CREATURE, 6, new MobSpawnSettings.SpawnerData(EntityType.FOX, 2, 4));
         } else {
-            spawnBuilder.addSpawn(MobCategory.CREATURE, 5, new MobSpawnSettings.SpawnerData(EntityType.HORSE, 2, 6))
-                    .addSpawn(MobCategory.CREATURE, 1, new MobSpawnSettings.SpawnerData(EntityType.DONKEY, 1, 3));
+            BiomeDefaultFeatures.plainsSpawns(spawnBuilder);
+            spawnBuilder.addSpawn(MobCategory.CREATURE, 5, new MobSpawnSettings.SpawnerData(EntityType.HORSE, 2, 6));
         }
         spawnBuilder.addSpawn(MobCategory.CREATURE, 4, new MobSpawnSettings.SpawnerData(EntityType.RABBIT, 2, 3))
                 .addSpawn(MobCategory.CREATURE, 6, new MobSpawnSettings.SpawnerData(ModEntities.BAIHUA_CAT.get(), 1, 2));

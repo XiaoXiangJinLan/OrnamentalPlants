@@ -1504,6 +1504,9 @@ public class ZiyingFox extends TamableAnimal {
 
         @Override
         public boolean canUse() {
+            if (ZiyingFox.this.isTame() && !ZiyingFox.this.isWandering()) {
+                return false;
+            }
             if (!ZiyingFox.this.isSleeping() && this.mob.getTarget() == null) {
                 if (ZiyingFox.this.level().isThundering() && ZiyingFox.this.level().canSeeSky(this.mob.blockPosition())) {
                     return this.setWantedPos();

@@ -23,12 +23,21 @@ public class ZhuiyueSwordItem extends Item {
         stack.hurtAndBreak(1, attacker, EquipmentSlot.MAINHAND);
 
         Level level = attacker.level();
+        if (!level.isDarkOutside()) {
+            return;
+        }
         MoonPhase phase = level.environmentAttributes()
                 .getValue(EnvironmentAttributes.MOON_PHASE, attacker.blockPosition());
-        if (attacker.level().isDarkOutside() && phase == MoonPhase.FULL_MOON) {
+        int repair = switch (phase) {
+            case FULL_MOON -> 100;
+            case WANING_GIBBOUS, WAXING_GIBBOUS -> 51;
+            case THIRD_QUARTER, FIRST_QUARTER -> 11;
+            case WANING_CRESCENT, WAXING_CRESCENT -> 1;
+            case NEW_MOON -> 0;
+        };
+        if (repair > 0) {
             int currentDamage = stack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 99);
-            stack.setDamageValue(newDamage);
+            stack.setDamageValue(Math.max(0, currentDamage - repair));
         }
     }
 
@@ -36,6 +45,5 @@ public class ZhuiyueSwordItem extends Item {
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         tooltipComponents.accept(Component.translatable("tooltip.ornamental_plants.zhuiyue_sword.tooltip"));
-        super.appendHoverText(stack, context, display, tooltipComponents, tooltipFlag);
     }
 }

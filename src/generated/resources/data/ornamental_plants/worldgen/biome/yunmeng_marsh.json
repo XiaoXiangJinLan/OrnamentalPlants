@@ -161,6 +161,12 @@
         "weight": 6
       },
       {
+        "type": "minecraft:frog",
+        "maxCount": 5,
+        "minCount": 2,
+        "weight": 10
+      },
+      {
         "type": "minecraft:parrot",
         "maxCount": 2,
         "minCount": 1,

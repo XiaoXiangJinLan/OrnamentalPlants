@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": "ornamental_plants:ziyu_yuanyang_bead",
+    "#": "#ornamental_plants:ziyu_yuanyang_tool_materials",
     "/": "minecraft:stick"
   },
   "pattern": [

@@ -11,7 +11,7 @@
       "conditions": {
         "items": [
           {
-            "items": "ornamental_plants:ziying_bead"
+            "items": "#ornamental_plants:ziying_tool_materials"
           }
         ]
       },

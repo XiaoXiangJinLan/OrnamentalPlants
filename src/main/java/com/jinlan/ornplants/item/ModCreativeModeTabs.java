@@ -304,6 +304,10 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.WHITE_MEI_PLANKS);
                         pOutput.accept(ModBlocks.GREEN_CALYX_MEI_PLANKS);
                         pOutput.accept(ModBlocks.DOUBLE_PINK_MEI_PLANKS);
+                        pOutput.accept(ModBlocks.RED_MEI_SHELF);
+                        pOutput.accept(ModBlocks.WHITE_MEI_SHELF);
+                        pOutput.accept(ModBlocks.GREEN_CALYX_MEI_SHELF);
+                        pOutput.accept(ModBlocks.DOUBLE_PINK_MEI_SHELF);
                         pOutput.accept(ModBlocks.RED_MEI_STAIRS);
                         pOutput.accept(ModBlocks.WHITE_MEI_STAIRS);
                         pOutput.accept(ModBlocks.GREEN_CALYX_MEI_STAIRS);
@@ -349,6 +353,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_CRABAPPLE_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_CRABAPPLE_WOOD);
                         pOutput.accept(ModBlocks.CRABAPPLE_PLANKS);
+                        pOutput.accept(ModBlocks.CRABAPPLE_SHELF);
                         pOutput.accept(ModBlocks.CRABAPPLE_STAIRS);
                         pOutput.accept(ModBlocks.CRABAPPLE_SLAB);
                         pOutput.accept(ModBlocks.CRABAPPLE_FENCE);
@@ -364,6 +369,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_APRICOT_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_APRICOT_WOOD);
                         pOutput.accept(ModBlocks.APRICOT_PLANKS);
+                        pOutput.accept(ModBlocks.APRICOT_SHELF);
                         pOutput.accept(ModBlocks.APRICOT_STAIRS);
                         pOutput.accept(ModBlocks.APRICOT_SLAB);
                         pOutput.accept(ModBlocks.APRICOT_FENCE);
@@ -379,6 +385,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_PEACH_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_PEACH_WOOD);
                         pOutput.accept(ModBlocks.PEACH_PLANKS);
+                        pOutput.accept(ModBlocks.PEACH_SHELF);
                         pOutput.accept(ModBlocks.PEACH_STAIRS);
                         pOutput.accept(ModBlocks.PEACH_SLAB);
                         pOutput.accept(ModBlocks.PEACH_FENCE);
@@ -394,6 +401,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_PEAR_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_PEAR_WOOD);
                         pOutput.accept(ModBlocks.PEAR_PLANKS);
+                        pOutput.accept(ModBlocks.PEAR_SHELF);
                         pOutput.accept(ModBlocks.PEAR_STAIRS);
                         pOutput.accept(ModBlocks.PEAR_SLAB);
                         pOutput.accept(ModBlocks.PEAR_FENCE);
@@ -409,6 +417,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_WOOD);
                         pOutput.accept(ModBlocks.PURPLE_LEAF_PLUM_PLANKS);
+                        pOutput.accept(ModBlocks.PURPLE_LEAF_PLUM_SHELF);
                         pOutput.accept(ModBlocks.PURPLE_LEAF_PLUM_STAIRS);
                         pOutput.accept(ModBlocks.PURPLE_LEAF_PLUM_SLAB);
                         pOutput.accept(ModBlocks.PURPLE_LEAF_PLUM_FENCE);
@@ -424,6 +433,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_OSMANTHUS_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_OSMANTHUS_WOOD);
                         pOutput.accept(ModBlocks.OSMANTHUS_PLANKS);
+                        pOutput.accept(ModBlocks.OSMANTHUS_SHELF);
                         pOutput.accept(ModBlocks.OSMANTHUS_STAIRS);
                         pOutput.accept(ModBlocks.OSMANTHUS_SLAB);
                         pOutput.accept(ModBlocks.OSMANTHUS_FENCE);
@@ -439,6 +449,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_GINKGO_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_GINKGO_WOOD);
                         pOutput.accept(ModBlocks.GINKGO_PLANKS);
+                        pOutput.accept(ModBlocks.GINKGO_SHELF);
                         pOutput.accept(ModBlocks.GINKGO_STAIRS);
                         pOutput.accept(ModBlocks.GINKGO_SLAB);
                         pOutput.accept(ModBlocks.GINKGO_FENCE);
@@ -454,6 +465,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_CHINESE_PARASOL_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_CHINESE_PARASOL_WOOD);
                         pOutput.accept(ModBlocks.CHINESE_PARASOL_PLANKS);
+                        pOutput.accept(ModBlocks.CHINESE_PARASOL_SHELF);
                         pOutput.accept(ModBlocks.CHINESE_PARASOL_STAIRS);
                         pOutput.accept(ModBlocks.CHINESE_PARASOL_SLAB);
                         pOutput.accept(ModBlocks.CHINESE_PARASOL_FENCE);
@@ -469,6 +481,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_SWEETGUM_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_SWEETGUM_WOOD);
                         pOutput.accept(ModBlocks.SWEETGUM_PLANKS);
+                        pOutput.accept(ModBlocks.SWEETGUM_SHELF);
                         pOutput.accept(ModBlocks.SWEETGUM_STAIRS);
                         pOutput.accept(ModBlocks.SWEETGUM_SLAB);
                         pOutput.accept(ModBlocks.SWEETGUM_FENCE);
@@ -484,6 +497,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_CAMPHOR_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_CAMPHOR_WOOD);
                         pOutput.accept(ModBlocks.CAMPHOR_PLANKS);
+                        pOutput.accept(ModBlocks.CAMPHOR_SHELF);
                         pOutput.accept(ModBlocks.CAMPHOR_STAIRS);
                         pOutput.accept(ModBlocks.CAMPHOR_SLAB);
                         pOutput.accept(ModBlocks.CAMPHOR_FENCE);
@@ -499,6 +513,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_DOVE_TREE_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_DOVE_TREE_WOOD);
                         pOutput.accept(ModBlocks.DOVE_TREE_PLANKS);
+                        pOutput.accept(ModBlocks.DOVE_TREE_SHELF);
                         pOutput.accept(ModBlocks.DOVE_TREE_STAIRS);
                         pOutput.accept(ModBlocks.DOVE_TREE_SLAB);
                         pOutput.accept(ModBlocks.DOVE_TREE_FENCE);
@@ -514,6 +529,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_CHINABERRY_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_CHINABERRY_WOOD);
                         pOutput.accept(ModBlocks.CHINABERRY_PLANKS);
+                        pOutput.accept(ModBlocks.CHINABERRY_SHELF);
                         pOutput.accept(ModBlocks.CHINABERRY_STAIRS);
                         pOutput.accept(ModBlocks.CHINABERRY_SLAB);
                         pOutput.accept(ModBlocks.CHINABERRY_FENCE);
@@ -529,6 +545,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.STRIPPED_DESERT_POPLAR_LOG);
                         pOutput.accept(ModBlocks.STRIPPED_DESERT_POPLAR_WOOD);
                         pOutput.accept(ModBlocks.DESERT_POPLAR_PLANKS);
+                        pOutput.accept(ModBlocks.DESERT_POPLAR_SHELF);
                         pOutput.accept(ModBlocks.DESERT_POPLAR_STAIRS);
                         pOutput.accept(ModBlocks.DESERT_POPLAR_SLAB);
                         pOutput.accept(ModBlocks.DESERT_POPLAR_FENCE);
@@ -542,6 +559,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.CRAPE_MYRTLE_LOG);
                         pOutput.accept(ModItems.CRAPE_MYRTLE_WOOD);
                         pOutput.accept(ModBlocks.CRAPE_MYRTLE_PLANKS);
+                        pOutput.accept(ModBlocks.CRAPE_MYRTLE_SHELF);
                         pOutput.accept(ModBlocks.CRAPE_MYRTLE_STAIRS);
                         pOutput.accept(ModBlocks.CRAPE_MYRTLE_SLAB);
                         pOutput.accept(ModBlocks.CRAPE_MYRTLE_FENCE);
@@ -568,14 +586,17 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.PEACH_XIANGNANG);
                         pOutput.accept(ModItems.PEAR_XIANGNANG);
                         pOutput.accept(ModItems.LOTUS_XIANGNANG);
+                        pOutput.accept(ModItems.ZIYING_SPEAR);
                         pOutput.accept(ModItems.ZIYING_SHOVEL);
                         pOutput.accept(ModItems.ZIYING_PICKAXE);
                         pOutput.accept(ModItems.ZIYING_AXE);
                         pOutput.accept(ModItems.ZIYING_HOE);
+                        pOutput.accept(ModItems.SUYU_SPEAR);
                         pOutput.accept(ModItems.SUYU_SHOVEL);
                         pOutput.accept(ModItems.SUYU_PICKAXE);
                         pOutput.accept(ModItems.SUYU_AXE);
                         pOutput.accept(ModItems.SUYU_HOE);
+                        pOutput.accept(ModItems.ZIYU_YUANYANG_SPEAR);
                         pOutput.accept(ModItems.ZIYU_YUANYANG_SHOVEL);
                         pOutput.accept(ModItems.ZIYU_YUANYANG_PICKAXE);
                         pOutput.accept(ModItems.ZIYU_YUANYANG_AXE);

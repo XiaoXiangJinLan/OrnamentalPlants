@@ -46,6 +46,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
+import net.neoforged.neoforge.event.entity.living.LivingChangeTargetEvent;
 import net.neoforged.neoforge.event.entity.living.MobSpawnEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.level.block.BreakBlockEvent;
@@ -74,6 +75,7 @@ public class BiomeAndDimensionEvents {
             ServerPlayer player = (ServerPlayer) event.getEntity();
             if (player.tickCount % 20 == 0) {
                 ModCriteriaTriggers.FLOWERS_AND_MOON.get().trigger(player);
+                ModCriteriaTriggers.RAINY_NIGHT.get().trigger(player);
             }
         }
     }
@@ -252,6 +254,18 @@ public class BiomeAndDimensionEvents {
                     }
                 }
             }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onLivingChangeTarget(LivingChangeTargetEvent event) {
+        if (!ModBiomeConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get()) return;
+        LivingEntity entity = event.getEntity();
+        Level level = entity.level();
+        if (level.isClientSide()) return;
+        Holder<Biome> biome = level.getBiome(entity.blockPosition());
+        if ((level.isDarkOutside() || level.isRaining()) && biome.is(ModTags.Biomes.RAINY_NIGHT_PEACEFUL)) {
+            event.setCanceled(true);
         }
     }
 

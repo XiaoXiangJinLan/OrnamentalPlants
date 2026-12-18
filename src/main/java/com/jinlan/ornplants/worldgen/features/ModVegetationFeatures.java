@@ -567,15 +567,15 @@ public class ModVegetationFeatures {
         register(context, DOU_GREEN_PEONY_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.DOU_GREEN_PEONY.get())));
         register(context, LUOYANG_RED_PEONY_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LUOYANG_RED_PEONY.get())));
         register(context, PEONY_HERBACEOUS_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
-                .add(ModBlocks.PEONY.get().defaultBlockState(), 5)
+                .add(ModBlocks.PEONY.get().defaultBlockState(), 15)
+                .add(ModBlocks.LIGHT_PINK_PEONY.get().defaultBlockState(), 2)
                 .add(ModBlocks.LIGHT_RED_PEONY.get().defaultBlockState(), 2)
-                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 2)
-                .add(ModBlocks.LIGHT_YELLOW_PEONY.get().defaultBlockState(), 1).build())));
+                .add(ModBlocks.LIGHT_PURPLE_PEONY.get().defaultBlockState(), 1).build())));
 
         register(context, PEONY_TREE_MEADOWS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
-                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 20)
-                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 20)
-                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 59)
+                .add(ModBlocks.YAO_HUANG_PEONY.get().defaultBlockState(), 10)
+                .add(ModBlocks.WEI_ZI_PEONY.get().defaultBlockState(), 10)
+                .add(ModBlocks.ZHAO_PINK_PEONY.get().defaultBlockState(), 79)
                 .add(ModBlocks.DOU_GREEN_PEONY.get().defaultBlockState(), 1).build())));
         register(context, PEONY_PINK_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.PEONY.get())));
         register(context, PEONY_LIGHT_PINK_KEY, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.LIGHT_PINK_PEONY.get())));

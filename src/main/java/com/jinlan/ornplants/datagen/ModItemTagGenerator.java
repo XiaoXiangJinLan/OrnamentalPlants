@@ -64,6 +64,7 @@ public class ModItemTagGenerator extends BlockTagCopyingItemTagProvider {
         this.copy(Tags.Blocks.STRIPPED_LOGS, Tags.Items.STRIPPED_LOGS);
         this.copy(Tags.Blocks.STRIPPED_WOODS, Tags.Items.STRIPPED_WOODS);
         this.copy(BlockTags.PLANKS, ItemTags.PLANKS);
+        this.copy(BlockTags.WOODEN_SHELVES, ItemTags.WOODEN_SHELVES);
         this.copy(BlockTags.WOODEN_STAIRS, ItemTags.WOODEN_STAIRS);
         this.copy(BlockTags.WOODEN_SLABS, ItemTags.WOODEN_SLABS);
         this.copy(BlockTags.WOODEN_BUTTONS, ItemTags.WOODEN_BUTTONS);
@@ -457,15 +458,15 @@ public class ModItemTagGenerator extends BlockTagCopyingItemTagProvider {
 
         this.tag(ModTags.Items.ZIYING_TOOLS)
                 .add(ModItems.ZIYING_SWORD.get(), ModItems.ZIYING_AXE.get(), ModItems.ZIYING_PICKAXE.get(),
-                        ModItems.ZIYING_HOE.get(), ModItems.ZIYING_SHOVEL.get());
+                        ModItems.ZIYING_HOE.get(), ModItems.ZIYING_SHOVEL.get(), ModItems.ZIYING_SPEAR.get());
 
         this.tag(ModTags.Items.SUYU_TOOLS)
                 .add(ModItems.SUYU_SWORD.get(), ModItems.SUYU_AXE.get(), ModItems.SUYU_PICKAXE.get(),
-                        ModItems.SUYU_HOE.get(), ModItems.SUYU_SHOVEL.get());
+                        ModItems.SUYU_HOE.get(), ModItems.SUYU_SHOVEL.get(), ModItems.SUYU_SPEAR.get());
 
         this.tag(ModTags.Items.ZIYU_YUANYANG_TOOLS)
                 .add(ModItems.ZIYU_YUANYANG_SWORD.get(), ModItems.ZIYU_YUANYANG_AXE.get(), ModItems.ZIYU_YUANYANG_PICKAXE.get(),
-                        ModItems.ZIYU_YUANYANG_HOE.get(), ModItems.ZIYU_YUANYANG_SHOVEL.get());
+                        ModItems.ZIYU_YUANYANG_HOE.get(), ModItems.ZIYU_YUANYANG_SHOVEL.get(), ModItems.ZIYU_YUANYANG_SPEAR.get());
 
         this.tag(ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .add(ModItems.ZIYING_BEAD.get());
@@ -480,6 +481,9 @@ public class ModItemTagGenerator extends BlockTagCopyingItemTagProvider {
                 .add(ModItems.PEACH_WOODEN_SWORD.get(), ModItems.CAMPHOR_WOODEN_SWORD.get(), ModItems.CHINESE_PARASOL_WOODEN_SWORD.get())
                 .add(ModItems.ZIYING_SWORD.get(), ModItems.SUYU_SWORD.get(), ModItems.ZIYU_YUANYANG_SWORD.get())
                 .add(ModItems.ZHUIYUE_SWORD.get(), ModItems.CAIYUN_SWORD.get(), ModItems.BAIHUA_SWORD.get());
+
+        this.tag(ItemTags.SPEARS)
+                .add(ModItems.ZIYING_SPEAR.get(), ModItems.SUYU_SPEAR.get(), ModItems.ZIYU_YUANYANG_SPEAR.get());
 
         this.tag(ItemTags.AXES)
                 .add(ModItems.ZIYING_AXE.get(), ModItems.SUYU_AXE.get(), ModItems.ZIYU_YUANYANG_AXE.get());
@@ -504,6 +508,7 @@ public class ModItemTagGenerator extends BlockTagCopyingItemTagProvider {
                 .add(ModItems.BAMBOO_STICK.get())
                 .add(ModItems.PEACH_WOODEN_SWORD.get(), ModItems.CAMPHOR_WOODEN_SWORD.get(), ModItems.CHINESE_PARASOL_WOODEN_SWORD.get())
                 .add(ModItems.ZIYING_SWORD.get(), ModItems.SUYU_SWORD.get(), ModItems.ZIYU_YUANYANG_SWORD.get())
+                .add(ModItems.ZIYING_SPEAR.get(), ModItems.SUYU_SPEAR.get(), ModItems.ZIYU_YUANYANG_SPEAR.get())
                 .add(ModItems.ZIYING_AXE.get(), ModItems.SUYU_AXE.get(), ModItems.ZIYU_YUANYANG_AXE.get())
                 .add(ModItems.ZHUIYUE_SWORD.get(), ModItems.CAIYUN_SWORD.get(), ModItems.BAIHUA_SWORD.get());
 

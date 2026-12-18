@@ -85,6 +85,8 @@ public class ModTags {
         public static final TagKey<Item> ZIYING_TOOL_MATERIALS = tag("ziying_tool_materials");
         public static final TagKey<Item> SUYU_TOOL_MATERIALS = tag("suyu_tool_materials");
         public static final TagKey<Item> ZIYU_YUANYANG_TOOL_MATERIALS = tag("ziyu_yuanyang_tool_materials");
+        public static final TagKey<Item> ZHUIYUE_TOOL_MATERIALS = tag("zhuiyue_tool_materials");
+        public static final TagKey<Item> CAIYUN_TOOL_MATERIALS = tag("caiyun_tool_materials");
 
         private static TagKey<Item> tag(String name) {
             return ItemTags.create(Identifier.parse(OrnPlants.MODID + ":" + name));
@@ -99,6 +101,7 @@ public class ModTags {
         public static final TagKey<Biome> NO_ENEMY = tag("no_enemy");
         public static final TagKey<Biome> HARVEST = tag("harvest");
         public static final TagKey<Biome> FLOWERS_AND_MOON = tag("flowers_and_moon");
+        public static final TagKey<Biome> RAINY_NIGHT_PEACEFUL = tag("rainy_night_peaceful");
         public static final TagKey<Biome> BAIHUA_CAT_SPAWNS = tag("baihua_cat_spawns");
         public static final TagKey<Biome> PINK_BAIHUA_CAT = tag("has_baihua_cat_variant/pink_baihua_cat");
         public static final TagKey<Biome> BLUE_BAIHUA_CAT = tag("has_baihua_cat_variant/blue_baihua_cat");

@@ -55,7 +55,10 @@ public class ModModelProvider extends ModelProvider {
             Optional.empty(),
             LEAF
     );
-    private static final Set<Block> HANDWRITTEN = Set.of(
+    private static final Set<Item> HANDWRITTEN_ITEMS = Set.of(
+            ModItems.ZIYING_SPEAR.get(), ModItems.SUYU_SPEAR.get(), ModItems.ZIYU_YUANYANG_SPEAR.get()
+    );
+    private static final Set<Block> HANDWRITTEN_BLOCKS = Set.of(
             ModBlocks.MISCANTHUS.get(), ModBlocks.GOLDEN_MISCANTHUS.get(),
             ModBlocks.CAMELLIA_LEAVES.get(), ModBlocks.PINK_CAMELLIA_LEAVES.get(),
             ModBlocks.WHITE_CAMELLIA_LEAVES.get(), ModBlocks.VERSICOLOR_CAMELLIA_LEAVES.get(),
@@ -112,7 +115,7 @@ public class ModModelProvider extends ModelProvider {
     }
 
     private record WoodSet(Block log, Block wood, @Nullable Block strippedLog, @Nullable Block strippedWood,
-                           Block planks, Block stairs, Block slab, Block button, Block pressurePlate,
+                           Block planks, Block shelves, Block stairs, Block slab, Block button, Block pressurePlate,
                            Block fence, Block fenceGate, Block door, Block trapdoor,
                            Block sign, Block wallSign, Block hangingSign, Block wallHangingSign) {
     }
@@ -123,7 +126,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.RED_MEI_LOG.get(), ModBlocks.RED_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_RED_MEI_LOG.get(), ModBlocks.STRIPPED_RED_MEI_WOOD.get(),
-                        ModBlocks.RED_MEI_PLANKS.get(), ModBlocks.RED_MEI_STAIRS.get(), ModBlocks.RED_MEI_SLAB.get(),
+                        ModBlocks.RED_MEI_PLANKS.get(), ModBlocks.RED_MEI_SHELF.get(),
+                        ModBlocks.RED_MEI_STAIRS.get(), ModBlocks.RED_MEI_SLAB.get(),
                         ModBlocks.RED_MEI_BUTTON.get(), ModBlocks.RED_MEI_PRESSURE_PLATE.get(),
                         ModBlocks.RED_MEI_FENCE.get(), ModBlocks.RED_MEI_FENCE_GATE.get(),
                         ModBlocks.RED_MEI_DOOR.get(), ModBlocks.RED_MEI_TRAPDOOR.get(),
@@ -133,7 +137,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.WHITE_MEI_LOG.get(), ModBlocks.WHITE_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_WHITE_MEI_LOG.get(), ModBlocks.STRIPPED_WHITE_MEI_WOOD.get(),
-                        ModBlocks.WHITE_MEI_PLANKS.get(), ModBlocks.WHITE_MEI_STAIRS.get(), ModBlocks.WHITE_MEI_SLAB.get(),
+                        ModBlocks.WHITE_MEI_PLANKS.get(), ModBlocks.WHITE_MEI_SHELF.get(),
+                        ModBlocks.WHITE_MEI_STAIRS.get(), ModBlocks.WHITE_MEI_SLAB.get(),
                         ModBlocks.WHITE_MEI_BUTTON.get(), ModBlocks.WHITE_MEI_PRESSURE_PLATE.get(),
                         ModBlocks.WHITE_MEI_FENCE.get(), ModBlocks.WHITE_MEI_FENCE_GATE.get(),
                         ModBlocks.WHITE_MEI_DOOR.get(), ModBlocks.WHITE_MEI_TRAPDOOR.get(),
@@ -143,7 +148,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.GREEN_CALYX_MEI_LOG.get(), ModBlocks.GREEN_CALYX_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_GREEN_CALYX_MEI_LOG.get(), ModBlocks.STRIPPED_GREEN_CALYX_MEI_WOOD.get(),
-                        ModBlocks.GREEN_CALYX_MEI_PLANKS.get(), ModBlocks.GREEN_CALYX_MEI_STAIRS.get(), ModBlocks.GREEN_CALYX_MEI_SLAB.get(),
+                        ModBlocks.GREEN_CALYX_MEI_PLANKS.get(), ModBlocks.GREEN_CALYX_MEI_SHELF.get(),
+                        ModBlocks.GREEN_CALYX_MEI_STAIRS.get(), ModBlocks.GREEN_CALYX_MEI_SLAB.get(),
                         ModBlocks.GREEN_CALYX_MEI_BUTTON.get(), ModBlocks.GREEN_CALYX_MEI_PRESSURE_PLATE.get(),
                         ModBlocks.GREEN_CALYX_MEI_FENCE.get(), ModBlocks.GREEN_CALYX_MEI_FENCE_GATE.get(),
                         ModBlocks.GREEN_CALYX_MEI_DOOR.get(), ModBlocks.GREEN_CALYX_MEI_TRAPDOOR.get(),
@@ -153,7 +159,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.DOUBLE_PINK_MEI_LOG.get(), ModBlocks.DOUBLE_PINK_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_DOUBLE_PINK_MEI_LOG.get(), ModBlocks.STRIPPED_DOUBLE_PINK_MEI_WOOD.get(),
-                        ModBlocks.DOUBLE_PINK_MEI_PLANKS.get(), ModBlocks.DOUBLE_PINK_MEI_STAIRS.get(), ModBlocks.DOUBLE_PINK_MEI_SLAB.get(),
+                        ModBlocks.DOUBLE_PINK_MEI_PLANKS.get(), ModBlocks.DOUBLE_PINK_MEI_SHELF.get(),
+                        ModBlocks.DOUBLE_PINK_MEI_STAIRS.get(), ModBlocks.DOUBLE_PINK_MEI_SLAB.get(),
                         ModBlocks.DOUBLE_PINK_MEI_BUTTON.get(), ModBlocks.DOUBLE_PINK_MEI_PRESSURE_PLATE.get(),
                         ModBlocks.DOUBLE_PINK_MEI_FENCE.get(), ModBlocks.DOUBLE_PINK_MEI_FENCE_GATE.get(),
                         ModBlocks.DOUBLE_PINK_MEI_DOOR.get(), ModBlocks.DOUBLE_PINK_MEI_TRAPDOOR.get(),
@@ -163,7 +170,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.CRABAPPLE_LOG.get(), ModBlocks.CRABAPPLE_WOOD.get(),
                         ModBlocks.STRIPPED_CRABAPPLE_LOG.get(), ModBlocks.STRIPPED_CRABAPPLE_WOOD.get(),
-                        ModBlocks.CRABAPPLE_PLANKS.get(), ModBlocks.CRABAPPLE_STAIRS.get(), ModBlocks.CRABAPPLE_SLAB.get(),
+                        ModBlocks.CRABAPPLE_PLANKS.get(), ModBlocks.CRABAPPLE_SHELF.get(),
+                        ModBlocks.CRABAPPLE_STAIRS.get(), ModBlocks.CRABAPPLE_SLAB.get(),
                         ModBlocks.CRABAPPLE_BUTTON.get(), ModBlocks.CRABAPPLE_PRESSURE_PLATE.get(),
                         ModBlocks.CRABAPPLE_FENCE.get(), ModBlocks.CRABAPPLE_FENCE_GATE.get(),
                         ModBlocks.CRABAPPLE_DOOR.get(), ModBlocks.CRABAPPLE_TRAPDOOR.get(),
@@ -173,7 +181,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.APRICOT_LOG.get(), ModBlocks.APRICOT_WOOD.get(),
                         ModBlocks.STRIPPED_APRICOT_LOG.get(), ModBlocks.STRIPPED_APRICOT_WOOD.get(),
-                        ModBlocks.APRICOT_PLANKS.get(), ModBlocks.APRICOT_STAIRS.get(), ModBlocks.APRICOT_SLAB.get(),
+                        ModBlocks.APRICOT_PLANKS.get(), ModBlocks.APRICOT_SHELF.get(),
+                        ModBlocks.APRICOT_STAIRS.get(), ModBlocks.APRICOT_SLAB.get(),
                         ModBlocks.APRICOT_BUTTON.get(), ModBlocks.APRICOT_PRESSURE_PLATE.get(),
                         ModBlocks.APRICOT_FENCE.get(), ModBlocks.APRICOT_FENCE_GATE.get(),
                         ModBlocks.APRICOT_DOOR.get(), ModBlocks.APRICOT_TRAPDOOR.get(),
@@ -183,7 +192,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.PEACH_LOG.get(), ModBlocks.PEACH_WOOD.get(),
                         ModBlocks.STRIPPED_PEACH_LOG.get(), ModBlocks.STRIPPED_PEACH_WOOD.get(),
-                        ModBlocks.PEACH_PLANKS.get(), ModBlocks.PEACH_STAIRS.get(), ModBlocks.PEACH_SLAB.get(),
+                        ModBlocks.PEACH_PLANKS.get(), ModBlocks.PEACH_SHELF.get(),
+                        ModBlocks.PEACH_STAIRS.get(), ModBlocks.PEACH_SLAB.get(),
                         ModBlocks.PEACH_BUTTON.get(), ModBlocks.PEACH_PRESSURE_PLATE.get(),
                         ModBlocks.PEACH_FENCE.get(), ModBlocks.PEACH_FENCE_GATE.get(),
                         ModBlocks.PEACH_DOOR.get(), ModBlocks.PEACH_TRAPDOOR.get(),
@@ -193,7 +203,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_WOOD.get(),
                         ModBlocks.STRIPPED_PEAR_LOG.get(), ModBlocks.STRIPPED_PEAR_WOOD.get(),
-                        ModBlocks.PEAR_PLANKS.get(), ModBlocks.PEAR_STAIRS.get(), ModBlocks.PEAR_SLAB.get(),
+                        ModBlocks.PEAR_PLANKS.get(), ModBlocks.PEAR_SHELF.get(),
+                        ModBlocks.PEAR_STAIRS.get(), ModBlocks.PEAR_SLAB.get(),
                         ModBlocks.PEAR_BUTTON.get(), ModBlocks.PEAR_PRESSURE_PLATE.get(),
                         ModBlocks.PEAR_FENCE.get(), ModBlocks.PEAR_FENCE_GATE.get(),
                         ModBlocks.PEAR_DOOR.get(), ModBlocks.PEAR_TRAPDOOR.get(),
@@ -203,7 +214,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.PURPLE_LEAF_PLUM_WOOD.get(),
                         ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_WOOD.get(),
-                        ModBlocks.PURPLE_LEAF_PLUM_PLANKS.get(), ModBlocks.PURPLE_LEAF_PLUM_STAIRS.get(), ModBlocks.PURPLE_LEAF_PLUM_SLAB.get(),
+                        ModBlocks.PURPLE_LEAF_PLUM_PLANKS.get(), ModBlocks.PURPLE_LEAF_PLUM_SHELF.get(),
+                        ModBlocks.PURPLE_LEAF_PLUM_STAIRS.get(), ModBlocks.PURPLE_LEAF_PLUM_SLAB.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_BUTTON.get(), ModBlocks.PURPLE_LEAF_PLUM_PRESSURE_PLATE.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_FENCE.get(), ModBlocks.PURPLE_LEAF_PLUM_FENCE_GATE.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_DOOR.get(), ModBlocks.PURPLE_LEAF_PLUM_TRAPDOOR.get(),
@@ -213,7 +225,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.OSMANTHUS_WOOD.get(),
                         ModBlocks.STRIPPED_OSMANTHUS_LOG.get(), ModBlocks.STRIPPED_OSMANTHUS_WOOD.get(),
-                        ModBlocks.OSMANTHUS_PLANKS.get(), ModBlocks.OSMANTHUS_STAIRS.get(), ModBlocks.OSMANTHUS_SLAB.get(),
+                        ModBlocks.OSMANTHUS_PLANKS.get(), ModBlocks.OSMANTHUS_SHELF.get(),
+                        ModBlocks.OSMANTHUS_STAIRS.get(), ModBlocks.OSMANTHUS_SLAB.get(),
                         ModBlocks.OSMANTHUS_BUTTON.get(), ModBlocks.OSMANTHUS_PRESSURE_PLATE.get(),
                         ModBlocks.OSMANTHUS_FENCE.get(), ModBlocks.OSMANTHUS_FENCE_GATE.get(),
                         ModBlocks.OSMANTHUS_DOOR.get(), ModBlocks.OSMANTHUS_TRAPDOOR.get(),
@@ -223,7 +236,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.GINKGO_LOG.get(), ModBlocks.GINKGO_WOOD.get(),
                         ModBlocks.STRIPPED_GINKGO_LOG.get(), ModBlocks.STRIPPED_GINKGO_WOOD.get(),
-                        ModBlocks.GINKGO_PLANKS.get(), ModBlocks.GINKGO_STAIRS.get(), ModBlocks.GINKGO_SLAB.get(),
+                        ModBlocks.GINKGO_PLANKS.get(), ModBlocks.GINKGO_SHELF.get(),
+                        ModBlocks.GINKGO_STAIRS.get(), ModBlocks.GINKGO_SLAB.get(),
                         ModBlocks.GINKGO_BUTTON.get(), ModBlocks.GINKGO_PRESSURE_PLATE.get(),
                         ModBlocks.GINKGO_FENCE.get(), ModBlocks.GINKGO_FENCE_GATE.get(),
                         ModBlocks.GINKGO_DOOR.get(), ModBlocks.GINKGO_TRAPDOOR.get(),
@@ -233,7 +247,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.CHINESE_PARASOL_LOG.get(), ModBlocks.CHINESE_PARASOL_WOOD.get(),
                         ModBlocks.STRIPPED_CHINESE_PARASOL_LOG.get(), ModBlocks.STRIPPED_CHINESE_PARASOL_WOOD.get(),
-                        ModBlocks.CHINESE_PARASOL_PLANKS.get(), ModBlocks.CHINESE_PARASOL_STAIRS.get(), ModBlocks.CHINESE_PARASOL_SLAB.get(),
+                        ModBlocks.CHINESE_PARASOL_PLANKS.get(), ModBlocks.CHINESE_PARASOL_SHELF.get(),
+                        ModBlocks.CHINESE_PARASOL_STAIRS.get(), ModBlocks.CHINESE_PARASOL_SLAB.get(),
                         ModBlocks.CHINESE_PARASOL_BUTTON.get(), ModBlocks.CHINESE_PARASOL_PRESSURE_PLATE.get(),
                         ModBlocks.CHINESE_PARASOL_FENCE.get(), ModBlocks.CHINESE_PARASOL_FENCE_GATE.get(),
                         ModBlocks.CHINESE_PARASOL_DOOR.get(), ModBlocks.CHINESE_PARASOL_TRAPDOOR.get(),
@@ -243,7 +258,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.SWEETGUM_LOG.get(), ModBlocks.SWEETGUM_WOOD.get(),
                         ModBlocks.STRIPPED_SWEETGUM_LOG.get(), ModBlocks.STRIPPED_SWEETGUM_WOOD.get(),
-                        ModBlocks.SWEETGUM_PLANKS.get(), ModBlocks.SWEETGUM_STAIRS.get(), ModBlocks.SWEETGUM_SLAB.get(),
+                        ModBlocks.SWEETGUM_PLANKS.get(), ModBlocks.SWEETGUM_SHELF.get(),
+                        ModBlocks.SWEETGUM_STAIRS.get(), ModBlocks.SWEETGUM_SLAB.get(),
                         ModBlocks.SWEETGUM_BUTTON.get(), ModBlocks.SWEETGUM_PRESSURE_PLATE.get(),
                         ModBlocks.SWEETGUM_FENCE.get(), ModBlocks.SWEETGUM_FENCE_GATE.get(),
                         ModBlocks.SWEETGUM_DOOR.get(), ModBlocks.SWEETGUM_TRAPDOOR.get(),
@@ -253,7 +269,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.CAMPHOR_LOG.get(), ModBlocks.CAMPHOR_WOOD.get(),
                         ModBlocks.STRIPPED_CAMPHOR_LOG.get(), ModBlocks.STRIPPED_CAMPHOR_WOOD.get(),
-                        ModBlocks.CAMPHOR_PLANKS.get(), ModBlocks.CAMPHOR_STAIRS.get(), ModBlocks.CAMPHOR_SLAB.get(),
+                        ModBlocks.CAMPHOR_PLANKS.get(), ModBlocks.CAMPHOR_SHELF.get(),
+                        ModBlocks.CAMPHOR_STAIRS.get(), ModBlocks.CAMPHOR_SLAB.get(),
                         ModBlocks.CAMPHOR_BUTTON.get(), ModBlocks.CAMPHOR_PRESSURE_PLATE.get(),
                         ModBlocks.CAMPHOR_FENCE.get(), ModBlocks.CAMPHOR_FENCE_GATE.get(),
                         ModBlocks.CAMPHOR_DOOR.get(), ModBlocks.CAMPHOR_TRAPDOOR.get(),
@@ -263,7 +280,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.DOVE_TREE_LOG.get(), ModBlocks.DOVE_TREE_WOOD.get(),
                         ModBlocks.STRIPPED_DOVE_TREE_LOG.get(), ModBlocks.STRIPPED_DOVE_TREE_WOOD.get(),
-                        ModBlocks.DOVE_TREE_PLANKS.get(), ModBlocks.DOVE_TREE_STAIRS.get(), ModBlocks.DOVE_TREE_SLAB.get(),
+                        ModBlocks.DOVE_TREE_PLANKS.get(), ModBlocks.DOVE_TREE_SHELF.get(),
+                        ModBlocks.DOVE_TREE_STAIRS.get(), ModBlocks.DOVE_TREE_SLAB.get(),
                         ModBlocks.DOVE_TREE_BUTTON.get(), ModBlocks.DOVE_TREE_PRESSURE_PLATE.get(),
                         ModBlocks.DOVE_TREE_FENCE.get(), ModBlocks.DOVE_TREE_FENCE_GATE.get(),
                         ModBlocks.DOVE_TREE_DOOR.get(), ModBlocks.DOVE_TREE_TRAPDOOR.get(),
@@ -273,7 +291,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.CHINABERRY_LOG.get(), ModBlocks.CHINABERRY_WOOD.get(),
                         ModBlocks.STRIPPED_CHINABERRY_LOG.get(), ModBlocks.STRIPPED_CHINABERRY_WOOD.get(),
-                        ModBlocks.CHINABERRY_PLANKS.get(), ModBlocks.CHINABERRY_STAIRS.get(), ModBlocks.CHINABERRY_SLAB.get(),
+                        ModBlocks.CHINABERRY_PLANKS.get(), ModBlocks.CHINABERRY_SHELF.get(),
+                        ModBlocks.CHINABERRY_STAIRS.get(), ModBlocks.CHINABERRY_SLAB.get(),
                         ModBlocks.CHINABERRY_BUTTON.get(), ModBlocks.CHINABERRY_PRESSURE_PLATE.get(),
                         ModBlocks.CHINABERRY_FENCE.get(), ModBlocks.CHINABERRY_FENCE_GATE.get(),
                         ModBlocks.CHINABERRY_DOOR.get(), ModBlocks.CHINABERRY_TRAPDOOR.get(),
@@ -283,7 +302,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.DESERT_POPLAR_LOG.get(), ModBlocks.DESERT_POPLAR_WOOD.get(),
                         ModBlocks.STRIPPED_DESERT_POPLAR_LOG.get(), ModBlocks.STRIPPED_DESERT_POPLAR_WOOD.get(),
-                        ModBlocks.DESERT_POPLAR_PLANKS.get(), ModBlocks.DESERT_POPLAR_STAIRS.get(), ModBlocks.DESERT_POPLAR_SLAB.get(),
+                        ModBlocks.DESERT_POPLAR_PLANKS.get(), ModBlocks.DESERT_POPLAR_SHELF.get(),
+                        ModBlocks.DESERT_POPLAR_STAIRS.get(), ModBlocks.DESERT_POPLAR_SLAB.get(),
                         ModBlocks.DESERT_POPLAR_BUTTON.get(), ModBlocks.DESERT_POPLAR_PRESSURE_PLATE.get(),
                         ModBlocks.DESERT_POPLAR_FENCE.get(), ModBlocks.DESERT_POPLAR_FENCE_GATE.get(),
                         ModBlocks.DESERT_POPLAR_DOOR.get(), ModBlocks.DESERT_POPLAR_TRAPDOOR.get(),
@@ -293,7 +313,8 @@ public class ModModelProvider extends ModelProvider {
                 new WoodSet(
                         ModBlocks.CRAPE_MYRTLE_LOG.get(), ModBlocks.CRAPE_MYRTLE_WOOD.get(),
                         null, null,
-                        ModBlocks.CRAPE_MYRTLE_PLANKS.get(), ModBlocks.CRAPE_MYRTLE_STAIRS.get(), ModBlocks.CRAPE_MYRTLE_SLAB.get(),
+                        ModBlocks.CRAPE_MYRTLE_PLANKS.get(), ModBlocks.CRAPE_MYRTLE_SHELF.get(),
+                        ModBlocks.CRAPE_MYRTLE_STAIRS.get(), ModBlocks.CRAPE_MYRTLE_SLAB.get(),
                         ModBlocks.CRAPE_MYRTLE_BUTTON.get(), ModBlocks.CRAPE_MYRTLE_PRESSURE_PLATE.get(),
                         ModBlocks.CRAPE_MYRTLE_FENCE.get(), ModBlocks.CRAPE_MYRTLE_FENCE_GATE.get(),
                         ModBlocks.CRAPE_MYRTLE_DOOR.get(), ModBlocks.CRAPE_MYRTLE_TRAPDOOR.get(),
@@ -836,9 +857,10 @@ public class ModModelProvider extends ModelProvider {
         g.createParticleOnlyBlock(ws.sign(), ws.planks());
         g.createParticleOnlyBlock(ws.wallSign(), ws.planks());
 
-        Block hangingParticle = ws.strippedLog() != null ? ws.strippedLog() : ws.log();
-        g.createParticleOnlyBlock(ws.hangingSign(), hangingParticle);
-        g.createParticleOnlyBlock(ws.wallHangingSign(), hangingParticle);
+        Block particle = ws.strippedLog() != null ? ws.strippedLog() : ws.log();
+        g.createParticleOnlyBlock(ws.hangingSign(), particle);
+        g.createParticleOnlyBlock(ws.wallHangingSign(), particle);
+        g.createShelf(ws.shelves(), particle);
 
         Identifier signItemModel = g.createFlatItemModel(ws.sign().asItem());
         g.registerSimpleItemModel(ws.sign().asItem(), signItemModel);
@@ -1218,19 +1240,20 @@ public class ModModelProvider extends ModelProvider {
 
     @Override
     protected Stream<? extends Holder<Item>> getKnownItems() {
-        Set<Item> handwrittenItems = HANDWRITTEN.stream()
+        Set<Item> handwrittenItems = HANDWRITTEN_BLOCKS.stream()
                 .map(Block::asItem)
                 .filter(item -> item != Items.AIR)
                 .collect(Collectors.toSet());
 
         return ModItems.ITEMS.getEntries().stream()
-                .filter(h -> !handwrittenItems.contains(h.get()));
+                .filter(h -> !handwrittenItems.contains(h.get()))
+                .filter(h -> !HANDWRITTEN_ITEMS.contains(h.get()));
     }
 
     @Override
     protected Stream<? extends Holder<Block>> getKnownBlocks() {
         return ModBlocks.BLOCKS.getEntries().stream()
-                .filter(h -> !HANDWRITTEN.contains(h.get()))
+                .filter(h -> !HANDWRITTEN_BLOCKS.contains(h.get()))
                 .filter(h -> !BLOCKSTATE_ONLY_HANDWRITTEN.contains(h.get()))
                 .filter(h -> !ITEM_ONLY.contains(h.get()));
     }

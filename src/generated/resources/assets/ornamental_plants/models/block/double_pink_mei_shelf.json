@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_body",
+  "textures": {
+    "all": "ornamental_plants:block/double_pink_mei_shelf",
+    "particle": "ornamental_plants:block/stripped_double_pink_mei_log"
+  }
+}

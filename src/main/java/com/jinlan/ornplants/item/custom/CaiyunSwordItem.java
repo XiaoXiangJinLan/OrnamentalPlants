@@ -11,7 +11,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.function.Consumer;
 
-public class CaiyunSwordItem extends ZhuiyueSwordItem{
+public class CaiyunSwordItem extends Item{
     public CaiyunSwordItem(Properties properties) {
         super(properties);
     }
@@ -22,7 +22,7 @@ public class CaiyunSwordItem extends ZhuiyueSwordItem{
 
         if (attacker.level().isDarkOutside() && !attacker.level().isRaining() && !attacker.level().isThundering()) {
             int currentDamage = stack.getDamageValue();
-            int newDamage = Math.max(0, currentDamage - 66);
+            int newDamage = Math.max(0, currentDamage - 67);
             stack.setDamageValue(newDamage);
         }
     }

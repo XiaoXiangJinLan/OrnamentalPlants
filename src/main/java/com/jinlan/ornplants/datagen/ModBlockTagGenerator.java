@@ -331,6 +331,24 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
                 .add(ModBlocks.DESERT_POPLAR_PLANKS.get())
                 .add(ModBlocks.CRAPE_MYRTLE_PLANKS.get());
 
+        this.tag(BlockTags.WOODEN_SHELVES)
+                .add(ModBlocks.RED_MEI_SHELF.get(), ModBlocks.WHITE_MEI_SHELF.get(),
+                        ModBlocks.GREEN_CALYX_MEI_SHELF.get(), ModBlocks.DOUBLE_PINK_MEI_SHELF.get())
+                .add(ModBlocks.CRABAPPLE_SHELF.get())
+                .add(ModBlocks.APRICOT_SHELF.get())
+                .add(ModBlocks.PEACH_SHELF.get())
+                .add(ModBlocks.PEAR_SHELF.get())
+                .add(ModBlocks.PURPLE_LEAF_PLUM_SHELF.get())
+                .add(ModBlocks.OSMANTHUS_SHELF.get())
+                .add(ModBlocks.GINKGO_SHELF.get())
+                .add(ModBlocks.CHINESE_PARASOL_SHELF.get())
+                .add(ModBlocks.SWEETGUM_SHELF.get())
+                .add(ModBlocks.CAMPHOR_SHELF.get())
+                .add(ModBlocks.DOVE_TREE_SHELF.get())
+                .add(ModBlocks.CHINABERRY_SHELF.get())
+                .add(ModBlocks.DESERT_POPLAR_SHELF.get())
+                .add(ModBlocks.CRAPE_MYRTLE_SHELF.get());
+
         this.tag(BlockTags.WOODEN_STAIRS)
                 .add(ModBlocks.RED_MEI_STAIRS.get(), ModBlocks.WHITE_MEI_STAIRS.get(),
                         ModBlocks.GREEN_CALYX_MEI_STAIRS.get(), ModBlocks.DOUBLE_PINK_MEI_STAIRS.get())

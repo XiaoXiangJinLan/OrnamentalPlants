@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_center",
+  "textures": {
+    "all": "ornamental_plants:block/peach_shelf",
+    "particle": "ornamental_plants:block/stripped_peach_log"
+  }
+}

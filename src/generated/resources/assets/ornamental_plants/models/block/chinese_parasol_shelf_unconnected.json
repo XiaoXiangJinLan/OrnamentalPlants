@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_unconnected",
+  "textures": {
+    "all": "ornamental_plants:block/chinese_parasol_shelf",
+    "particle": "ornamental_plants:block/stripped_chinese_parasol_log"
+  }
+}

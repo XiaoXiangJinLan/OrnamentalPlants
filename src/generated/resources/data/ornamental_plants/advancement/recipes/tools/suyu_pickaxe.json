@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "ornamental_plants:suyu_bead"
+            "items": "#ornamental_plants:suyu_tool_materials"
           }
         ]
       },

@@ -29,7 +29,8 @@ public class ModRecipeProvider extends RecipeProvider {
     private record WoodRecipeSet(
             Block log, Block wood,
             @Nullable Block strippedLog, @Nullable Block strippedWood,
-            Block planks, Block stairs, Block slab,
+            Block planks, Block shelves,
+            Block stairs, Block slab,
             Block door, Block trapdoor,
             Block fence, Block fenceGate,
             Block button, Block pressurePlate,
@@ -44,7 +45,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.RED_MEI_LOG.get(), ModBlocks.RED_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_RED_MEI_LOG.get(), ModBlocks.STRIPPED_RED_MEI_WOOD.get(),
-                        ModBlocks.RED_MEI_PLANKS.get(), ModBlocks.RED_MEI_STAIRS.get(), ModBlocks.RED_MEI_SLAB.get(),
+                        ModBlocks.RED_MEI_PLANKS.get(), ModBlocks.RED_MEI_SHELF.get(),
+                        ModBlocks.RED_MEI_STAIRS.get(), ModBlocks.RED_MEI_SLAB.get(),
                         ModBlocks.RED_MEI_DOOR.get(), ModBlocks.RED_MEI_TRAPDOOR.get(),
                         ModBlocks.RED_MEI_FENCE.get(), ModBlocks.RED_MEI_FENCE_GATE.get(),
                         ModBlocks.RED_MEI_BUTTON.get(), ModBlocks.RED_MEI_PRESSURE_PLATE.get(),
@@ -55,7 +57,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.WHITE_MEI_LOG.get(), ModBlocks.WHITE_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_WHITE_MEI_LOG.get(), ModBlocks.STRIPPED_WHITE_MEI_WOOD.get(),
-                        ModBlocks.WHITE_MEI_PLANKS.get(), ModBlocks.WHITE_MEI_STAIRS.get(), ModBlocks.WHITE_MEI_SLAB.get(),
+                        ModBlocks.WHITE_MEI_PLANKS.get(), ModBlocks.WHITE_MEI_SHELF.get(),
+                        ModBlocks.WHITE_MEI_STAIRS.get(), ModBlocks.WHITE_MEI_SLAB.get(),
                         ModBlocks.WHITE_MEI_DOOR.get(), ModBlocks.WHITE_MEI_TRAPDOOR.get(),
                         ModBlocks.WHITE_MEI_FENCE.get(), ModBlocks.WHITE_MEI_FENCE_GATE.get(),
                         ModBlocks.WHITE_MEI_BUTTON.get(), ModBlocks.WHITE_MEI_PRESSURE_PLATE.get(),
@@ -66,7 +69,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.GREEN_CALYX_MEI_LOG.get(), ModBlocks.GREEN_CALYX_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_GREEN_CALYX_MEI_LOG.get(), ModBlocks.STRIPPED_GREEN_CALYX_MEI_WOOD.get(),
-                        ModBlocks.GREEN_CALYX_MEI_PLANKS.get(), ModBlocks.GREEN_CALYX_MEI_STAIRS.get(), ModBlocks.GREEN_CALYX_MEI_SLAB.get(),
+                        ModBlocks.GREEN_CALYX_MEI_PLANKS.get(), ModBlocks.GREEN_CALYX_MEI_SHELF.get(),
+                        ModBlocks.GREEN_CALYX_MEI_STAIRS.get(), ModBlocks.GREEN_CALYX_MEI_SLAB.get(),
                         ModBlocks.GREEN_CALYX_MEI_DOOR.get(), ModBlocks.GREEN_CALYX_MEI_TRAPDOOR.get(),
                         ModBlocks.GREEN_CALYX_MEI_FENCE.get(), ModBlocks.GREEN_CALYX_MEI_FENCE_GATE.get(),
                         ModBlocks.GREEN_CALYX_MEI_BUTTON.get(), ModBlocks.GREEN_CALYX_MEI_PRESSURE_PLATE.get(),
@@ -77,7 +81,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.DOUBLE_PINK_MEI_LOG.get(), ModBlocks.DOUBLE_PINK_MEI_WOOD.get(),
                         ModBlocks.STRIPPED_DOUBLE_PINK_MEI_LOG.get(), ModBlocks.STRIPPED_DOUBLE_PINK_MEI_WOOD.get(),
-                        ModBlocks.DOUBLE_PINK_MEI_PLANKS.get(), ModBlocks.DOUBLE_PINK_MEI_STAIRS.get(), ModBlocks.DOUBLE_PINK_MEI_SLAB.get(),
+                        ModBlocks.DOUBLE_PINK_MEI_PLANKS.get(), ModBlocks.DOUBLE_PINK_MEI_SHELF.get(),
+                        ModBlocks.DOUBLE_PINK_MEI_STAIRS.get(), ModBlocks.DOUBLE_PINK_MEI_SLAB.get(),
                         ModBlocks.DOUBLE_PINK_MEI_DOOR.get(), ModBlocks.DOUBLE_PINK_MEI_TRAPDOOR.get(),
                         ModBlocks.DOUBLE_PINK_MEI_FENCE.get(), ModBlocks.DOUBLE_PINK_MEI_FENCE_GATE.get(),
                         ModBlocks.DOUBLE_PINK_MEI_BUTTON.get(), ModBlocks.DOUBLE_PINK_MEI_PRESSURE_PLATE.get(),
@@ -88,7 +93,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.CRABAPPLE_LOG.get(), ModBlocks.CRABAPPLE_WOOD.get(),
                         ModBlocks.STRIPPED_CRABAPPLE_LOG.get(), ModBlocks.STRIPPED_CRABAPPLE_WOOD.get(),
-                        ModBlocks.CRABAPPLE_PLANKS.get(), ModBlocks.CRABAPPLE_STAIRS.get(), ModBlocks.CRABAPPLE_SLAB.get(),
+                        ModBlocks.CRABAPPLE_PLANKS.get(), ModBlocks.CRABAPPLE_SHELF.get(),
+                        ModBlocks.CRABAPPLE_STAIRS.get(), ModBlocks.CRABAPPLE_SLAB.get(),
                         ModBlocks.CRABAPPLE_DOOR.get(), ModBlocks.CRABAPPLE_TRAPDOOR.get(),
                         ModBlocks.CRABAPPLE_FENCE.get(), ModBlocks.CRABAPPLE_FENCE_GATE.get(),
                         ModBlocks.CRABAPPLE_BUTTON.get(), ModBlocks.CRABAPPLE_PRESSURE_PLATE.get(),
@@ -99,7 +105,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.APRICOT_LOG.get(), ModBlocks.APRICOT_WOOD.get(),
                         ModBlocks.STRIPPED_APRICOT_LOG.get(), ModBlocks.STRIPPED_APRICOT_WOOD.get(),
-                        ModBlocks.APRICOT_PLANKS.get(), ModBlocks.APRICOT_STAIRS.get(), ModBlocks.APRICOT_SLAB.get(),
+                        ModBlocks.APRICOT_PLANKS.get(), ModBlocks.APRICOT_SHELF.get(),
+                        ModBlocks.APRICOT_STAIRS.get(), ModBlocks.APRICOT_SLAB.get(),
                         ModBlocks.APRICOT_DOOR.get(), ModBlocks.APRICOT_TRAPDOOR.get(),
                         ModBlocks.APRICOT_FENCE.get(), ModBlocks.APRICOT_FENCE_GATE.get(),
                         ModBlocks.APRICOT_BUTTON.get(), ModBlocks.APRICOT_PRESSURE_PLATE.get(),
@@ -110,7 +117,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.PEACH_LOG.get(), ModBlocks.PEACH_WOOD.get(),
                         ModBlocks.STRIPPED_PEACH_LOG.get(), ModBlocks.STRIPPED_PEACH_WOOD.get(),
-                        ModBlocks.PEACH_PLANKS.get(), ModBlocks.PEACH_STAIRS.get(), ModBlocks.PEACH_SLAB.get(),
+                        ModBlocks.PEACH_PLANKS.get(), ModBlocks.PEACH_SHELF.get(),
+                        ModBlocks.PEACH_STAIRS.get(), ModBlocks.PEACH_SLAB.get(),
                         ModBlocks.PEACH_DOOR.get(), ModBlocks.PEACH_TRAPDOOR.get(),
                         ModBlocks.PEACH_FENCE.get(), ModBlocks.PEACH_FENCE_GATE.get(),
                         ModBlocks.PEACH_BUTTON.get(), ModBlocks.PEACH_PRESSURE_PLATE.get(),
@@ -121,7 +129,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_WOOD.get(),
                         ModBlocks.STRIPPED_PEAR_LOG.get(), ModBlocks.STRIPPED_PEAR_WOOD.get(),
-                        ModBlocks.PEAR_PLANKS.get(), ModBlocks.PEAR_STAIRS.get(), ModBlocks.PEAR_SLAB.get(),
+                        ModBlocks.PEAR_PLANKS.get(), ModBlocks.PEAR_SHELF.get(),
+                        ModBlocks.PEAR_STAIRS.get(), ModBlocks.PEAR_SLAB.get(),
                         ModBlocks.PEAR_DOOR.get(), ModBlocks.PEAR_TRAPDOOR.get(),
                         ModBlocks.PEAR_FENCE.get(), ModBlocks.PEAR_FENCE_GATE.get(),
                         ModBlocks.PEAR_BUTTON.get(), ModBlocks.PEAR_PRESSURE_PLATE.get(),
@@ -132,7 +141,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.PURPLE_LEAF_PLUM_WOOD.get(),
                         ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.STRIPPED_PURPLE_LEAF_PLUM_WOOD.get(),
-                        ModBlocks.PURPLE_LEAF_PLUM_PLANKS.get(), ModBlocks.PURPLE_LEAF_PLUM_STAIRS.get(), ModBlocks.PURPLE_LEAF_PLUM_SLAB.get(),
+                        ModBlocks.PURPLE_LEAF_PLUM_PLANKS.get(), ModBlocks.PURPLE_LEAF_PLUM_SHELF.get(),
+                        ModBlocks.PURPLE_LEAF_PLUM_STAIRS.get(), ModBlocks.PURPLE_LEAF_PLUM_SLAB.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_DOOR.get(), ModBlocks.PURPLE_LEAF_PLUM_TRAPDOOR.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_FENCE.get(), ModBlocks.PURPLE_LEAF_PLUM_FENCE_GATE.get(),
                         ModBlocks.PURPLE_LEAF_PLUM_BUTTON.get(), ModBlocks.PURPLE_LEAF_PLUM_PRESSURE_PLATE.get(),
@@ -143,7 +153,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.OSMANTHUS_WOOD.get(),
                         ModBlocks.STRIPPED_OSMANTHUS_LOG.get(), ModBlocks.STRIPPED_OSMANTHUS_WOOD.get(),
-                        ModBlocks.OSMANTHUS_PLANKS.get(), ModBlocks.OSMANTHUS_STAIRS.get(), ModBlocks.OSMANTHUS_SLAB.get(),
+                        ModBlocks.OSMANTHUS_PLANKS.get(), ModBlocks.OSMANTHUS_SHELF.get(),
+                        ModBlocks.OSMANTHUS_STAIRS.get(), ModBlocks.OSMANTHUS_SLAB.get(),
                         ModBlocks.OSMANTHUS_DOOR.get(), ModBlocks.OSMANTHUS_TRAPDOOR.get(),
                         ModBlocks.OSMANTHUS_FENCE.get(), ModBlocks.OSMANTHUS_FENCE_GATE.get(),
                         ModBlocks.OSMANTHUS_BUTTON.get(), ModBlocks.OSMANTHUS_PRESSURE_PLATE.get(),
@@ -154,7 +165,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.GINKGO_LOG.get(), ModBlocks.GINKGO_WOOD.get(),
                         ModBlocks.STRIPPED_GINKGO_LOG.get(), ModBlocks.STRIPPED_GINKGO_WOOD.get(),
-                        ModBlocks.GINKGO_PLANKS.get(), ModBlocks.GINKGO_STAIRS.get(), ModBlocks.GINKGO_SLAB.get(),
+                        ModBlocks.GINKGO_PLANKS.get(), ModBlocks.GINKGO_SHELF.get(),
+                        ModBlocks.GINKGO_STAIRS.get(), ModBlocks.GINKGO_SLAB.get(),
                         ModBlocks.GINKGO_DOOR.get(), ModBlocks.GINKGO_TRAPDOOR.get(),
                         ModBlocks.GINKGO_FENCE.get(), ModBlocks.GINKGO_FENCE_GATE.get(),
                         ModBlocks.GINKGO_BUTTON.get(), ModBlocks.GINKGO_PRESSURE_PLATE.get(),
@@ -165,7 +177,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.CHINESE_PARASOL_LOG.get(), ModBlocks.CHINESE_PARASOL_WOOD.get(),
                         ModBlocks.STRIPPED_CHINESE_PARASOL_LOG.get(), ModBlocks.STRIPPED_CHINESE_PARASOL_WOOD.get(),
-                        ModBlocks.CHINESE_PARASOL_PLANKS.get(), ModBlocks.CHINESE_PARASOL_STAIRS.get(), ModBlocks.CHINESE_PARASOL_SLAB.get(),
+                        ModBlocks.CHINESE_PARASOL_PLANKS.get(), ModBlocks.CHINESE_PARASOL_SHELF.get(),
+                        ModBlocks.CHINESE_PARASOL_STAIRS.get(), ModBlocks.CHINESE_PARASOL_SLAB.get(),
                         ModBlocks.CHINESE_PARASOL_DOOR.get(), ModBlocks.CHINESE_PARASOL_TRAPDOOR.get(),
                         ModBlocks.CHINESE_PARASOL_FENCE.get(), ModBlocks.CHINESE_PARASOL_FENCE_GATE.get(),
                         ModBlocks.CHINESE_PARASOL_BUTTON.get(), ModBlocks.CHINESE_PARASOL_PRESSURE_PLATE.get(),
@@ -176,7 +189,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.SWEETGUM_LOG.get(), ModBlocks.SWEETGUM_WOOD.get(),
                         ModBlocks.STRIPPED_SWEETGUM_LOG.get(), ModBlocks.STRIPPED_SWEETGUM_WOOD.get(),
-                        ModBlocks.SWEETGUM_PLANKS.get(), ModBlocks.SWEETGUM_STAIRS.get(), ModBlocks.SWEETGUM_SLAB.get(),
+                        ModBlocks.SWEETGUM_PLANKS.get(), ModBlocks.SWEETGUM_SHELF.get(),
+                        ModBlocks.SWEETGUM_STAIRS.get(), ModBlocks.SWEETGUM_SLAB.get(),
                         ModBlocks.SWEETGUM_DOOR.get(), ModBlocks.SWEETGUM_TRAPDOOR.get(),
                         ModBlocks.SWEETGUM_FENCE.get(), ModBlocks.SWEETGUM_FENCE_GATE.get(),
                         ModBlocks.SWEETGUM_BUTTON.get(), ModBlocks.SWEETGUM_PRESSURE_PLATE.get(),
@@ -187,7 +201,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.CAMPHOR_LOG.get(), ModBlocks.CAMPHOR_WOOD.get(),
                         ModBlocks.STRIPPED_CAMPHOR_LOG.get(), ModBlocks.STRIPPED_CAMPHOR_WOOD.get(),
-                        ModBlocks.CAMPHOR_PLANKS.get(), ModBlocks.CAMPHOR_STAIRS.get(), ModBlocks.CAMPHOR_SLAB.get(),
+                        ModBlocks.CAMPHOR_PLANKS.get(), ModBlocks.CAMPHOR_SHELF.get(),
+                        ModBlocks.CAMPHOR_STAIRS.get(), ModBlocks.CAMPHOR_SLAB.get(),
                         ModBlocks.CAMPHOR_DOOR.get(), ModBlocks.CAMPHOR_TRAPDOOR.get(),
                         ModBlocks.CAMPHOR_FENCE.get(), ModBlocks.CAMPHOR_FENCE_GATE.get(),
                         ModBlocks.CAMPHOR_BUTTON.get(), ModBlocks.CAMPHOR_PRESSURE_PLATE.get(),
@@ -198,7 +213,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.DOVE_TREE_LOG.get(), ModBlocks.DOVE_TREE_WOOD.get(),
                         ModBlocks.STRIPPED_DOVE_TREE_LOG.get(), ModBlocks.STRIPPED_DOVE_TREE_WOOD.get(),
-                        ModBlocks.DOVE_TREE_PLANKS.get(), ModBlocks.DOVE_TREE_STAIRS.get(), ModBlocks.DOVE_TREE_SLAB.get(),
+                        ModBlocks.DOVE_TREE_PLANKS.get(), ModBlocks.DOVE_TREE_SHELF.get(),
+                        ModBlocks.DOVE_TREE_STAIRS.get(), ModBlocks.DOVE_TREE_SLAB.get(),
                         ModBlocks.DOVE_TREE_DOOR.get(), ModBlocks.DOVE_TREE_TRAPDOOR.get(),
                         ModBlocks.DOVE_TREE_FENCE.get(), ModBlocks.DOVE_TREE_FENCE_GATE.get(),
                         ModBlocks.DOVE_TREE_BUTTON.get(), ModBlocks.DOVE_TREE_PRESSURE_PLATE.get(),
@@ -209,7 +225,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.CHINABERRY_LOG.get(), ModBlocks.CHINABERRY_WOOD.get(),
                         ModBlocks.STRIPPED_CHINABERRY_LOG.get(), ModBlocks.STRIPPED_CHINABERRY_WOOD.get(),
-                        ModBlocks.CHINABERRY_PLANKS.get(), ModBlocks.CHINABERRY_STAIRS.get(), ModBlocks.CHINABERRY_SLAB.get(),
+                        ModBlocks.CHINABERRY_PLANKS.get(), ModBlocks.CHINABERRY_SHELF.get(),
+                        ModBlocks.CHINABERRY_STAIRS.get(), ModBlocks.CHINABERRY_SLAB.get(),
                         ModBlocks.CHINABERRY_DOOR.get(), ModBlocks.CHINABERRY_TRAPDOOR.get(),
                         ModBlocks.CHINABERRY_FENCE.get(), ModBlocks.CHINABERRY_FENCE_GATE.get(),
                         ModBlocks.CHINABERRY_BUTTON.get(), ModBlocks.CHINABERRY_PRESSURE_PLATE.get(),
@@ -220,7 +237,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.DESERT_POPLAR_LOG.get(), ModBlocks.DESERT_POPLAR_WOOD.get(),
                         ModBlocks.STRIPPED_DESERT_POPLAR_LOG.get(), ModBlocks.STRIPPED_DESERT_POPLAR_WOOD.get(),
-                        ModBlocks.DESERT_POPLAR_PLANKS.get(), ModBlocks.DESERT_POPLAR_STAIRS.get(), ModBlocks.DESERT_POPLAR_SLAB.get(),
+                        ModBlocks.DESERT_POPLAR_PLANKS.get(), ModBlocks.DESERT_POPLAR_SHELF.get(),
+                        ModBlocks.DESERT_POPLAR_STAIRS.get(), ModBlocks.DESERT_POPLAR_SLAB.get(),
                         ModBlocks.DESERT_POPLAR_DOOR.get(), ModBlocks.DESERT_POPLAR_TRAPDOOR.get(),
                         ModBlocks.DESERT_POPLAR_FENCE.get(), ModBlocks.DESERT_POPLAR_FENCE_GATE.get(),
                         ModBlocks.DESERT_POPLAR_BUTTON.get(), ModBlocks.DESERT_POPLAR_PRESSURE_PLATE.get(),
@@ -231,7 +249,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 new WoodRecipeSet(
                         ModBlocks.CRAPE_MYRTLE_LOG.get(), ModBlocks.CRAPE_MYRTLE_WOOD.get(),
                         null, null,
-                        ModBlocks.CRAPE_MYRTLE_PLANKS.get(), ModBlocks.CRAPE_MYRTLE_STAIRS.get(), ModBlocks.CRAPE_MYRTLE_SLAB.get(),
+                        ModBlocks.CRAPE_MYRTLE_PLANKS.get(), ModBlocks.CRAPE_MYRTLE_SHELF.get(),
+                        ModBlocks.CRAPE_MYRTLE_STAIRS.get(), ModBlocks.CRAPE_MYRTLE_SLAB.get(),
                         ModBlocks.CRAPE_MYRTLE_DOOR.get(), ModBlocks.CRAPE_MYRTLE_TRAPDOOR.get(),
                         ModBlocks.CRAPE_MYRTLE_FENCE.get(), ModBlocks.CRAPE_MYRTLE_FENCE_GATE.get(),
                         ModBlocks.CRAPE_MYRTLE_BUTTON.get(), ModBlocks.CRAPE_MYRTLE_PRESSURE_PLATE.get(),
@@ -308,10 +327,13 @@ public class ModRecipeProvider extends RecipeProvider {
             Block hangIngredient = s.strippedLog() != null ? s.strippedLog() : s.log();
             hangingSign(s.hangingSign(), hangIngredient);
 
-            // 13. 船
+            // 13. 架子（原版用去皮原木，紫薇没有去皮原木，所以用普通 log）
+            shelf(s.shelves(), hangIngredient);
+
+            // 14. 船
             woodenBoat(s.boat(), s.planks());
 
-            // 14. 储存船（第二个参数是船，不是木板！）
+            // 16. 储存船（第二个参数是船，不是木板！）
             chestBoat(s.chestBoat(), s.boat());
         }
     }
@@ -923,148 +945,172 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(this.output);
 
         shaped(RecipeCategory.MISC, ModItems.PEACH_WOODEN_SWORD)
+                .define('#', ModTags.Items.PEACH_LOGS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModTags.Items.PEACH_LOGS)
-                .define('/', Items.STICK)
                 .unlockedBy("has_peach_logs", has(ModTags.Items.PEACH_LOGS))
                 .save(this.output);
         shaped(RecipeCategory.MISC, ModItems.CAMPHOR_WOODEN_SWORD)
+                .define('#', ModTags.Items.CAMPHOR_LOGS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModTags.Items.CAMPHOR_LOGS)
-                .define('/', Items.STICK)
                 .unlockedBy("has_camphor_logs", has(ModTags.Items.CAMPHOR_LOGS))
                 .save(this.output);
         shaped(RecipeCategory.MISC, ModItems.CHINESE_PARASOL_WOODEN_SWORD)
+                .define('#', ModTags.Items.CHINESE_PARASOL_LOGS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModTags.Items.CHINESE_PARASOL_LOGS)
-                .define('/', Items.STICK)
                 .unlockedBy("has_chinese_parasol_logs", has(ModTags.Items.CHINESE_PARASOL_LOGS))
                 .save(this.output);
         shaped(RecipeCategory.MISC, ModItems.ZIYING_SWORD)
+                .define('#', ModTags.Items.ZIYING_TOOL_MATERIALS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModItems.ZIYING_BEAD)
-                .define('/', Items.STICK)
-                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModItems.ZIYING_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.MISC, ModItems.SUYU_SWORD)
+                .define('#', ModTags.Items.SUYU_TOOL_MATERIALS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModItems.SUYU_BEAD)
-                .define('/', Items.STICK)
-                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModItems.SUYU_BEAD))
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.MISC, ModItems.ZIYU_YUANYANG_SWORD)
+                .define('#', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
+                .define('/', Items.STICK)
                 .pattern("#")
                 .pattern("#")
                 .pattern("/")
-                .define('#', ModItems.ZIYU_YUANYANG_BEAD)
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
+                .save(this.output);
+        shaped(RecipeCategory.MISC, ModItems.ZIYING_SPEAR)
+                .define('#', ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .define('/', Items.STICK)
-                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModItems.ZIYU_YUANYANG_BEAD))
+                .pattern("  #")
+                .pattern(" / ")
+                .pattern("/  ")
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
+                .save(this.output);
+        shaped(RecipeCategory.MISC, ModItems.SUYU_SPEAR)
+                .define('#', ModTags.Items.SUYU_TOOL_MATERIALS)
+                .define('/', Items.STICK)
+                .pattern("  #")
+                .pattern(" / ")
+                .pattern("/  ")
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
+                .save(this.output);
+        shaped(RecipeCategory.MISC, ModItems.ZIYU_YUANYANG_SPEAR)
+                .define('#', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
+                .define('/', Items.STICK)
+                .pattern("  #")
+                .pattern(" / ")
+                .pattern("/  ")
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYING_AXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYING_BEAD)
+                .define('X', ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern("X#")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModItems.ZIYING_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.SUYU_AXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.SUYU_BEAD)
+                .define('X', ModTags.Items.SUYU_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern("X#")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModItems.SUYU_BEAD))
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYU_YUANYANG_AXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYU_YUANYANG_BEAD)
+                .define('X', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern("X#")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModItems.ZIYU_YUANYANG_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYING_PICKAXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYING_BEAD)
+                .define('X', ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .pattern("XXX")
                 .pattern(" # ")
                 .pattern(" # ")
-                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModItems.ZIYING_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.SUYU_PICKAXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.SUYU_BEAD)
+                .define('X', ModTags.Items.SUYU_TOOL_MATERIALS)
                 .pattern("XXX")
                 .pattern(" # ")
                 .pattern(" # ")
-                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModItems.SUYU_BEAD))
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYU_YUANYANG_PICKAXE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYU_YUANYANG_BEAD)
+                .define('X', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
                 .pattern("XXX")
                 .pattern(" # ")
                 .pattern(" # ")
-                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModItems.ZIYU_YUANYANG_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYING_HOE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYING_BEAD)
+                .define('X', ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern(" #")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModItems.ZIYING_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.SUYU_HOE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.SUYU_BEAD)
+                .define('X', ModTags.Items.SUYU_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern(" #")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModItems.SUYU_BEAD))
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYU_YUANYANG_HOE)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYU_YUANYANG_BEAD)
+                .define('X', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
                 .pattern("XX")
                 .pattern(" #")
                 .pattern(" #")
-                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModItems.ZIYU_YUANYANG_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYING_SHOVEL)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYING_BEAD)
+                .define('X', ModTags.Items.ZIYING_TOOL_MATERIALS)
                 .pattern("X")
                 .pattern("#")
                 .pattern("#")
-                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModItems.ZIYING_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYING_BEAD), has(ModTags.Items.ZIYING_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.SUYU_SHOVEL)
                 .define('#', Items.STICK)
-                .define('X', ModItems.SUYU_BEAD)
+                .define('X', ModTags.Items.SUYU_TOOL_MATERIALS)
                 .pattern("X")
                 .pattern("#")
                 .pattern("#")
-                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModItems.SUYU_BEAD))
+                .unlockedBy(getHasName(ModItems.SUYU_BEAD), has(ModTags.Items.SUYU_TOOL_MATERIALS))
                 .save(this.output);
         shaped(RecipeCategory.TOOLS, ModItems.ZIYU_YUANYANG_SHOVEL)
                 .define('#', Items.STICK)
-                .define('X', ModItems.ZIYU_YUANYANG_BEAD)
+                .define('X', ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS)
                 .pattern("X")
                 .pattern("#")
                 .pattern("#")
-                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModItems.ZIYU_YUANYANG_BEAD))
+                .unlockedBy(getHasName(ModItems.ZIYU_YUANYANG_BEAD), has(ModTags.Items.ZIYU_YUANYANG_TOOL_MATERIALS))
                 .save(this.output);
 
         shaped(RecipeCategory.MISC, ModBlocks.CLOUD_APRICOT_SAPLING)

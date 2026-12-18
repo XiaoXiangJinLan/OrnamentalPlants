@@ -3,7 +3,7 @@
   "category": "equipment",
   "key": {
     "#": "minecraft:stick",
-    "X": "ornamental_plants:ziyu_yuanyang_bead"
+    "X": "#ornamental_plants:ziyu_yuanyang_tool_materials"
   },
   "pattern": [
     "X",

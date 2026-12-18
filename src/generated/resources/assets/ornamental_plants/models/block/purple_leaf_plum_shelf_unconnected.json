@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_unconnected",
+  "textures": {
+    "all": "ornamental_plants:block/purple_leaf_plum_shelf",
+    "particle": "ornamental_plants:block/stripped_purple_leaf_plum_log"
+  }
+}

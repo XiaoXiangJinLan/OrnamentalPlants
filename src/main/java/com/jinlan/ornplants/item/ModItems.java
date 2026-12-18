@@ -205,6 +205,8 @@ public class ModItems {
             ITEMS.registerItem("chinese_parasol_wooden_sword", p -> new ChineseParasolWoodenSwordItem(p.sword(ModToolMaterial.CHINESE_PARASOL, 3.0F, -2.4F)));
     public static final DeferredItem<Item> ZIYING_SWORD =
             ITEMS.registerItem("ziying_sword", p -> new ZiyingSwordItem(ModToolMaterial.ZIYING, 3.0F, -2.4F, 1.0F, p));
+    public static final DeferredItem<Item> ZIYING_SPEAR =
+            ITEMS.registerItem("ziying_spear", p -> new Item(p.spear(ModToolMaterial.ZIYING, 0.95F, 1.075F, 0.6F, 3.5F, 11.0F, 7.75F, 5.1F, 11.25F, 4.6F)));
     public static final DeferredItem<Item> ZIYING_AXE =
             ITEMS.registerItem("ziying_axe", p -> new AxeItem(ModToolMaterial.ZIYING, 6.0F, -3.0F, p));
     public static final DeferredItem<Item> ZIYING_PICKAXE =
@@ -215,6 +217,8 @@ public class ModItems {
             ITEMS.registerItem("ziying_shovel", p -> new ShovelItem(ModToolMaterial.ZIYING, 1.5F, -3.0F, p));
     public static final DeferredItem<Item> SUYU_SWORD =
             ITEMS.registerItem("suyu_sword", p -> new SuyuSwordItem(ModToolMaterial.SUYU, 3.0F, -1.6F, 1.0F, p));
+    public static final DeferredItem<Item> SUYU_SPEAR =
+            ITEMS.registerItem("suyu_spear", p -> new Item(p.spear(ModToolMaterial.SUYU, 0.95F, 0.95F, 0.6F, 4.0F, 11.0F, 9.75F, 5.1F, 13.75F, 4.6F)));
     public static final DeferredItem<Item> SUYU_AXE =
             ITEMS.registerItem("suyu_axe", p -> new AxeItem(ModToolMaterial.SUYU, 6.0F, -2.6F, p));
     public static final DeferredItem<Item> SUYU_PICKAXE =
@@ -225,6 +229,8 @@ public class ModItems {
             ITEMS.registerItem("suyu_shovel", p -> new ShovelItem(ModToolMaterial.SUYU, 1.5F, -2.6F, p));
     public static final DeferredItem<Item> ZIYU_YUANYANG_SWORD =
             ITEMS.registerItem("ziyu_yuanyang_sword", p -> new ZiyuSwordItem(ModToolMaterial.ZIYU_YUANYANG, 3.0F, -2.4F, 1.0F, p));
+    public static final DeferredItem<Item> ZIYU_YUANYANG_SPEAR =
+            ITEMS.registerItem("ziyu_yuanyang_spear", p -> new Item(p.spear(ModToolMaterial.ZIYU_YUANYANG, 0.95F, 1.025F, 0.6F, 3.75F, 11.0F, 8.75F, 5.1F, 12.5F, 4.6F)));
     public static final DeferredItem<Item> ZIYU_YUANYANG_AXE =
             ITEMS.registerItem("ziyu_yuanyang_axe", p -> new AxeItem(ModToolMaterial.ZIYU_YUANYANG, 6.0F, -3.0F, p));
     public static final DeferredItem<Item> ZIYU_YUANYANG_PICKAXE =
