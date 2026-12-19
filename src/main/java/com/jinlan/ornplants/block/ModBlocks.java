@@ -399,41 +399,41 @@ public class ModBlocks {
             registerBlock("crape_myrtle_planks", p -> new ModPlanksBlock(p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).sound(SoundType.WOOD).ignitedByLava()), true);
 
     public static final DeferredBlock<Block> RED_MEI_SHELF =
-            registerBlock("red_mei_shelf" , p -> new ShelfBlock(p.mapColor(RED_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("red_mei_shelf" , p -> new ModShelfBlock(p.mapColor(RED_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> WHITE_MEI_SHELF =
-            registerBlock("white_mei_shelf" , p -> new ShelfBlock(p.mapColor(WHITE_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("white_mei_shelf" , p -> new ModShelfBlock(p.mapColor(WHITE_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> GREEN_CALYX_MEI_SHELF =
-            registerBlock("green_calyx_mei_shelf" , p -> new ShelfBlock(p.mapColor(GREEN_CALYX_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("green_calyx_mei_shelf" , p -> new ModShelfBlock(p.mapColor(GREEN_CALYX_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> DOUBLE_PINK_MEI_SHELF =
-            registerBlock("double_pink_mei_shelf" , p -> new ShelfBlock(p.mapColor(DOUBLE_PINK_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("double_pink_mei_shelf" , p -> new ModShelfBlock(p.mapColor(DOUBLE_PINK_MEI_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> CRABAPPLE_SHELF =
-            registerBlock("crabapple_shelf" , p -> new ShelfBlock(p.mapColor(CRABAPPLE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("crabapple_shelf" , p -> new ModShelfBlock(p.mapColor(CRABAPPLE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> APRICOT_SHELF =
-            registerBlock("apricot_shelf" , p -> new ShelfBlock(p.mapColor(APRICOT_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("apricot_shelf" , p -> new ModShelfBlock(p.mapColor(APRICOT_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> PEACH_SHELF =
-            registerBlock("peach_shelf" , p -> new ShelfBlock(p.mapColor(PEACH_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("peach_shelf" , p -> new ModShelfBlock(p.mapColor(PEACH_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> PEAR_SHELF =
-            registerBlock("pear_shelf" , p -> new ShelfBlock(p.mapColor(PEAR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("pear_shelf" , p -> new ModShelfBlock(p.mapColor(PEAR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> PURPLE_LEAF_PLUM_SHELF =
-            registerBlock("purple_leaf_plum_shelf" , p -> new ShelfBlock(p.mapColor(PURPLE_LEAF_PLUM_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("purple_leaf_plum_shelf" , p -> new ModShelfBlock(p.mapColor(PURPLE_LEAF_PLUM_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> OSMANTHUS_SHELF =
-            registerBlock("osmanthus_shelf" , p -> new ShelfBlock(p.mapColor(OSMANTHUS_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("osmanthus_shelf" , p -> new ModShelfBlock(p.mapColor(OSMANTHUS_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> GINKGO_SHELF =
-            registerBlock("ginkgo_shelf" , p -> new ShelfBlock(p.mapColor(GINKGO_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("ginkgo_shelf" , p -> new ModShelfBlock(p.mapColor(GINKGO_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> CHINESE_PARASOL_SHELF =
-            registerBlock("chinese_parasol_shelf" , p -> new ShelfBlock(p.mapColor(CHINESE_PARASOL_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("chinese_parasol_shelf" , p -> new ModShelfBlock(p.mapColor(CHINESE_PARASOL_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> SWEETGUM_SHELF =
-            registerBlock("sweetgum_shelf" , p -> new ShelfBlock(p.mapColor(SWEETGUM_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("sweetgum_shelf" , p -> new ModShelfBlock(p.mapColor(SWEETGUM_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> CAMPHOR_SHELF =
-            registerBlock("camphor_shelf" , p -> new ShelfBlock(p.mapColor(CAMPHOR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("camphor_shelf" , p -> new ModShelfBlock(p.mapColor(CAMPHOR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> DOVE_TREE_SHELF =
-            registerBlock("dove_tree_shelf" , p -> new ShelfBlock(p.mapColor(DOVE_TREE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("dove_tree_shelf" , p -> new ModShelfBlock(p.mapColor(DOVE_TREE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> CHINABERRY_SHELF =
-            registerBlock("chinaberry_shelf" , p -> new ShelfBlock(p.mapColor(CHINABERRY_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("chinaberry_shelf" , p -> new ModShelfBlock(p.mapColor(CHINABERRY_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> DESERT_POPLAR_SHELF =
-            registerBlock("desert_poplar_shelf" , p -> new ShelfBlock(p.mapColor(DESERT_POPLAR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("desert_poplar_shelf" , p -> new ModShelfBlock(p.mapColor(DESERT_POPLAR_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
     public static final DeferredBlock<Block> CRAPE_MYRTLE_SHELF =
-            registerBlock("crape_myrtle_shelf" , p -> new ShelfBlock(p.mapColor(CRAPE_MYRTLE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
+            registerBlock("crape_myrtle_shelf" , p -> new ModShelfBlock(p.mapColor(CRAPE_MYRTLE_PLANKS.get().defaultMapColor()).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F).ignitedByLava().sound(SoundType.SHELF)), true);
 
     public static final DeferredBlock<Block> RED_MEI_STAIRS =
             registerStair("red_mei_stairs", ModBlocks.RED_MEI_PLANKS);

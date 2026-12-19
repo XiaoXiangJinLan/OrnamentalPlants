@@ -7,6 +7,7 @@ import com.jinlan.ornplants.init.ModParticleTypes;
 import com.jinlan.ornplants.item.ModItems;
 import com.jinlan.ornplants.util.ModTags;
 import net.minecraft.client.model.object.boat.BoatModel;
+import net.minecraft.client.renderer.blockentity.ShelfRenderer;
 import net.minecraft.client.renderer.blockentity.StandingSignRenderer;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.core.particles.SimpleParticleType;
@@ -68,6 +69,7 @@ public class ModEventBusClientEvents {
     public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModBlockEntities.MOD_SIGN.get(), StandingSignRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.MOD_HANGING_SIGN.get(), HangingSignRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.MOD_SHELF.get(), ShelfRenderer::new);
     }
 
     private static void spawnSwordParticle(Player player, SimpleParticleType particleType, int count) {

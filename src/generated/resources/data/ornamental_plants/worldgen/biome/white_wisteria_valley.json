@@ -70,7 +70,10 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
     ],
-    [],
+    [
+      "ornamental_plants:coarse_dirt_patch_placed_2",
+      "ornamental_plants:rooted_dirt_patch_placed"
+    ],
     [
       "minecraft:spring_water",
       "minecraft:spring_lava"

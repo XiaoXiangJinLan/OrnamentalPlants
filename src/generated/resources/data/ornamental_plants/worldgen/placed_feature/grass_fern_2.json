@@ -53,17 +53,13 @@
             ]
           },
           {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:grass_block",
-              "minecraft:dirt",
-              "minecraft:mud"
-            ],
+            "type": "minecraft:matching_block_tag",
             "offset": [
               0,
               -1,
               0
-            ]
+            ],
+            "tag": "minecraft:supports_vegetation"
           }
         ]
       }

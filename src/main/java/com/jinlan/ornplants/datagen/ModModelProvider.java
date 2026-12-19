@@ -372,7 +372,6 @@ public class ModModelProvider extends ModelProvider {
                 ModBlocks.WHITE_OSMANTHUS_LEAVES.get(),
                 // 银杏
                 ModBlocks.GOLDEN_GINKGO_LEAVES.get(),
-                ModBlocks.GREEN_GINKGO_LEAVES.get(),
                 // 梧桐
                 ModBlocks.YELLOW_CHINESE_PARASOL_LEAVES.get(),
                 ModBlocks.GREEN_CHINESE_PARASOL_LEAVES.get(),
@@ -403,6 +402,7 @@ public class ModModelProvider extends ModelProvider {
         for (Block b : leaves) {
             g.createTrivialBlock(b, TexturedModel.LEAVES);
         }
+        g.createTintedLeaves(ModBlocks.GREEN_GINKGO_LEAVES.get(), TexturedModel.LEAVES, -12012264);
     }
 
     private record SaplingSet(Block sapling, Block potted) {

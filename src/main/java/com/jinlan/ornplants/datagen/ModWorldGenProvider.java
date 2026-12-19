@@ -1,7 +1,8 @@
 package com.jinlan.ornplants.datagen;
 
 import com.jinlan.ornplants.OrnPlants;
-import com.jinlan.ornplants.worldgen.ModPlacedFeatures;
+import com.jinlan.ornplants.worldgen.placement.ModTreePlacement;
+import com.jinlan.ornplants.worldgen.placement.ModVegetationPlacement;
 import com.jinlan.ornplants.worldgen.biome.ModBiomes;
 import com.jinlan.ornplants.worldgen.dimension.ModDimension;
 import com.jinlan.ornplants.worldgen.features.ModTreeFeatures;
@@ -21,7 +22,10 @@ public class ModWorldGenProvider extends DatapackBuiltinEntriesProvider {
                 ModTreeFeatures.bootstrap(context);
                 ModVegetationFeatures.bootstrap(context);
             })
-            .add(Registries.PLACED_FEATURE, ModPlacedFeatures::bootstrap)
+            .add(Registries.PLACED_FEATURE, context -> {
+                ModTreePlacement.bootstrap(context);
+                ModVegetationPlacement.bootstrap(context);
+            })
             .add(Registries.BIOME, ModBiomes::bootstrap)
             .add(Registries.DIMENSION_TYPE, ModDimension::bootstrap)
             .add(Registries.LEVEL_STEM, ModDimension::bootstrapLevelStems);

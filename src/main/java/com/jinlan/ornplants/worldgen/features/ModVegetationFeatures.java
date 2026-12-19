@@ -33,6 +33,7 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 import net.minecraft.world.level.levelgen.feature.stateproviders.RandomizedIntStateProvider;
 import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
 import net.minecraft.world.level.levelgen.placement.CaveSurface;
+import net.minecraft.world.level.levelgen.structure.templatesystem.BlockMatchTest;
 
 import java.util.List;
 
@@ -219,8 +220,11 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEAF_RIVER_1 = registerKey("leaf_river_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEAF_RIVER_2 = registerKey("leaf_river_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WATERLILY_RIVER = registerKey("waterlily_river");
+
     public static final ResourceKey<ConfiguredFeature<?, ?>> ZIYING_BEADLIGHT_CAVES = registerKey("ziying_beadlight_caves");
     public static final ResourceKey<ConfiguredFeature<?, ?>> SUYU_BEADLIGHT_CAVES = registerKey("suyu_beadlight_caves");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> COARSE_DIRT_PATCH = registerKey("coarse_dirt_patch");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ROOTED_DIRT_PATCH = registerKey("rooted_dirt_patch");
     public static final ResourceKey<ConfiguredFeature<?, ?>> STONE = registerKey("stone");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWSTONE_1 = registerKey("glowstone_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GLOWSTONE_2 = registerKey("glowstone_2");
@@ -908,6 +912,11 @@ public class ModVegetationFeatures {
         register(context, GRASS_0, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SHORT_GRASS)));
         register(context, TALL_GRASS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.TALL_GRASS)));
         register(context, DEAD_BUSH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.DEAD_BUSH)));
+
+        register(context, COARSE_DIRT_PATCH, Feature.REPLACE_SINGLE_BLOCK, new ReplaceBlockConfiguration(List.of(
+                OreConfiguration.target(new BlockMatchTest(Blocks.GRASS_BLOCK), Blocks.COARSE_DIRT.defaultBlockState()))));
+        register(context, ROOTED_DIRT_PATCH, Feature.REPLACE_SINGLE_BLOCK, new ReplaceBlockConfiguration(List.of(
+                OreConfiguration.target(new BlockMatchTest(Blocks.GRASS_BLOCK), Blocks.ROOTED_DIRT.defaultBlockState()))));
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

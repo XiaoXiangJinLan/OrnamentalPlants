@@ -14,7 +14,7 @@ public class DesertSaplingBlock extends SaplingBlock {
     }
 
     @Override
-    protected boolean mayPlaceOn(BlockState pState, BlockGetter pLevel, BlockPos pPos) {
-        return pState.is(BlockTags.SAND) || pState.is(BlockTags.TERRACOTTA) || pState.is(Tags.Blocks.SANDSTONE_BLOCKS) || super.mayPlaceOn(pState, pLevel, pPos);
+    protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos) {
+        return state.is(BlockTags.SUPPORTS_DRY_VEGETATION) || state.is(Tags.Blocks.SANDSTONE_BLOCKS);
     }
 }

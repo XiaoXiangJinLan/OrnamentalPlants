@@ -2,6 +2,7 @@ package com.jinlan.ornplants.block;
 
 import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.block.entity.ModHangingSignBlockEntity;
+import com.jinlan.ornplants.block.entity.ModShelfBlockEntity;
 import com.jinlan.ornplants.block.entity.ModSignBlockEntity;
 import com.jinlan.ornplants.block.entity.xiangnang.*;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -52,6 +53,16 @@ public class ModBlockEntities {
                             ModBlocks.CHINABERRY_HANGING_SIGN.get(), ModBlocks.CHINABERRY_WALL_HANGING_SIGN.get(),
                             ModBlocks.DESERT_POPLAR_HANGING_SIGN.get(), ModBlocks.DESERT_POPLAR_WALL_HANGING_SIGN.get(),
                             ModBlocks.CRAPE_MYRTLE_HANGING_SIGN.get(), ModBlocks.CRAPE_MYRTLE_WALL_HANGING_SIGN.get()));
+
+    public static final Supplier<BlockEntityType<ModShelfBlockEntity>> MOD_SHELF =
+            BLOCK_ENTITIES.register("mod_shelf", () ->
+                    new BlockEntityType<>(ModShelfBlockEntity::new,
+                            ModBlocks.RED_MEI_SHELF.get(), ModBlocks.WHITE_MEI_SHELF.get(), ModBlocks.GREEN_CALYX_MEI_SHELF.get(), ModBlocks.DOUBLE_PINK_MEI_SHELF.get(),
+                            ModBlocks.CRABAPPLE_SHELF.get(), ModBlocks.APRICOT_SHELF.get(), ModBlocks.PEACH_SHELF.get(),
+                            ModBlocks.PEAR_SHELF.get(), ModBlocks.PURPLE_LEAF_PLUM_SHELF.get(), ModBlocks.OSMANTHUS_SHELF.get(),
+                            ModBlocks.GINKGO_SHELF.get(), ModBlocks.CHINESE_PARASOL_SHELF.get(), ModBlocks.SWEETGUM_SHELF.get(),
+                            ModBlocks.CAMPHOR_SHELF.get(), ModBlocks.DOVE_TREE_SHELF.get(), ModBlocks.CHINABERRY_SHELF.get(),
+                            ModBlocks.DESERT_POPLAR_SHELF.get(), ModBlocks.CRAPE_MYRTLE_SHELF.get()));
 
     public static final Supplier<BlockEntityType<MeiXiangnangBlockEntity>> MEI_XIANGNANG =
             BLOCK_ENTITIES.register("mei_xiangnang", () ->
