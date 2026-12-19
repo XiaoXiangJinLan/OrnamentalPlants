@@ -74,6 +74,10 @@
     ],
     [
       "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
       "more_orn_plants:golden_ginkgo_forest",
       "more_orn_plants:golden_miscanthus_forest",
       "more_orn_plants:ginkgo_forest_flower",
