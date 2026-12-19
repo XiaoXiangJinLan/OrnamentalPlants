@@ -819,7 +819,7 @@ public class ModPlacedFeatures {
         register(context, DESERT_POPLAR_3_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DESERT_POPLAR_3),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 3), ModBlocks.DESERT_POPLAR_SAPLING.get()));
         register(context, DESERT_POPLAR_4_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DESERT_POPLAR_3),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.DESERT_POPLAR_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 2), ModBlocks.DESERT_POPLAR_SAPLING.get()));
         register(context, BRANCHY_TAMARISK_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.BRANCHY_TAMARISK_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, BRANCHY_TAMARISK_PLACED_2, configuredFeatures.getOrThrow(ModVegetationFeatures.BRANCHY_TAMARISK_KEY),
