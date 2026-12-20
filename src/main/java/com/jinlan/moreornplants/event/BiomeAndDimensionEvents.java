@@ -4,7 +4,7 @@ import com.jinlan.moreornplants.MoreOrnPlants;
 import com.jinlan.moreornplants.advancement.ModCriteriaTriggers;
 import com.jinlan.moreornplants.block.FlowerBlocks.WaterLotusBlock;
 import com.jinlan.moreornplants.block.WeepingBlocks.PeachBlock;
-import com.jinlan.moreornplants.config.ModBiomeConfig;
+import com.jinlan.moreornplants.config.ModConfig;
 import com.jinlan.moreornplants.entity.custom.ZiyingFox;
 import com.jinlan.moreornplants.item.ModItems;
 import com.jinlan.moreornplants.util.ModTags;
@@ -119,7 +119,7 @@ public class BiomeAndDimensionEvents {
         Holder<Biome> biomeHolder = entity.level().getBiome(entity.blockPosition());
         if (tick % 40 == 0) {
             if (entity instanceof Enemy) {
-                if (ModBiomeConfig.ENABLE_WUTONG_BIOME_HURT_ENEMY.get() && (biomeHolder.is(ModBiomes.WUTONG_FOREST) || biomeHolder.is(ModBiomes.COLORED_FOREST))) {
+                if (ModConfig.ENABLE_WUTONG_BIOME_HURT_ENEMY.get() && (biomeHolder.is(ModBiomes.WUTONG_FOREST) || biomeHolder.is(ModBiomes.COLORED_FOREST))) {
                     if (!(entity instanceof ZombieVillager && entity.getHealth() <= 10.0F)) {
                         entity.igniteForSeconds(2);
                         if (entity.fireImmune() || entity.hasEffect(MobEffects.FIRE_RESISTANCE)) {
@@ -136,8 +136,8 @@ public class BiomeAndDimensionEvents {
                         }
                     }
                 }
-                if (ModBiomeConfig.ENABLE_RED_HIGHLANDS_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.RED_HIGHLANDS)) {
-                    float value = ModBiomeConfig.VALUE_OF_RED_HIGHLANDS_HURT_ENEMY.get().floatValue();
+                if (ModConfig.ENABLE_RED_HIGHLANDS_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.RED_HIGHLANDS)) {
+                    float value = ModConfig.VALUE_OF_RED_HIGHLANDS_HURT_ENEMY.get().floatValue();
                     if (entity instanceof ZombieVillager) {
                         if (entity.getHealth() > 10.0F) {
                             entity.hurt(entity.level().damageSources().source(BIOME_DAMAGE), value * 0.5f);
@@ -159,20 +159,20 @@ public class BiomeAndDimensionEvents {
                         }
                     }
                 }
-                if (ModBiomeConfig.ENABLE_CAVES_BIOME_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.ZIYING_CAVES)) {
+                if (ModConfig.ENABLE_CAVES_BIOME_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.ZIYING_CAVES)) {
                     entity.hurt(entity.level().damageSources().wither(), 3.0F);
                     entity.addEffect(new MobEffectInstance(MobEffects.WITHER, 200, 3));
                 }
-                if (ModBiomeConfig.ENABLE_CAVES_BIOME_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.SUYU_CAVES)) {
+                if (ModConfig.ENABLE_CAVES_BIOME_HURT_ENEMY.get() && biomeHolder.is(ModBiomes.SUYU_CAVES)) {
                     entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 2));
                     entity.addEffect(new MobEffectInstance(MobEffects.POISON, 600, 2));
                 }
                 if (entity.isInvertedHealAndHarm()) {
                     if (biomeHolder.is(ModBiomes.THE_PEACH_BLOSSOM_SPRING)) {
-                        if (ModBiomeConfig.ENABLE_PEACH_BIOME_HURT_ENEMY.get() && !(entity instanceof ZombieVillager)) {
+                        if (ModConfig.ENABLE_PEACH_BIOME_HURT_ENEMY.get() && !(entity instanceof ZombieVillager)) {
                             entity.addEffect(new MobEffectInstance(MobEffects.HEAL, 1, 1));
                         }
-                        if (ModBiomeConfig.ENABLE_PEACH_BIOME_AUTO_CURE.get() && entity instanceof ZombieVillager zombieVillager) {
+                        if (ModConfig.ENABLE_PEACH_BIOME_AUTO_CURE.get() && entity instanceof ZombieVillager zombieVillager) {
                             if (!zombieVillager.isConverting()) {
                                 zombieVillager.startConverting(null, zombieVillager.getRandom().nextInt(481) + 720);
                             }
@@ -188,7 +188,7 @@ public class BiomeAndDimensionEvents {
                 entity instanceof AbstractGolem || entity instanceof Allay)) {
             return;
         }
-        if (ModBiomeConfig.ENABLE_LONGEVITY_FOREST_EFFECTS.get() && tick % 100 == 0) {
+        if (ModConfig.ENABLE_LONGEVITY_FOREST_EFFECTS.get() && tick % 100 == 0) {
             if (biomeHolder.is(ModBiomes.LONGEVITY_FOREST)) {
                 AttributeInstance attribute = entity.getAttribute(Attributes.MAX_HEALTH);
                 if (attribute != null && attribute.getModifier(LONGEVITY_MODIFIER_ID) == null) {
@@ -208,7 +208,7 @@ public class BiomeAndDimensionEvents {
             }
         }
         if (tick % 40 == 0) {
-            if (biomeHolder.is(ModBiomes.PENGLAI) && ModBiomeConfig.ENABLE_PENGLAI_EFFECTS.get()) {
+            if (biomeHolder.is(ModBiomes.PENGLAI) && ModConfig.ENABLE_PENGLAI_EFFECTS.get()) {
                 MobEffectInstance currentEffect1 = entity.getEffect(MobEffects.FIRE_RESISTANCE);
                 MobEffectInstance currentEffect2 = entity.getEffect(MobEffects.WATER_BREATHING);
                 MobEffectInstance currentEffect3 = entity.getEffect(MobEffects.DAMAGE_BOOST);
@@ -225,7 +225,7 @@ public class BiomeAndDimensionEvents {
                     entity.addEffect(new MobEffectInstance(MobEffects.LUCK, 120600, 4));
                 }
             }
-            if (biomeHolder.is(ModBiomes.RED_HIGHLANDS) && ModBiomeConfig.ENABLE_RED_HIGHLANDS_EFFECTS.get()) {
+            if (biomeHolder.is(ModBiomes.RED_HIGHLANDS) && ModConfig.ENABLE_RED_HIGHLANDS_EFFECTS.get()) {
                 MobEffectInstance currentRegen = entity.getEffect(MobEffects.DAMAGE_BOOST);
                 MobEffectInstance currentEffect2 = entity.getEffect(MobEffects.DAMAGE_RESISTANCE);
                 MobEffectInstance currentEffect3 = entity.getEffect(MobEffects.DIG_SPEED);
@@ -237,7 +237,7 @@ public class BiomeAndDimensionEvents {
                     entity.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 6300, 2));
                 }
             }
-            if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModBiomeConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
+            if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
                 Level level = entity.level();
                 if (level.isNight() && level.getMoonPhase() == 0 && !level.isRaining() && !level.isThundering()) {
                     MobEffectInstance currentRegen = entity.getEffect(MobEffects.REGENERATION);
@@ -251,7 +251,7 @@ public class BiomeAndDimensionEvents {
 
     @SubscribeEvent
     public static void onLivingChangeTarget(LivingChangeTargetEvent event) {
-        if (!ModBiomeConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get()) return;
+        if (!ModConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get()) return;
         LivingEntity entity = event.getEntity();
         Level level = entity.level();
         if (level.isClientSide()) return;
@@ -267,7 +267,7 @@ public class BiomeAndDimensionEvents {
         var mob = event.getEntity();
         var biome = level.getBiome(mob.blockPosition());
 
-        if (ModBiomeConfig.ENABLE_BIOME_NO_ENEMY.get() && biome.is(ModTags.Biomes.NO_ENEMY)) {
+        if (ModConfig.ENABLE_BIOME_NO_ENEMY.get() && biome.is(ModTags.Biomes.NO_ENEMY)) {
             if (mob instanceof Enemy || mob.getType().getCategory() == MobCategory.MONSTER) {
                 event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
             }
@@ -276,7 +276,7 @@ public class BiomeAndDimensionEvents {
 
     @SubscribeEvent
     public static void onCropGrowPre(CropGrowEvent.Pre event) {
-        if (!ModBiomeConfig.ENABLE_BIOME_SPEED_CROP.get()) return;
+        if (!ModConfig.ENABLE_BIOME_SPEED_CROP.get()) return;
         if (!(event.getLevel() instanceof ServerLevel level)) return;
         if (EXTRA_GROWTH.get() > 0) return;
         BlockPos pos = event.getPos();
@@ -310,7 +310,7 @@ public class BiomeAndDimensionEvents {
 
     @SubscribeEvent
     public static void onBlockBreak(BlockEvent.BreakEvent event) {
-        if (!ModBiomeConfig.ENABLE_BIOME_SPEED_CROP.get()) return;
+        if (!ModConfig.ENABLE_BIOME_SPEED_CROP.get()) return;
         if (!(event.getLevel() instanceof ServerLevel serverLevel)) return;
         BlockPos pos = event.getPos();
         BlockState state = serverLevel.getBlockState(pos);

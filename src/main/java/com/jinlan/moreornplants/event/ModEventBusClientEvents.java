@@ -147,19 +147,34 @@ public class ModEventBusClientEvents {
 
     private static void spawnSwordParticle2(Player player, SimpleParticleType particleType) {
         var level = player.level();
-        double baseX = player.getX();
-        double baseY = player.getY() + player.getBbHeight() / 2;
-        double baseZ = player.getZ();
+
+        double yawRad = Math.toRadians(player.yBodyRot);
+        double sideZ = Math.sin(yawRad);
+        double forwardZ = Math.cos(yawRad);
+
+        double forwardX = -sideZ;
+
+        double backOffset = 0.2;
+        double baseX = player.getX() - forwardX * backOffset;
+        double baseZ = player.getZ() - forwardZ * backOffset;
+        double upOffset = 0.2;
+        double baseY = player.getY() + player.getBbHeight() / 2 + upOffset;
 
         for (int i = 0; i < 1; i++) {
-            double radius = 1.2;
-            double x = baseX + (level.random.nextDouble() - 0.5) * radius * 2;
-            double y = baseY + (level.random.nextDouble() - 0.5) * radius * 1.2;
-            double z = baseZ + (level.random.nextDouble() - 0.5) * radius * 2;
+            double sideRadius = 1.8;
+            double forwardRadius = 0.9;
+            double verticalRadius = 1.2;
 
-            double vx = (level.random.nextDouble() - 0.5) * 0.6;
-            double vz = (level.random.nextDouble() - 0.5) * 0.6;
-            double vy = level.random.nextDouble() * 0.2 + 0.1;
+            double sideOffset    = (level.getRandom().nextDouble() - 0.5) * sideRadius;
+            double forwardOffset = (level.getRandom().nextDouble() - 0.5) * forwardRadius;
+
+            double x = baseX + forwardZ * sideOffset + forwardX * forwardOffset;
+            double y = baseY + (level.getRandom().nextDouble() - 0.5) * verticalRadius;
+            double z = baseZ + sideZ * sideOffset + forwardZ * forwardOffset;
+
+            double vx = (level.getRandom().nextDouble() - 0.5) * 0.6;
+            double vz = (level.getRandom().nextDouble() - 0.5) * 0.6;
+            double vy = level.getRandom().nextDouble() * 0.2 + 0.1;
 
             level.addParticle(particleType, x, y, z, vx, vy, vz);
         }
@@ -171,6 +186,14 @@ public class ModEventBusClientEvents {
         if (!player.level().isClientSide) return;
         ItemStack weapon = player.getMainHandItem();
         ItemStack offHand = player.getOffhandItem();
+        if (player.tickCount % 4 == 0) {
+            if (weapon.is(ModItems.BAIHUA_SWORD) || weapon.is(ModItems.QUNFANG_SCROLL.get())) {
+                spawnSwordParticle2(player, ModParticleTypes.BAIHUA_CAT.get());
+            }
+            if (offHand.is(ModItems.BAIHUA_SWORD) || offHand.is(ModItems.QUNFANG_SCROLL.get())) {
+                spawnSwordParticle2(player, ModParticleTypes.BAIHUA_CAT.get());
+            }
+        }
         if (player.tickCount % 6 == 0) {
             if (weapon.is(ModTags.Items.ZIYING_TOOLS) || weapon.is(ModItems.ZIYING_BEAD)) {
                 spawnSwordParticle2(player, ModParticleTypes.ZIYING_FOX.get());
@@ -178,8 +201,8 @@ public class ModEventBusClientEvents {
                 spawnSwordParticle2(player, ModParticleTypes.SUYU_FOX.get());
             } else if (weapon.is(ModTags.Items.ZIYU_YUANYANG_TOOLS) || weapon.is(ModItems.ZIYU_YUANYANG_BEAD)) {
                 spawnSwordParticle2(player, ModParticleTypes.ZIYU_YUANYANG.get());
-            } else if (weapon.is(ModItems.BAIHUA_SWORD) || weapon.is(ModItems.QUNFANG_SCROLL.get())) {
-                spawnSwordParticle2(player, ModParticleTypes.BAIHUA_CAT.get());
+            } else if (weapon.is(ModItems.PEACH_WOODEN_SWORD)) {
+                spawnSwordParticle2(player, ModParticleTypes.IMMORTAL_PEACH_LEAVES.get());
             }
             if (offHand.is(ModTags.Items.ZIYING_TOOLS) || offHand.is(ModItems.ZIYING_BEAD)) {
                 spawnSwordParticle2(player, ModParticleTypes.ZIYING_FOX.get());
@@ -187,19 +210,11 @@ public class ModEventBusClientEvents {
                 spawnSwordParticle2(player, ModParticleTypes.SUYU_FOX.get());
             } else if (offHand.is(ModTags.Items.ZIYU_YUANYANG_TOOLS) || offHand.is(ModItems.ZIYU_YUANYANG_BEAD)) {
                 spawnSwordParticle2(player, ModParticleTypes.ZIYU_YUANYANG.get());
-            } else if (offHand.is(ModItems.BAIHUA_SWORD) || offHand.is(ModItems.QUNFANG_SCROLL.get())) {
-                spawnSwordParticle2(player, ModParticleTypes.BAIHUA_CAT.get());
+            } else if (offHand.is(ModItems.PEACH_WOODEN_SWORD)) {
+                spawnSwordParticle2(player, ModParticleTypes.IMMORTAL_PEACH_LEAVES.get());
             }
         }
         if (player.tickCount % 8 == 0) {
-            if (weapon.is(ModItems.PEACH_WOODEN_SWORD)) {
-                spawnSwordParticle2(player, ModParticleTypes.IMMORTAL_PEACH_LEAVES.get());
-            }
-            if (offHand.is(ModItems.PEACH_WOODEN_SWORD)) {
-                spawnSwordParticle2(player, ModParticleTypes.IMMORTAL_PEACH_LEAVES.get());
-            }
-        }
-        if (player.tickCount % 10 == 0) {
             if (weapon.is(ModItems.CAMPHOR_WOODEN_SWORD)) {
                 spawnSwordParticle2(player, ModParticleTypes.CAMPHOR_LEAVES.get());
             } else if (weapon.is(ModItems.CHINESE_PARASOL_WOODEN_SWORD)) {

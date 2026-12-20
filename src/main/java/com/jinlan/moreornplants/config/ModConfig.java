@@ -3,7 +3,7 @@ package com.jinlan.moreornplants.config;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
-public class ModBiomeConfig {
+public class ModConfig {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
     public static final ModConfigSpec SPEC;
 
@@ -261,6 +261,10 @@ public class ModBiomeConfig {
 
         // 武器伤害配置
         BUILDER.push("Weapon Config");
+        USE_BALANCED_WEAPON_DAMAGE = BUILDER
+                .comment("Use balanced weapon damage values")
+                .define("useBalancedWeaponDamage", false);
+
         CAMPHOR_SWORD_MULTIPLIER = BUILDER
                 .comment("Damage multiplier for Camphor Wooden Sword")
                 .define("camphorSwordMultiplier", 4.0);
@@ -300,10 +304,6 @@ public class ModBiomeConfig {
         BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER = BUILDER
                 .comment("Damage multiplier for Baihua Sword in floral biomes")
                 .define("baihuaSwordFloralBiomeMultiplier", 9.0);
-
-        USE_BALANCED_WEAPON_DAMAGE = BUILDER
-                .comment("Use balanced weapon damage values")
-                .define("useBalancedWeaponDamage", false);
         BUILDER.pop();
 
         SPEC = BUILDER.build();

@@ -31,7 +31,7 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 
 import java.util.Map;
 
-import static com.jinlan.moreornplants.config.ModBiomeConfig.SPEC;
+import static com.jinlan.moreornplants.config.ModConfig.SPEC;
 
 @Mod(MoreOrnPlants.MODID)
 public class MoreOrnPlants {
