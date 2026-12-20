@@ -705,7 +705,7 @@ public class ModPlacedFeatures {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.PINK_CAMELLIA.get()));
         register(context, WHITE_APRICOT_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_APRICOT_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.WHITE_APRICOT_SAPLING.get()));
-        register(context, CAMPHOR_VALLEY_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMPHOR),
+        register(context, CAMPHOR_VALLEY_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMPHOR_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.CAMPHOR_SAPLING.get()));
 
         register(context, RED_AZALEA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_AZALEA_KEY),

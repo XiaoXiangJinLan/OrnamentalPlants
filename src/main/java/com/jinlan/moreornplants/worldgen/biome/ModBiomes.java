@@ -779,6 +779,7 @@ public class ModBiomes {
         if (isWoods) {
             BiomeDefaultFeatures.addDefaultMushrooms(biomeBuilder);
             BiomeDefaultFeatures.addDefaultExtraVegetation(biomeBuilder);
+            BiomeDefaultFeatures.addCommonBerryBushes(biomeBuilder);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.SWEETGUM_ROSE_PLACED);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.CAMPHOR_ROSE_PLACED);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.CHINESE_ROSE_WOODS_PLACED);
@@ -1295,10 +1296,10 @@ public class ModBiomes {
         MobSpawnSettings.Builder spawnBuilder = new MobSpawnSettings.Builder();
         BiomeDefaultFeatures.commonSpawns(spawnBuilder);
         if (isWhite) {
-            spawnBuilder.addSpawn(MobCategory.MONSTER, new MobSpawnSettings.SpawnerData(ModEntities.SUYU_FOX.get(), 20, 1, 2));
+            spawnBuilder.addSpawn(MobCategory.MONSTER, new MobSpawnSettings.SpawnerData(ModEntities.SUYU_FOX.get(), 100, 1, 2));
             spawnBuilder.addMobCharge(ModEntities.SUYU_FOX.get(), 0.5, 1.0);
         } else {
-            spawnBuilder.addSpawn(MobCategory.MONSTER, new MobSpawnSettings.SpawnerData(ModEntities.ZIYING_FOX.get(), 20, 1, 2));
+            spawnBuilder.addSpawn(MobCategory.MONSTER, new MobSpawnSettings.SpawnerData(ModEntities.ZIYING_FOX.get(), 100, 1, 2));
             spawnBuilder.addMobCharge(ModEntities.ZIYING_FOX.get(), 0.5, 1.0);
         }
 
