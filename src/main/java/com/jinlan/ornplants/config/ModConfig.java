@@ -3,13 +3,14 @@ package com.jinlan.ornplants.config;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
-public class ModBiomeConfig {
+public class ModConfig {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
     public static final ModConfigSpec SPEC;
 
     // 生物群系启用配置
     public static final ModConfigSpec.BooleanValue ENABLE_WHITE_SNOW_RED_MEI;
     public static final ModConfigSpec.BooleanValue ENABLE_SNOW_GREETS_SPRING;
+    public static final ModConfigSpec.BooleanValue ENABLE_FRAGRANT_SNOW_SEA;
     public static final ModConfigSpec.BooleanValue ENABLE_HANDONG_LAYUE;
     public static final ModConfigSpec.BooleanValue ENABLE_SPRING_RIVER;
     public static final ModConfigSpec.BooleanValue ENABLE_LOTUS_RIVER;
@@ -17,7 +18,6 @@ public class ModBiomeConfig {
     public static final ModConfigSpec.BooleanValue ENABLE_JIANGTIAN_MUXUE;
     public static final ModConfigSpec.BooleanValue ENABLE_PENGLAI;
     public static final ModConfigSpec.BooleanValue ENABLE_MOUNT_MEI;
-    public static final ModConfigSpec.BooleanValue ENABLE_FRAGRANT_SNOW_SEA;
     public static final ModConfigSpec.BooleanValue ENABLE_PEONY_SEA;
     public static final ModConfigSpec.BooleanValue ENABLE_PEONY_MEADOWS;
     public static final ModConfigSpec.BooleanValue ENABLE_EVERGREEN_FOREST;
@@ -106,6 +106,8 @@ public class ModBiomeConfig {
                 .define("enableWhiteSnowRedMei", true);
         ENABLE_SNOW_GREETS_SPRING = BUILDER
                 .define("enableSnowGreetsSpring", true);
+        ENABLE_FRAGRANT_SNOW_SEA = BUILDER
+                .define("enableFragrantSnowSea", true);
         ENABLE_HANDONG_LAYUE = BUILDER
                 .define("enableHandongLayue", true);
         ENABLE_SPRING_RIVER = BUILDER
@@ -120,8 +122,6 @@ public class ModBiomeConfig {
                 .define("enablePenglai", true);
         ENABLE_MOUNT_MEI = BUILDER
                 .define("enableMountMei", true);
-        ENABLE_FRAGRANT_SNOW_SEA = BUILDER
-                .define("enableFragrantSnowSea", true);
         ENABLE_PEONY_SEA = BUILDER
                 .define("enablePeonySea", true);
         ENABLE_PEONY_MEADOWS = BUILDER
@@ -261,6 +261,10 @@ public class ModBiomeConfig {
 
         // 武器伤害配置
         BUILDER.push("Weapon Config");
+        USE_BALANCED_WEAPON_DAMAGE = BUILDER
+                .comment("Use balanced weapon damage values")
+                .define("useBalancedWeaponDamage", false);
+
         CAMPHOR_SWORD_MULTIPLIER = BUILDER
                 .comment("Damage multiplier for Camphor Wooden Sword")
                 .define("camphorSwordMultiplier", 4.0);
@@ -300,10 +304,6 @@ public class ModBiomeConfig {
         BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER = BUILDER
                 .comment("Damage multiplier for Baihua Sword in floral biomes")
                 .define("baihuaSwordFloralBiomeMultiplier", 9.0);
-
-        USE_BALANCED_WEAPON_DAMAGE = BUILDER
-                .comment("Use balanced weapon damage values")
-                .define("useBalancedWeaponDamage", false);
         BUILDER.pop();
 
         SPEC = BUILDER.build();

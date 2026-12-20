@@ -1,6 +1,6 @@
 package com.jinlan.ornplants.entity.custom;
 
-import com.jinlan.ornplants.config.ModBiomeConfig;
+import com.jinlan.ornplants.config.ModConfig;
 import com.jinlan.ornplants.entity.ModEntities;
 import com.jinlan.ornplants.init.ModParticleTypes;
 import com.jinlan.ornplants.item.ModItems;
@@ -220,7 +220,7 @@ public class ZiyingFox extends TamableAnimal {
 
     public static boolean checkZiyingFoxSpawnRules(EntityType<? extends ZiyingFox> type, LevelAccessor level,
                                                    EntitySpawnReason spawnReason, BlockPos pos, RandomSource random) {
-        if (!ModBiomeConfig.ENABLE_MOD_FOX_SPAWN.get()) return false;
+        if (!ModConfig.ENABLE_MOD_FOX_SPAWN.get()) return false;
         if (level.getDifficulty() == Difficulty.PEACEFUL && spawnReason == EntitySpawnReason.NATURAL) return false;
         return level.getBlockState(pos.below()).is(ModTags.Blocks.ZIYING_FOX_SPAWNABLE_ON);
     }

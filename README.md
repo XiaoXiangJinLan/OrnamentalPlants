@@ -26,7 +26,7 @@ Colored Forest, Wutong Forest, Ginkgo Forest, Sweetgum Woods, Purple Cloud.
 Evergreen Forest, Longevity Forest.
 #### Plain Biomes
 Flowers Fields, Peony Sea, Peony Meadows, Chinese Rose Fields, Fendai Land, Jizi Land, Haoyue Land, Ehuang Land, Miscanthus Fields,
-Crops Green, The Land of Abundance, Dongli Scenery, Crape Myrtle Garden.
+Crops Green, Tianfu Guo, Dongli Scenery, Crape Myrtle Garden.
 #### Plateau Biomes
 Red Highlands, Azalea Forest, Ten-Mile Gallery.
 #### Wetland Biomes

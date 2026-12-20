@@ -3,7 +3,7 @@ package com.jinlan.ornplants;
 import com.jinlan.ornplants.advancement.ModCriteriaTriggers;
 import com.jinlan.ornplants.block.ModBlockEntities;
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.config.ModBiomeConfig;
+import com.jinlan.ornplants.config.ModConfig;
 import com.jinlan.ornplants.entity.ModEntities;
 import com.jinlan.ornplants.init.*;
 import com.jinlan.ornplants.item.ModCreativeModeTabs;
@@ -22,7 +22,6 @@ import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
@@ -57,7 +56,7 @@ public class OrnPlants {
 
         modEventBus.addListener(this::addCreative);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, ModBiomeConfig.SPEC, "ornamental_plants-common.toml");
+        modContainer.registerConfig(net.neoforged.fml.config.ModConfig.Type.COMMON, ModConfig.SPEC, "ornamental_plants-common.toml");
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
