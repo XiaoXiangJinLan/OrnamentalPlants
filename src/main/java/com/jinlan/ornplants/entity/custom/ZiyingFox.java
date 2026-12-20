@@ -221,7 +221,6 @@ public class ZiyingFox extends TamableAnimal {
     public static boolean checkZiyingFoxSpawnRules(EntityType<? extends ZiyingFox> type, LevelAccessor level,
                                                    EntitySpawnReason spawnReason, BlockPos pos, RandomSource random) {
         if (!ModConfig.ENABLE_MOD_FOX_SPAWN.get()) return false;
-        if (level.getDifficulty() == Difficulty.PEACEFUL && spawnReason == EntitySpawnReason.NATURAL) return false;
         return level.getBlockState(pos.below()).is(ModTags.Blocks.ZIYING_FOX_SPAWNABLE_ON);
     }
 

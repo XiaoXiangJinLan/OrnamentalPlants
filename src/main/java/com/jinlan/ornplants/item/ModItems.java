@@ -181,9 +181,9 @@ public class ModItems {
             ITEMS.registerItem("crape_myrtle_wood", p -> new CrapeMyrtleLogBlockItem(ModBlocks.CRAPE_MYRTLE_WOOD.get(), p));
 
     public static final DeferredItem<Item> ORNAMENTAL_PEACH_PETALS =
-            ITEMS.registerItem("ornamental_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
+            ITEMS.registerItem("ornamental_peach_petals", p -> new ModPlaceOnWaterBlockItem(ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> WILD_PEACH_PETALS =
-            ITEMS.registerItem("wild_peach_petals", p -> new PlaceOnWaterBlockItem(ModBlocks.WILD_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
+            ITEMS.registerItem("wild_peach_petals", p -> new ModPlaceOnWaterBlockItem(ModBlocks.WILD_PEACH_PETALS.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> CHINESE_PARASOL_LEAF_0 =
             ITEMS.registerItem("chinese_parasol_leaf_0", p -> new PlaceOnWaterBlockItem(ModBlocks.CHINESE_PARASOL_LEAF_0.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> CHINESE_PARASOL_LEAF_1 =
@@ -193,7 +193,7 @@ public class ModItems {
     public static final DeferredItem<Item> SWEETGUM_LEAF_1 =
             ITEMS.registerItem("sweetgum_leaf_1", p -> new PlaceOnWaterBlockItem(ModBlocks.SWEETGUM_LEAF_1.get(), p.useBlockDescriptionPrefix()));
     public static final DeferredItem<Item> GINKGO_LEAF =
-            ITEMS.registerItem("ginkgo_leaf", p -> new PlaceOnWaterBlockItem(ModBlocks.GINKGO_LEAF.get(), p.useBlockDescriptionPrefix()));
+            ITEMS.registerItem("ginkgo_leaf", p -> new ModPlaceOnWaterBlockItem(ModBlocks.GINKGO_LEAF.get(), p.useBlockDescriptionPrefix()));
 
     public static final DeferredItem<Item> BAMBOO_STICK =
             ITEMS.registerItem("bamboo_stick", p -> new BambooStickItem(ModBlocks.BAMBOO_STICK.get(), p));

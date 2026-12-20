@@ -1,5 +1,7 @@
 {
   "values": [
+    "#minecraft:animals_spawnable_on",
+    "#minecraft:base_stone_overworld",
     "minecraft:moss_block",
     "ornamental_plants:ziying_beadlight",
     "ornamental_plants:suyu_beadlight"

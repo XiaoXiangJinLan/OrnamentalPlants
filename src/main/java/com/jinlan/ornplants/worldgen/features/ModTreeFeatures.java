@@ -10,6 +10,7 @@ import com.jinlan.ornplants.feature.treedecorators.*;
 import com.jinlan.ornplants.feature.trunkplacers.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.data.worldgen.features.VegetationFeatures;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.random.WeightedList;
@@ -29,6 +30,7 @@ import net.minecraft.world.level.levelgen.feature.foliageplacers.*;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
 import net.minecraft.world.level.levelgen.feature.treedecorators.BeehiveDecorator;
+import net.minecraft.world.level.levelgen.feature.treedecorators.PlaceOnGroundDecorator;
 import net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecorator;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.*;
 
@@ -654,9 +656,12 @@ public class ModTreeFeatures {
                         leafPile(ModBlocks.SWEETGUM_LEAF_0.get(), 0.05F),
                         leafPile(ModBlocks.SWEETGUM_LEAF_1.get(), 0.05F))).build());
 
+        PlaceOnGroundDecorator sparseLeafLitter = new PlaceOnGroundDecorator(
+                96, 4, 2, new WeightedStateProvider(VegetationFeatures.leafLitterPatchBuilder(1, 3))
+        );
         register(context, CAMPHOR, Feature.TREE, createCamphor(ModBlocks.CAMPHOR_LEAVES.get()).build());
         register(context, CAMPHOR_WITH_FALLEN_LOG, Feature.TREE, createCamphor(ModBlocks.CAMPHOR_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F))).build());
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F), sparseLeafLitter)).build());
         register(context, NEW_CAMPHOR, Feature.TREE, createCamphor(ModBlocks.NEW_CAMPHOR_LEAVES.get()).build());
         register(context, NEW_CAMPHOR_WITH_FALLEN_LOG, Feature.TREE, createCamphor(ModBlocks.NEW_CAMPHOR_LEAVES.get()).decorators(
                 List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F))).build());

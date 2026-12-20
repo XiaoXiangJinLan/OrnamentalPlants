@@ -101,12 +101,7 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {
-    "ornamental_plants:ziying_fox": {
-      "charge": 0.5,
-      "energy_budget": 1.0
-    }
-  },
+  "spawn_costs": {},
   "spawners": {
     "ambient": [
       {
@@ -172,7 +167,7 @@
         "type": "ornamental_plants:ziying_fox",
         "maxCount": 2,
         "minCount": 1,
-        "weight": 20
+        "weight": 100
       }
     ],
     "underground_water_creature": [
