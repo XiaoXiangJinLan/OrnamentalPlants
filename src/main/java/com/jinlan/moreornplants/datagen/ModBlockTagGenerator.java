@@ -796,6 +796,8 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
                 .add(Blocks.SUSPICIOUS_GRAVEL);
 
         this.tag(ModTags.Blocks.ZIYING_FOX_SPAWNABLE_ON)
+                .addTag(BlockTags.ANIMALS_SPAWNABLE_ON)
+                .addTag(BlockTags.BASE_STONE_OVERWORLD)
                 .add(Blocks.MOSS_BLOCK)
                 .add(ModBlocks.ZIYING_BEADLIGHT.get(), ModBlocks.SUYU_BEADLIGHT.get());
 
