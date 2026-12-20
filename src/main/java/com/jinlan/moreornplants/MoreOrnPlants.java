@@ -44,7 +44,7 @@ import org.slf4j.Logger;
 
 import java.util.Map;
 
-import static com.jinlan.moreornplants.config.ModBiomeConfig.SPEC;
+import static com.jinlan.moreornplants.config.ModConfig.SPEC;
 
 @Mod(MoreOrnPlants.MOD_ID)
 public class MoreOrnPlants

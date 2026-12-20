@@ -2,7 +2,7 @@ package com.jinlan.moreornplants.config;
 
 import net.minecraftforge.common.ForgeConfigSpec;
 
-public class ModBiomeConfig {
+public class ModConfig {
     private static final ForgeConfigSpec.Builder BUILDER = new ForgeConfigSpec.Builder();
     public static final ForgeConfigSpec SPEC;
 
@@ -319,6 +319,10 @@ public class ModBiomeConfig {
 
         // 武器伤害配置
         BUILDER.push("Weapon Config");
+        USE_BALANCED_WEAPON_DAMAGE = BUILDER
+                .comment("使用数值平衡版本")
+                .define("useBalancedWeaponDamage", false);
+
         CAMPHOR_SWORD_MULTIPLIER = BUILDER
                 .comment("樟木剑伤害倍率")
                 .define("camphorSwordMultiplier", 4.0);
@@ -358,10 +362,6 @@ public class ModBiomeConfig {
         BAIHUA_SWORD_FLORAL_BIOME_MULTIPLIER = BUILDER
                 .comment("百花剑群系增伤倍率")
                 .define("baihuaSwordFloralBiomeMultiplier", 9.0);
-
-        USE_BALANCED_WEAPON_DAMAGE = BUILDER
-                .comment("使用数值平衡版本")
-                .define("useBalancedWeaponDamage", false);
         BUILDER.pop();
 
         SPEC = BUILDER.build();
