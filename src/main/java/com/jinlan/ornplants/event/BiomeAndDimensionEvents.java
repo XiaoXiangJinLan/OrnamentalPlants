@@ -276,6 +276,9 @@ public class BiomeAndDimensionEvents {
         var biome = level.getBiome(mob.blockPosition());
 
         if (ModConfig.ENABLE_BIOME_NO_ENEMY.get() && biome.is(ModTags.Biomes.NO_ENEMY)) {
+            if (mob instanceof ZiyingFox) {
+                return;
+            }
             if (mob instanceof Enemy || mob.getType().getCategory() == MobCategory.MONSTER) {
                 event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
             }
