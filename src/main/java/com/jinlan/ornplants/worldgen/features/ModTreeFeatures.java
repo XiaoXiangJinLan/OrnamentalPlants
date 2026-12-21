@@ -160,9 +160,16 @@ public class ModTreeFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> RED_CRAPE_MYRTLE_TREE = registerKey("red_crape_myrtle_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CRAPE_MYRTLE_TREE = registerKey("pink_crape_myrtle_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CRAPE_MYRTLE_TREE = registerKey("white_crape_myrtle_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG = registerKey("crape_myrtle_tree_with_fallen_log");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> RED_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG = registerKey("red_crape_myrtle_tree_with_fallen_log");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG = registerKey("pink_crape_myrtle_tree_with_fallen_log");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG = registerKey("white_crape_myrtle_tree_with_fallen_log");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CAMELLIA_TREE = registerKey("camellia_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CAMELLIA_TREE = registerKey("white_camellia_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CAMELLIA_TREE = registerKey("pink_camellia_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CAMELLIA_TREE_WITH_FALLEN_LOG = registerKey("camellia_tree_with_fallen_log");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_CAMELLIA_TREE_WITH_FALLEN_LOG = registerKey("white_camellia_tree_with_fallen_log");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_CAMELLIA_TREE_WITH_FALLEN_LOG = registerKey("pink_camellia_tree_with_fallen_log");
     public static final ResourceKey<ConfiguredFeature<?, ?>> VERSICOLOR_CAMELLIA_TREE = registerKey("versicolor_camellia_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FLOWERING_AZALEA_TREE_KEY = registerKey("flowering_azalea_tree_key");
     public static final ResourceKey<ConfiguredFeature<?, ?>> RED_AZALEA_TREE_KEY = registerKey("red_azalea_tree_key");
@@ -176,6 +183,7 @@ public class ModTreeFeatures {
     //wisteria
     public static final ResourceKey<ConfiguredFeature<?, ?>> WISTERIA_TREE = registerKey("wisteria_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_WISTERIA_TREE = registerKey("purple_wisteria_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG = registerKey("purple_wisteria_tree_with_fallen_log");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_WISTERIA_TREE = registerKey("white_wisteria_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> RED_WISTERIA_TREE = registerKey("red_wisteria_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> BLUE_WISTERIA_TREE = registerKey("blue_wisteria_tree");
@@ -489,8 +497,8 @@ public class ModTreeFeatures {
         );
     }
 
-    private static FallenLogDecorator fallenLog(Block log, BlockStateProvider ground, float probability, float groundProbability) {
-        return new FallenLogDecorator(BlockStateProvider.simple(log), probability, ground, groundProbability);
+    private static FallenLogDecorator fallenLog(Block log, BlockStateProvider ground, float groundProbability) {
+        return new FallenLogDecorator(BlockStateProvider.simple(log), (float) 0.4, ground, groundProbability);
     }
 
     private static LeafPileDecorator leafPile(Block leaf, float probability) {
@@ -607,7 +615,7 @@ public class ModTreeFeatures {
         register(context, PEAR, Feature.TREE, createFancyTree(ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_LEAVES.get(), 12, 4, 0, 4).build());
         register(context, PEAR_BEES, Feature.TREE, createFancyTree(ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_LEAVES.get(), 12, 4, 0, 4).decorators(List.of(BEEHIVE_005)).build());
         register(context, PEAR_WITH_FALLEN_LOG, Feature.TREE, createFancyTree(ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_LEAVES.get(), 12, 4, 0, 4).decorators(
-                List.of(BEEHIVE_005, fallenLog(ModBlocks.PEAR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F))).build());
+                List.of(BEEHIVE_005, fallenLog(ModBlocks.PEAR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
 
         register(context, TAIWAN_CHERRY, Feature.TREE, createTaiwanCherry().build());
         register(context, TAIWAN_CHERRY_BEES, Feature.TREE, createTaiwanCherry().decorators(List.of(BEEHIVE_005)).build());
@@ -616,7 +624,7 @@ public class ModTreeFeatures {
         register(context, FLOWERING_PURPLE_LEAF_PLUM_BEES, Feature.TREE, createFancyTree(ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.FLOWERING_PURPLE_LEAF_PLUM_LEAVES.get(), 7, 2, 0, 5).decorators(List.of(BEEHIVE_005)).build());
         register(context, PURPLE_LEAF_PLUM, Feature.TREE, createFancyTree(ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.PURPLE_LEAF_PLUM_LEAVES.get(), 7, 2, 0, 5).build());
         register(context, PURPLE_LEAF_PLUM_WITH_FALLEN_LOG, Feature.TREE, createFancyTree(ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), ModBlocks.PURPLE_LEAF_PLUM_LEAVES.get(), 7, 2, 0, 5).decorators(
-                List.of(fallenLog(ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F))).build());
+                List.of(fallenLog(ModBlocks.PURPLE_LEAF_PLUM_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
 
         register(context, GOLDEN_OSMANTHUS, Feature.TREE, createFancyTree(ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.GOLDEN_OSMANTHUS_LEAVES.get(), 5, 4, 2, 4).build());
         register(context, ORANGE_OSMANTHUS, Feature.TREE, createFancyTree(ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.ORANGE_OSMANTHUS_LEAVES.get(), 5, 4, 2, 4).build());
@@ -629,7 +637,7 @@ public class ModTreeFeatures {
         register(context, GOLDEN_GINKGO_WITH_LEAF_PILE, Feature.TREE, createGinkgo(ModBlocks.GOLDEN_GINKGO_LEAVES.get()).decorators(
                 List.of(leafPile(ModBlocks.GINKGO_LEAF.get(), 0.1F))).build());
         register(context, GOLDEN_GINKGO_WITH_FALLEN_LOG, Feature.TREE, createGinkgo(ModBlocks.GOLDEN_GINKGO_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.GINKGO_LOG.get(), BlockStateProvider.simple(ModBlocks.GINKGO_LEAF.get()), 0.5F, 0.2F),
+                List.of(fallenLog(ModBlocks.GINKGO_LOG.get(), BlockStateProvider.simple(ModBlocks.GINKGO_LEAF.get()), 0.2F),
                         leafPile(ModBlocks.GINKGO_LEAF.get(), 0.1F))).build());
         register(context, GREEN_GINKGO, Feature.TREE, createGinkgo(ModBlocks.GREEN_GINKGO_LEAVES.get()).build());
         register(context, ANCIENT_GOLDEN_GINKGO, Feature.TREE, createAncientGinkgo(ModBlocks.GOLDEN_GINKGO_LEAVES.get()).build());
@@ -642,7 +650,7 @@ public class ModTreeFeatures {
                 List.of(leafPile(ModBlocks.CHINESE_PARASOL_LEAF_0.get(), 0.05F),
                         leafPile(ModBlocks.CHINESE_PARASOL_LEAF_1.get(), 0.05F))).build());
         register(context, YELLOW_CHINESE_PARASOL_WITH_FALLEN_LOG, Feature.TREE, createChineseParasol(ModBlocks.YELLOW_CHINESE_PARASOL_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.CHINESE_PARASOL_LOG.get(), BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LEAF_0.get()), 0.5F, 0.2F),
+                List.of(fallenLog(ModBlocks.CHINESE_PARASOL_LOG.get(), BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LEAF_0.get()), 0.2F),
                         leafPile(ModBlocks.CHINESE_PARASOL_LEAF_0.get(), 0.05F),
                         leafPile(ModBlocks.CHINESE_PARASOL_LEAF_1.get(), 0.05F))).build());
         register(context, GREEN_CHINESE_PARASOL, Feature.TREE, createChineseParasol(ModBlocks.GREEN_CHINESE_PARASOL_LEAVES.get()).build());
@@ -652,7 +660,7 @@ public class ModTreeFeatures {
                 List.of(leafPile(ModBlocks.SWEETGUM_LEAF_0.get(), 0.05F),
                         leafPile(ModBlocks.SWEETGUM_LEAF_1.get(), 0.05F))).build());
         register(context, SWEETGUM_WITH_FALLEN_LOG, Feature.TREE, createSweetgum(ModBlocks.SWEETGUM_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.SWEETGUM_LOG.get(), BlockStateProvider.simple(ModBlocks.SWEETGUM_LEAF_0.get()), 0.5F, 0.2F),
+                List.of(fallenLog(ModBlocks.SWEETGUM_LOG.get(), BlockStateProvider.simple(ModBlocks.SWEETGUM_LEAF_0.get()), 0.2F),
                         leafPile(ModBlocks.SWEETGUM_LEAF_0.get(), 0.05F),
                         leafPile(ModBlocks.SWEETGUM_LEAF_1.get(), 0.05F))).build());
 
@@ -661,10 +669,10 @@ public class ModTreeFeatures {
         );
         register(context, CAMPHOR, Feature.TREE, createCamphor(ModBlocks.CAMPHOR_LEAVES.get()).build());
         register(context, CAMPHOR_WITH_FALLEN_LOG, Feature.TREE, createCamphor(ModBlocks.CAMPHOR_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F), sparseLeafLitter)).build());
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F), sparseLeafLitter)).build());
         register(context, NEW_CAMPHOR, Feature.TREE, createCamphor(ModBlocks.NEW_CAMPHOR_LEAVES.get()).build());
         register(context, NEW_CAMPHOR_WITH_FALLEN_LOG, Feature.TREE, createCamphor(ModBlocks.NEW_CAMPHOR_LEAVES.get()).decorators(
-                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.5F, 0.6F))).build());
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
         register(context, ANCIENT_CAMPHOR, Feature.TREE, createAncientCamphor(ModBlocks.CAMPHOR_LEAVES.get()).build());
         register(context, NEW_ANCIENT_CAMPHOR, Feature.TREE, createAncientCamphor(ModBlocks.NEW_CAMPHOR_LEAVES.get()).build());
         register(context, SMALL_CAMPHOR, Feature.TREE, createStraightBlobTree(ModBlocks.CAMPHOR_LOG.get(), ModBlocks.CAMPHOR_LEAVES.get()).build());
@@ -679,7 +687,7 @@ public class ModTreeFeatures {
         register(context, CHINABERRY, Feature.TREE, createChinaberry(ModBlocks.CHINABERRY_LEAVES.get()).build());
         register(context, CHINABERRY_BEES, Feature.TREE, createChinaberry(ModBlocks.CHINABERRY_LEAVES.get()).decorators(List.of(BEEHIVE_005)).build());
         register(context, CHINABERRY_WITH_FALLEN_LOG, Feature.TREE, createChinaberry(ModBlocks.CHINABERRY_LEAVES.get()).decorators(
-                List.of(BEEHIVE_005, fallenLog(ModBlocks.CHINABERRY_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.8F, 0.6F))).build());
+                List.of(BEEHIVE_005, fallenLog(ModBlocks.CHINABERRY_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
         register(context, CHINABERRY_SMALL, Feature.TREE, createStraightBlobTree(ModBlocks.CHINABERRY_LOG.get(), ModBlocks.CHINABERRY_LEAVES.get()).build());
 
         register(context, DESERT_POPLAR_0, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
@@ -707,11 +715,17 @@ public class ModTreeFeatures {
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
 
-        register(context, WISTERIA_TREE, Feature.TREE, createWisteria(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, WISTERIA_TREE, Feature.TREE, createWisteria(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get()).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).build());
         register(context, PURPLE_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get()).build());
-        register(context, WHITE_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get()).build());
-        register(context, RED_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get()).build());
-        register(context, BLUE_WISTERIA_TREE, Feature.TREE, createWisteria(Blocks.ACACIA_LEAVES, ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get()).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).build());
+        register(context, WHITE_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get()).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).build());
+        register(context, RED_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get()).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).build());
+        register(context, BLUE_WISTERIA_TREE, Feature.TREE, createWisteria(Blocks.ACACIA_LEAVES, ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get()).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).build());
         register(context, TALL_WISTERIA_TREE, Feature.TREE, createTallWisteria(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
         register(context, TALL_PURPLE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(), 18, 6).build());
         register(context, TALL_WHITE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
@@ -727,6 +741,14 @@ public class ModTreeFeatures {
         register(context, RED_CRAPE_MYRTLE_TREE, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get())).build());
         register(context, PINK_CRAPE_MYRTLE_TREE, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.PINK_CRAPE_MYRTLE_LEAVES.get())).build());
         register(context, WHITE_CRAPE_MYRTLE_TREE, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get())).build());
+        register(context, CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
+        register(context, RED_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
+        register(context, PINK_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.PINK_CRAPE_MYRTLE_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
+        register(context, WHITE_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
 
         register(context, FLOWERING_AZALEA_TREE_KEY, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(),
                 weightedLeaves(Blocks.FLOWERING_AZALEA_LEAVES.defaultBlockState(), 3, Blocks.AZALEA_LEAVES.defaultBlockState())).build());
@@ -751,6 +773,12 @@ public class ModTreeFeatures {
         register(context, WHITE_CAMELLIA_TREE, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.WHITE_CAMELLIA_LEAVES.get())).build());
         register(context, PINK_CAMELLIA_TREE, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.PINK_CAMELLIA_LEAVES.get())).build());
         register(context, VERSICOLOR_CAMELLIA_TREE, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.VERSICOLOR_CAMELLIA_LEAVES.get())).build());
+        register(context, CAMELLIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.CAMELLIA_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
+        register(context, WHITE_CAMELLIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.WHITE_CAMELLIA_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
+        register(context, PINK_CAMELLIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createBendingTree(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(ModBlocks.PINK_CAMELLIA_LEAVES.get())).decorators(
+                List.of(fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.6F))).build());
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

@@ -44,7 +44,7 @@
             }
           }
         },
-        "probability": 0.5
+        "probability": 0.4
       },
       {
         "type": "ornamental_plants:leaf_pile_decorator",

@@ -54,13 +54,16 @@ public class ChineseParasolTrunkPlacer extends TrunkPlacer {
 
         BlockPos currentPos = pos;
 
+        int offset = 6 + random.nextInt(3);
+        int lowerBranchHeight = Math.max(1, freeTreeHeight - offset);
+
         // 放置笔直的主干
         for (int height = 0; height < freeTreeHeight; height++) {
             // 放置主干原木（垂直方向）
             this.placeLog(level, blockSetter, random, currentPos, config, Direction.Axis.Y);
 
             // 在下层分枝高度生成长分枝
-            if (height == freeTreeHeight - 6) {
+            if (height == lowerBranchHeight) {
                 generateLowerLongBranches(level, blockSetter, random, currentPos, config, foliageAttachments);
             }
 

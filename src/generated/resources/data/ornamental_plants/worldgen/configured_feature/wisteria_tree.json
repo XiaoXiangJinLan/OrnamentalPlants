@@ -23,30 +23,24 @@
     },
     "decorators": [
       {
-        "type": "ornamental_plants:weeping_mei_vine_decorator",
-        "body_block": {
+        "type": "ornamental_plants:fallen_log_decorator",
+        "decorator_chance": 0.9,
+        "decorator_provider": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "ornamental_plants:chinese_wisteria_plant",
+            "Name": "minecraft:moss_carpet"
+          }
+        },
+        "log_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "ornamental_plants:camphor_log",
             "Properties": {
-              "top": "false"
+              "axis": "y"
             }
           }
         },
-        "generation_chance": 0.95,
-        "head_block": {
-          "type": "minecraft:simple_state_provider",
-          "state": {
-            "Name": "ornamental_plants:chinese_wisteria",
-            "Properties": {
-              "age": "0",
-              "top": "false"
-            }
-          }
-        },
-        "max_length": 3,
-        "max_vines": 102,
-        "min_length": 1
+        "probability": 0.4
       }
     ],
     "foliage_placer": {

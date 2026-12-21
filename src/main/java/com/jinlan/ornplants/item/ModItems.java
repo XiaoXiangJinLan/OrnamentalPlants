@@ -218,7 +218,7 @@ public class ModItems {
     public static final DeferredItem<Item> SUYU_SWORD =
             ITEMS.registerItem("suyu_sword", p -> new SuyuSwordItem(ModToolMaterial.SUYU, 3.0F, -1.6F, 1.0F, p));
     public static final DeferredItem<Item> SUYU_SPEAR =
-            ITEMS.registerItem("suyu_spear", p -> new Item(p.spear(ModToolMaterial.SUYU, 0.95F, 0.95F, 0.6F, 4.0F, 11.0F, 9.75F, 5.1F, 13.75F, 4.6F)));
+            ITEMS.registerItem("suyu_spear", p -> new Item(p.spear(ModToolMaterial.SUYU, 0.65F, 0.95F, 0.6F, 4.0F, 11.0F, 9.75F, 5.1F, 13.75F, 4.6F)));
     public static final DeferredItem<Item> SUYU_AXE =
             ITEMS.registerItem("suyu_axe", p -> new AxeItem(ModToolMaterial.SUYU, 6.0F, -2.6F, p));
     public static final DeferredItem<Item> SUYU_PICKAXE =
