@@ -27,6 +27,26 @@
         "max_length": 3,
         "max_vines": 102,
         "min_length": 1
+      },
+      {
+        "type": "more_orn_plants:fallen_log_decorator",
+        "decorator_chance": 0.9,
+        "decorator_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_carpet"
+          }
+        },
+        "log_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "more_orn_plants:camphor_log",
+            "Properties": {
+              "axis": "y"
+            }
+          }
+        },
+        "probability": 0.4
       }
     ],
     "dirt_provider": {

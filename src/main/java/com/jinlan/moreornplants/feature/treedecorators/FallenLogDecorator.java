@@ -11,6 +11,7 @@ import net.minecraft.world.level.LevelSimulatedReader;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 import net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecorator;
 import net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType;
@@ -47,8 +48,13 @@ public class FallenLogDecorator extends TreeDecorator {
         return ModTreeDecoratorTypes.FALLEN_LOG_DECORATOR.get();
     }
 
+    private static boolean isPlaceable(LevelSimulatedReader  level, BlockPos pos) {
+        return level.isStateAtPosition(pos, BlockState::isAir)
+                || level.isStateAtPosition(pos, BlockBehaviour.BlockStateBase::canBeReplaced);
+    }
+
     @Override
-    public void place(Context context) {
+    public void place(TreeDecorator.Context context) {
         if (context.random().nextFloat() >= probability) {
             return;
         }
@@ -72,10 +78,17 @@ public class FallenLogDecorator extends TreeDecorator {
             BlockPos startPos = new BlockPos(reference.getX() + dx, groundY, reference.getZ() + dz);
 
             boolean allPlaceable = true;
-            int supportedCount = 0;
             List<BlockPos> placedPositions = new ArrayList<>();
+            List<Integer> logYLevels = new ArrayList<>();
+
             for (int i = 0; i < length; i++) {
-                BlockPos pos = startPos.relative(axis == Direction.Axis.X ? Direction.EAST : Direction.SOUTH, i);
+                BlockPos horizontalPos = startPos.relative(
+                        axis == Direction.Axis.X ? Direction.EAST : Direction.SOUTH, i);
+
+                BlockPos surfacePos = level.getHeightmapPos(
+                        Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, horizontalPos);
+                BlockPos pos = new BlockPos(horizontalPos.getX(), surfacePos.getY(), horizontalPos.getZ());
+                logYLevels.add(pos.getY());
 
                 boolean tooClose = logs.stream().anyMatch(log -> {
                     int dx2 = Math.abs(log.getX() - pos.getX());
@@ -87,27 +100,66 @@ public class FallenLogDecorator extends TreeDecorator {
                     break;
                 }
 
-                if (!level.isStateAtPosition(pos, BlockState::isAir) &&
-                        !level.isStateAtPosition(pos, BlockBehaviour.BlockStateBase::canBeReplaced)) {
+                if (!isPlaceable(level, pos)) {
                     allPlaceable = false;
                     break;
                 }
 
+                placedPositions.add(pos);
+            }
+
+            if (!allPlaceable) continue;
+
+            // 第二阶段：整根木头高度差必须 <= 1
+            int minY = Integer.MAX_VALUE;
+            int maxY = Integer.MIN_VALUE;
+            for (int y : logYLevels) {
+                if (y < minY) minY = y;
+                if (y > maxY) maxY = y;
+            }
+            if (maxY - minY > 1) continue;
+
+            if (maxY - minY == 1) {
+                int highCount = 0;
+                int lowCount = 0;
+                for (int y : logYLevels) {
+                    if (y == maxY) highCount++;
+                    else lowCount++;
+                }
+
+                if (highCount == 1) {
+                    int highIndex = logYLevels.indexOf(maxY);
+                    int neighborIndex = (highIndex == 0) ? 1 : highIndex - 1;
+                    if (neighborIndex >= placedPositions.size()) continue;
+                    BlockPos orig = placedPositions.get(neighborIndex);
+                    BlockPos adjusted = new BlockPos(orig.getX(), maxY, orig.getZ());
+                    if (!isPlaceable(level, adjusted)) continue;
+                    placedPositions.set(neighborIndex, adjusted);
+                    logYLevels.set(neighborIndex, maxY);
+                } else if (lowCount == 1) {
+                    int lowIndex = logYLevels.indexOf(minY);
+                    BlockPos orig = placedPositions.get(lowIndex);
+                    BlockPos adjusted = new BlockPos(orig.getX(), maxY, orig.getZ());
+                    if (!isPlaceable(level, adjusted)) continue;
+                    placedPositions.set(lowIndex, adjusted);
+                    logYLevels.set(lowIndex, maxY);
+                }
+            }
+
+            int supportedCount = 0;
+            for (BlockPos pos : placedPositions) {
                 BlockPos below = pos.below();
                 if (level.isStateAtPosition(below, state ->
                         state.is(BlockTags.DIRT) || state.is(BlockTags.BASE_STONE_OVERWORLD))) {
                     supportedCount++;
                 }
-
             }
 
-            if (allPlaceable && supportedCount >= 4) {
-                BlockState logState = logProvider.getState(random, startPos);
-                for (int i = 0; i < length; i++) {
-                    BlockPos pos = startPos.relative(axis == Direction.Axis.X ? Direction.EAST : Direction.SOUTH, i);
+            if (supportedCount >= 4) {
+                BlockState logState = logProvider.getState(random, placedPositions.get(0));
+                for (BlockPos pos : placedPositions) {
                     BlockState finalState = logState.setValue(RotatedPillarBlock.AXIS, axis);
                     context.setBlock(pos, finalState);
-                    placedPositions.add(pos);
                 }
                 if (decoratorProvider != null && decoratorChance > 0) {
                     for (BlockPos pos : placedPositions) {
