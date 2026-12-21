@@ -697,11 +697,11 @@ public class ModPlacedFeatures {
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
         register(context, TALL_PINK_CAMELLIA_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_PINK_CAMELLIA_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
-        register(context, CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMELLIA_TREE),
+        register(context, CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMELLIA_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.CAMELLIA.get()));
-        register(context, WHITE_CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CAMELLIA_TREE),
+        register(context, WHITE_CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CAMELLIA_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.WHITE_CAMELLIA.get()));
-        register(context, PINK_CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_CAMELLIA_TREE),
+        register(context, PINK_CAMELLIA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_CAMELLIA_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.PINK_CAMELLIA.get()));
         register(context, WHITE_APRICOT_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_APRICOT_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.WHITE_APRICOT_SAPLING.get()));
@@ -855,13 +855,13 @@ public class ModPlacedFeatures {
         register(context, CAMPHOR_ROSE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.NEW_CAMPHOR_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1F, 1), ModBlocks.CAMPHOR_SAPLING.get()));
 
-        register(context, CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.CRAPE_MYRTLE_TREE),
+        register(context, CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
-        register(context, RED_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.RED_CRAPE_MYRTLE_TREE),
+        register(context, RED_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.RED_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.RED_CRAPE_MYRTLE_SAPLING.get()));
-        register(context, PINK_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_CRAPE_MYRTLE_TREE),
+        register(context, PINK_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.PINK_CRAPE_MYRTLE_SAPLING.get()));
-        register(context, WHITE_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CRAPE_MYRTLE_TREE),
+        register(context, WHITE_CRAPE_MYRTLE_TREE_GARDEN, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_CRAPE_MYRTLE_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.25f, 1), ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get()));
         register(context, SMALL_CRAPE_MYRTLE_GARDEN, configuredFeatures.getOrThrow(ModVegetationFeatures.SMALL_CRAPE_MYRTLE_GARDEN),
                 List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
@@ -882,7 +882,7 @@ public class ModPlacedFeatures {
 
         register(context, WISTERIA_TREE_VALLEY, configuredFeatures.getOrThrow(ModTreeFeatures.WISTERIA_TREE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 1), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
-        register(context, PURPLE_WISTERIA_TREE_VALLEY, configuredFeatures.getOrThrow(ModTreeFeatures.PURPLE_WISTERIA_TREE),
+        register(context, PURPLE_WISTERIA_TREE_VALLEY, configuredFeatures.getOrThrow(ModTreeFeatures.PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
         register(context, RED_WISTERIA_TREE_VALLEY, configuredFeatures.getOrThrow(ModTreeFeatures.RED_WISTERIA_TREE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.CRAPE_MYRTLE_SAPLING.get()));
