@@ -259,11 +259,12 @@ public class BiomeAndDimensionEvents {
             }
             if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
                 if (level.isNight()) {
-                    if (level.getMoonPhase() == 0 || level.getMoonPhase() == 1 || level.getMoonPhase() == 7) {
+                    int phase = level.getMoonPhase();
+                    if (phase == 0 || phase == 1 || phase == 7 || phase == 2 || phase == 6) {
                         entity.removeEffect(MobEffects.DARKNESS);
                         entity.removeEffect(MobEffects.BLINDNESS);
                     }
-                    if (level.getMoonPhase() == 0) {
+                    if (phase == 0) {
                         MobEffectInstance currentRegen1 = entity.getEffect(MobEffects.REGENERATION);
                         if (currentRegen1 == null || currentRegen1.getDuration() < 520) {
                             entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 600, 0));
