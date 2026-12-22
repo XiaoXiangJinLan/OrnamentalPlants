@@ -264,13 +264,18 @@ public class BiomeAndDimensionEvents {
                 }
             }
             if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
-                if (level.isDarkOutside() && moonPhase(level, entity.blockPosition()) == 0 && !level.isRaining() && !level.isThundering()) {
-                    MobEffectInstance currentRegen = entity.getEffect(MobEffects.REGENERATION);
-                    if (currentRegen == null || currentRegen.getDuration() < 520) {
-                        entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 600, 0));
+                if (level.isDarkOutside()) {
+                    int phase = moonPhase(level, entity.blockPosition());
+                    if (phase == 0 || phase == 1 || phase == 7) {
+                        entity.removeEffect(MobEffects.DARKNESS);
+                        entity.removeEffect(MobEffects.BLINDNESS);
                     }
-                    entity.removeEffect(MobEffects.DARKNESS);
-                    entity.removeEffect(MobEffects.BLINDNESS);
+                    if (phase == 0) {
+                        MobEffectInstance currentRegen = entity.getEffect(MobEffects.REGENERATION);
+                        if (currentRegen == null || currentRegen.getDuration() < 520) {
+                            entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 600, 0));
+                        }
+                    }
                 }
             }
         }
