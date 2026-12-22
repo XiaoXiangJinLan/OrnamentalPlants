@@ -531,11 +531,12 @@ public class ModVegetationPlacement {
                         CountPlacement.of(6), RandomOffsetPlacement.ofTriangle(4, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
 
         register(context, RED_AZALEA_RED_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.RED_AZALEA_KEY),
-                List.of(CountPlacement.of(6), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
+                List.of(CountPlacement.of(4), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, MAYING_RHODODENDRON_RED_PLACED, configuredFeatures.getOrThrow(ModVegetationFeatures.MAYING_RHODODENDRON_KEY),
-                List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
+                List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(99), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
+
         register(context, PEONY_SEA_YELLOW, configuredFeatures.getOrThrow(ModVegetationFeatures.YAO_HUANG_PEONY_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(5), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(172), RandomOffsetPlacement.ofTriangle(5, 2), BlockPredicateFilter.forPredicate(BlockPredicate.allOf( BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
