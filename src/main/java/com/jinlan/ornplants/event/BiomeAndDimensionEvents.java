@@ -266,7 +266,7 @@ public class BiomeAndDimensionEvents {
             if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
                 if (level.isDarkOutside()) {
                     int phase = moonPhase(level, entity.blockPosition());
-                    if (phase == 0 || phase == 1 || phase == 7) {
+                    if (phase == 0 || phase == 1 || phase == 7 || phase == 2 || phase == 6) {
                         entity.removeEffect(MobEffects.DARKNESS);
                         entity.removeEffect(MobEffects.BLINDNESS);
                     }
