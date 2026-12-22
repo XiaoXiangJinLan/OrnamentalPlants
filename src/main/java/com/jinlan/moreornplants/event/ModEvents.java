@@ -29,6 +29,7 @@ import net.minecraft.world.entity.animal.allay.Allay;
 import net.minecraft.world.entity.monster.Creeper;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.monster.ZombieVillager;
+import net.minecraft.world.entity.monster.warden.Warden;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -101,12 +102,31 @@ public class ModEvents {
         }
     }
 
+    private static boolean isTamed(Entity entity) {
+        return entity instanceof OwnableEntity ownable && ownable.getOwner() != null;
+    }
+
     @SubscribeEvent
     public static void onLivingTick(LivingEvent.LivingTickEvent event) {
         LivingEntity entity = event.getEntity();
         if (entity.level().isClientSide) return;
         int tick = entity.tickCount;
+        Level level = entity.level();
         Holder<Biome> biomeHolder = entity.level().getBiome(entity.blockPosition());
+        if (ModConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get() && !isTamed(entity)) {
+            boolean peaceful = (level.isNight() || level.isRaining()) && biomeHolder.is(ModTags.Biomes.RAINY_NIGHT_PEACEFUL);
+            if (peaceful) {
+                if (entity instanceof Warden warden) {
+                    if (tick % 20 == 0) {
+                        warden.getEntityAngryAt().ifPresent(warden::clearAnger);
+                    }
+                } else if (entity instanceof Mob mob) {
+                    if (tick % 40 == 0 && mob.getTarget() != null) {
+                        mob.setTarget(null);
+                    }
+                }
+            }
+        }
         if (tick % 40 == 0) {
             if (entity instanceof Enemy) {
                 if (ModConfig.ENABLE_WUTONG_BIOME_HURT_ENEMY.get() && (biomeHolder.is(ModBiomes.WUTONG_FOREST) || biomeHolder.is(ModBiomes.COLORED_FOREST))) {
@@ -230,11 +250,16 @@ public class ModEvents {
                 }
             }
             if (biomeHolder.is(ModTags.Biomes.FLOWERS_AND_MOON) && ModConfig.ENABLE_FLOWER_BIOME_EFFECTS.get()) {
-                Level level = entity.level();
-                if (level.isNight() && level.getMoonPhase() == 0 && !level.isRaining() && !level.isThundering()) {
-                    MobEffectInstance currentRegen1 = entity.getEffect(MobEffects.REGENERATION);
-                    if (currentRegen1 == null || currentRegen1.getDuration() < 520) {
-                        entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 600, 0));
+                if (level.isNight()) {
+                    if (level.getMoonPhase() == 0 || level.getMoonPhase() == 1 || level.getMoonPhase() == 7) {
+                        entity.removeEffect(MobEffects.DARKNESS);
+                        entity.removeEffect(MobEffects.BLINDNESS);
+                    }
+                    if (level.getMoonPhase() == 0) {
+                        MobEffectInstance currentRegen1 = entity.getEffect(MobEffects.REGENERATION);
+                        if (currentRegen1 == null || currentRegen1.getDuration() < 520) {
+                            entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 600, 0));
+                        }
                     }
                 }
             }
@@ -244,9 +269,11 @@ public class ModEvents {
     @SubscribeEvent
     public static void onLivingChangeTarget(LivingChangeTargetEvent event) {
         if (!ModConfig.ENABLE_PEACEFUL_RAINY_NIGHT.get()) return;
+        if (event.getNewTarget() == null) return;
         LivingEntity entity = event.getEntity();
         Level level = entity.level();
         if (level.isClientSide()) return;
+        if (isTamed(event.getEntity())) return;
         Holder<Biome> biome = level.getBiome(entity.blockPosition());
         if ((level.isNight() || level.isRaining()) && biome.is(ModTags.Biomes.RAINY_NIGHT_PEACEFUL)) {
             event.setCanceled(true);
