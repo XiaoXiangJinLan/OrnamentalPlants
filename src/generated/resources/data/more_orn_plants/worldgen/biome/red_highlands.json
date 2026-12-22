@@ -75,6 +75,8 @@
     ],
     [
       "minecraft:glow_lichen",
+      "more_orn_plants:red_azalea_tree_placed",
+      "more_orn_plants:maying_rhododendron_tree_placed",
       "more_orn_plants:red_azalea_red_placed",
       "more_orn_plants:maying_rhododendron_red_placed",
       "more_orn_plants:red_mei_red_placed",
