@@ -23,6 +23,32 @@
     },
     "decorators": [
       {
+        "type": "ornamental_plants:weeping_mei_vine_decorator",
+        "body_block": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "ornamental_plants:white_chinese_wisteria_plant",
+            "Properties": {
+              "top": "false"
+            }
+          }
+        },
+        "generation_chance": 0.95,
+        "head_block": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "ornamental_plants:white_chinese_wisteria",
+            "Properties": {
+              "age": "0",
+              "top": "false"
+            }
+          }
+        },
+        "max_length": 3,
+        "max_vines": 102,
+        "min_length": 1
+      },
+      {
         "type": "ornamental_plants:fallen_log_decorator",
         "decorator_chance": 0.9,
         "decorator_provider": {
