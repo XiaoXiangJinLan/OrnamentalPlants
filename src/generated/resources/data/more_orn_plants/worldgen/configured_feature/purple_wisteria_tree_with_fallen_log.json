@@ -63,7 +63,7 @@
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "more_orn_plants:crape_myrtle_leaves",
+        "Name": "minecraft:acacia_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
