@@ -489,22 +489,22 @@ public class ModTreeFeatures {
         ).decorators(List.of(wisteriaVines(hangingVine, vinePlant, 102, 1, 3))).ignoreVines();
     }
 
-    private static TreeConfiguration.TreeConfigurationBuilder createWisteriaWithFallenLog(Block leaves, Block hangingVine, Block vinePlant) {
+    private static TreeConfiguration.TreeConfigurationBuilder createWisteriaWithFallenLog(Block hangingVine, Block vinePlant) {
         return new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new ApricotTrunkPlacer(9, 2, 2, 3, 4, 4, 6, 0.9F, 0.6F),
-                BlockStateProvider.simple(leaves),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 1)
         ).decorators(List.of(wisteriaVines(hangingVine, vinePlant, 102, 1, 3),
                 fallenLog(ModBlocks.CAMPHOR_LOG.get(), BlockStateProvider.simple(Blocks.MOSS_CARPET), 0.9F))).ignoreVines();
     }
 
-    private static TreeConfiguration.TreeConfigurationBuilder createTallWisteria(Block leaves, Block hangingVine, Block vinePlant, int baseHeight, int heightOffset) {
+    private static TreeConfiguration.TreeConfigurationBuilder createTallWisteria(Block hangingVine, Block vinePlant, int baseHeight, int heightOffset) {
         return new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(baseHeight, 2, 2, heightOffset, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(leaves),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1)
         ).decorators(List.of(wisteriaVines(hangingVine, vinePlant, 300, 2, 5))).ignoreVines();
@@ -726,22 +726,22 @@ public class ModTreeFeatures {
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
 
-        register(context, WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get()).build());
         register(context, PURPLE_WISTERIA_TREE, Feature.TREE, createWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get()).build());
-        register(context, PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get()).build());
-        register(context, WHITE_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get()).build());
-        register(context, RED_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get()).build());
-        register(context, BLUE_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(Blocks.ACACIA_LEAVES, ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get()).build());
-        register(context, TALL_WISTERIA_TREE, Feature.TREE, createTallWisteria(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
-        register(context, TALL_PURPLE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(), 18, 6).build());
-        register(context, TALL_WHITE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
-        register(context, TALL_RED_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
-        register(context, TALL_BLUE_WISTERIA_TREE, Feature.TREE, createTallWisteria(Blocks.ACACIA_LEAVES, ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
-        register(context, TALL_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(Blocks.ACACIA_LEAVES, ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
-        register(context, TALL_PURPLE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.CRAPE_MYRTLE_LEAVES.get(), ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(), 24, 10).build());
-        register(context, TALL_WHITE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
-        register(context, TALL_RED_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get(), ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
-        register(context, TALL_BLUE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(Blocks.ACACIA_LEAVES, ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
+        register(context, PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get()).build());
+        register(context, WHITE_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, RED_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, BLUE_WISTERIA_TREE, Feature.TREE, createWisteriaWithFallenLog(ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get()).build());
+        register(context, TALL_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
+        register(context, TALL_PURPLE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(), 18, 6).build());
+        register(context, TALL_WHITE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
+        register(context, TALL_RED_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
+        register(context, TALL_BLUE_WISTERIA_TREE, Feature.TREE, createTallWisteria(ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get(), 18, 6).build());
+        register(context, TALL_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.CHINESE_WISTERIA.get(), ModBlocks.CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
+        register(context, TALL_PURPLE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.NANJING_WISTERIA.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(), 24, 10).build());
+        register(context, TALL_WHITE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.WHITE_CHINESE_WISTERIA.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
+        register(context, TALL_RED_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.RED_CHINESE_WISTERIA.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
+        register(context, TALL_BLUE_WISTERIA_TREE_2, Feature.TREE, createTallWisteria(ModBlocks.BLUE_CHINESE_WISTERIA.get(), ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get(), 24, 10).build());
 
         register(context, CRAPE_MYRTLE_TREE, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_LEAVES.get())).build());
         register(context, RED_CRAPE_MYRTLE_TREE, Feature.TREE, createBendingTree(ModBlocks.CRAPE_MYRTLE_LOG.get(), BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get())).build());

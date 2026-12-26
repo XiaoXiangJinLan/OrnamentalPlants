@@ -1,7 +1,7 @@
 Ornamental Plants is a biome mod themed around botanical decoration, bringing the beauty of Eastern gardens into Minecraft.
 It adds a variety of classic ornamental plants native to China, such as famous flowering trees: Mei Blossom, Crabapple;
 colorful foliage trees: Ginkgo, Chinese Parasol; and renowned flowers: Chinese Rose, Herbaceous Peony, Camellia, and more.
-This mod introduces fifty-two new biomes and nine structures, waiting for you to explore!
+This mod introduces fifty-two new biomes, nine structures, and one new dimension, waiting for you to explore!
 
 New Trees
 ============
@@ -46,16 +46,20 @@ Little Iron Threshold Temple, Peach Blossom Hermitage, Mount Mei Tudi Temple;
 Huashen Tower, Huanghua Studio, Bamboo Garden, XiangXue Pavilion;
 Peach Village, Apricot Village.
 
+New Dimension
+==========
+**Qunfang**: Hold any flower and stand inside a Qunfang Scroll to teleport to the Qunfang dimension.
+Feed a tamed Baihua Cat a peony to obtain a Qunfang Scroll.
+
 New Foods
 ==========
-• Bamboo Shoots – Obtained by digging up Mottled Bamboo Shoots and Black Bamboo Shoots. In version 1.21.1, they can be
-fed to pandas!  
-• Lotus Root – Obtained by harvesting Lotus flowers and leaves. In version 1.21.1, they can be fed to most
-farm animals.  
-• Lotus Seeds – Obtained by harvesting Lotus flowers. In version 1.21.1, they can be fed to some farm animals.  
-• Bamboo Shoots Soup, Lotus Root Soup, Lotus Seed Soup – In version 1.21.1, Lotus Root Soup can be fed to wolves and cats.  
+• Bamboo Shoots – Obtained by digging up Mottled Bamboo Shoots and Black Bamboo Shoots.  
+• Lotus Root – Obtained by harvesting Lotus flowers and leaves.  
+• Lotus Seeds – Obtained by harvesting Lotus flowers.  
+• Bamboo Shoots Soup, Lotus Root Soup, Lotus Seed Soup.  
 • Crabapple, Golden Crabapple, Enchanted Golden Crabapple: Function similarly to apples, but restore slightly less hunger
 and saturation. However, the effects provided by the (Enchanted) Golden Crabapple are slightly stronger than those of the (Enchanted) Golden Apple.  
+• Mei, Golden Mei: Grows on Jiang Mei Trees and Golden Mei Trees.  
 • Immortal Peach: Grows on Immortal Peach Trees. Increases maximum health by 80 points. The tree bears fruit normally in The Peach Blossom Spring and Penglai, but growth is slowed down in other biomes.  
 • Cloud Apricot: Grows on Cloud Apricot Trees. Increases maximum health by 40 points. The tree bears fruit normally in The Peach Blossom Spring and Penglai, but growth is slowed down in other biomes.
 
@@ -70,7 +74,7 @@ New Mobs
 • Baihua Cat: Spawns in Flowers Grove, Crabapple Grove, The Peach Blossom Spring, and Penglai. Can be tamed with flowers. When fed Immortal Peach, Cloud Apricot, or Crabapple, it produces the corresponding fruit tree sapling. It also accelerates the growth of crops, cut flowers, and other plants within a 1-block radius.
 
 《观赏植物》是一个以植物装饰为主题的群系模组，将东方园林之美引入《我的世界》，添加了多种源自中国的经典观赏植物，诸如著名的观赏花树：梅花、海棠；
-彩叶树种：银杏、梧桐；以及著名花卉：月季、芍药、茶花等。本模组添加了五十二个新生物群系、九个新结构，等待你来探索！
+彩叶树种：银杏、梧桐；以及著名花卉：月季、芍药、茶花等。本模组添加了五十二个新生物群系、九个新结构、一个新维度，等待你的探索！
 
 ## 新树种
 梅花、海棠、杏花、桃花、梨花、钟花樱、紫叶李、桂花、银杏、梧桐、枫香、香樟、珙桐、苦楝、胡杨。
@@ -154,12 +158,16 @@ New Mobs
 **梅山土地庙**：民间小庙，生成在梅山；  
 **香雪亭**：传统风亭子，生成在香雪海；
 
+## 新维度
+**群芳**：手持任意花朵，站在群芳画卷内即可传送至群芳维度。用牡丹喂食已驯服的百花猫可获得群芳画卷。
+
 ## 新食物
-**竹笋**：通过挖掘湘妃竹笋和紫竹竹笋获得，食用恢复3饥饿值、1.8饱和度，在1.21.1版本可以喂食熊猫！  
-**莲藕**：通过采集荷花荷叶获得，食用恢复3饥饿值、1.8饱和度，在1.21.1版本可以喂食大部分农场生物；  
-**莲子**：通过采集荷花获得莲蓬，一个莲蓬五个莲子，食用恢复1饥饿值、0.6饱和度，在1.21.1版本可以喂食部分农场生物；  
-**竹笋汤**、**莲藕汤**、**莲子汤**：食用恢复6饥饿值、7.2饱和度，莲藕汤在1.21.1版本可以喂食狼和猫；  
+**竹笋**：通过挖掘湘妃竹笋和紫竹竹笋获得，食用恢复3饥饿值、1.8饱和度;  
+**莲藕**：通过采集荷花荷叶获得，食用恢复3饥饿值、1.8饱和度；  
+**莲子**：通过采集荷花获得莲蓬，一个莲蓬五个莲子，食用恢复1饥饿值、0.6饱和度；  
+**竹笋汤**、**莲藕汤**、**莲子汤**：食用恢复6饥饿值、7.2饱和度，莲藕汤可以喂食狼和猫；  
 **海棠**、**金海棠**、**附魔金海棠**：西府海棠树所结。海棠与苹果类似，但是恢复的饥饿值和饱和度稍低。（附魔）金海棠提供的效果比（附魔）金苹果稍强，时长稍短；  
+**青梅**、**金梅**：江梅树所结。金梅可提供抗火效果；  
 **仙桃**：仙桃树所结，能增加血量。在世外桃源和蓬莱仙桃树可以正常结果，在其他群系结果速度减慢；  
 **云杏**：云杏树所结，能增加血量。在高原春杏，世外桃源和蓬莱云杏树可以正常结果，在其他群系结果速度减慢。
 
