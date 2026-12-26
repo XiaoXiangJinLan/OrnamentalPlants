@@ -966,7 +966,7 @@ public class ModTreeFeatures {
         register(context, PURPLE_WISTERIA_TREE_WITH_FALLEN_LOG, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new ApricotTrunkPlacer(9, 2,2, 3, 4, 4, 6, 0.9F, 0.6F),
-                BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -975,7 +975,7 @@ public class ModTreeFeatures {
         register(context, WHITE_WISTERIA_TREE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new ApricotTrunkPlacer(9, 2,2, 3, 4, 4, 6, 0.9F, 0.6F),
-                BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.WHITE_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -984,7 +984,7 @@ public class ModTreeFeatures {
         register(context, RED_WISTERIA_TREE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new ApricotTrunkPlacer(9, 2,2, 3, 4, 4, 6, 0.9F, 0.6F),
-                BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(2)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.RED_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1010,7 +1010,7 @@ public class ModTreeFeatures {
         register(context, TALL_PURPLE_WISTERIA_TREE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(18, 2, 2, 6, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1018,7 +1018,7 @@ public class ModTreeFeatures {
         register(context, TALL_WHITE_WISTERIA_TREE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(18, 2, 2, 6, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.WHITE_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1026,7 +1026,7 @@ public class ModTreeFeatures {
         register(context, TALL_RED_WISTERIA_TREE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(18, 2, 2, 6, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.RED_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1050,7 +1050,7 @@ public class ModTreeFeatures {
         register(context, TALL_PURPLE_WISTERIA_TREE_2, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(24, 2, 2, 10, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.NANJING_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1058,7 +1058,7 @@ public class ModTreeFeatures {
         register(context, TALL_WHITE_WISTERIA_TREE_2, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(24, 2, 2, 10, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.WHITE_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
@@ -1066,7 +1066,7 @@ public class ModTreeFeatures {
         register(context, TALL_RED_WISTERIA_TREE_2, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
                 new AncientWisteriaTrunkPlacer(24, 2, 2, 10, 4, 4, 0.65F, 7),
-                BlockStateProvider.simple(ModBlocks.RED_CRAPE_MYRTLE_LEAVES.get()),
+                BlockStateProvider.simple(Blocks.ACACIA_LEAVES),
                 new AcaciaFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0)),
                 new TwoLayersFeatureSize(1, 0, 1))
                 .decorators(List.of(new WeepingMeiVineDecorator(BlockStateProvider.simple(ModBlocks.RED_CHINESE_WISTERIA.get().defaultBlockState().setValue(WisteriaBlock.TOP, false)),
