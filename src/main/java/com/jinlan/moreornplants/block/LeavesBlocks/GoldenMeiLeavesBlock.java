@@ -5,12 +5,15 @@ import com.jinlan.moreornplants.util.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class GoldenMeiLeavesBlock extends LeavesBlock {
+public class GoldenMeiLeavesBlock extends LeavesBlock implements BonemealableBlock {
     public GoldenMeiLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -36,6 +39,25 @@ public class GoldenMeiLeavesBlock extends LeavesBlock {
                     level.setBlock(belowPos, ModBlocks.GOLDEN_MEI.get().defaultBlockState(), 2);
                 }
             }
+        }
+    }
+
+    @Override
+    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        return level.isEmptyBlock(belowPos);
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        if (level.isEmptyBlock(belowPos)) {
+            level.setBlock(belowPos, ModBlocks.GOLDEN_MEI.get().defaultBlockState(), 2);
         }
     }
 }

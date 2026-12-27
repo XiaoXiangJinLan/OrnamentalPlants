@@ -776,14 +776,14 @@ public class ModTreeFeatures {
 
         register(context, YELLOW_CHINESE_PARASOL, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LOG.get()),
-                new ChineseParasolTrunkPlacer(13, 4, 1, 2, 3),
+                new ChineseParasolTrunkPlacer(15, 4, 1, 2, 3),
                 BlockStateProvider.simple(ModBlocks.YELLOW_CHINESE_PARASOL_LEAVES.get()),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1), 3),
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
 
         register(context, YELLOW_CHINESE_PARASOL_WITH_LEAF_PILE, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LOG.get()),
-                new ChineseParasolTrunkPlacer(13, 4, 1, 2, 3),
+                new ChineseParasolTrunkPlacer(15, 4, 1, 2, 3),
                 BlockStateProvider.simple(ModBlocks.YELLOW_CHINESE_PARASOL_LEAVES.get()),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1), 3),
                 new TwoLayersFeatureSize(1, 0, 1))
@@ -792,7 +792,7 @@ public class ModTreeFeatures {
                         new LeafPileDecorator(ModBlocks.CHINESE_PARASOL_LEAF_1.get().defaultBlockState(), 6, 2, 0.05F))).ignoreVines().build());
         register(context, YELLOW_CHINESE_PARASOL_WITH_FALLEN_LOG, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LOG.get()),
-                new ChineseParasolTrunkPlacer(13, 4, 1, 2, 3),
+                new ChineseParasolTrunkPlacer(15, 4, 1, 2, 3),
                 BlockStateProvider.simple(ModBlocks.YELLOW_CHINESE_PARASOL_LEAVES.get()),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1), 3),
                 new TwoLayersFeatureSize(1, 0, 1))
@@ -802,7 +802,7 @@ public class ModTreeFeatures {
                         new LeafPileDecorator(ModBlocks.CHINESE_PARASOL_LEAF_1.get().defaultBlockState(), 6, 2, 0.05F))).ignoreVines().build());
         register(context, GREEN_CHINESE_PARASOL, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LOG.get()),
-                new ChineseParasolTrunkPlacer(13, 4, 1, 2, 3),
+                new ChineseParasolTrunkPlacer(15, 4, 1, 2, 3),
                 BlockStateProvider.simple(ModBlocks.GREEN_CHINESE_PARASOL_LEAVES.get()),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1), 3),
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());

@@ -17,9 +17,9 @@ public class ApricotBlock extends PeachBlock {
     public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
         super.randomTick(state, level, pos, random);
 
-        int age = state.getValue(AGE);
+        int age = this.getAge(state);
         boolean isCorrectBiome = level.getBiome(pos).is(ModTags.Biomes.APRICOT_BEARING);
-        if (age < 1) {
+        if (age < this.getMaxAge()) {
             int growthChance = isCorrectBiome ? 5 : 1;
             boolean shouldGrow = random.nextInt(12) < growthChance;
             if (CommonHooks.canCropGrow(level, pos, state, shouldGrow)) {

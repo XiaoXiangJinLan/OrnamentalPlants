@@ -113,22 +113,30 @@ public class PeachBlock extends Block implements BonemealableBlock {
         return AGE;
     }
 
+    public int getMaxAge() {
+        return 1;
+    }
+
     public int getAge(BlockState state) {
         return state.getValue(this.getAgeProperty());
     }
 
+    public final boolean isMaxAge(BlockState state) {
+        return this.getAge(state) >= this.getMaxAge();
+    }
+
     @Override
     protected boolean isRandomlyTicking(@NotNull BlockState state) {
-        return state.getValue(AGE) < 1;
+        return !this.isMaxAge(state);
     }
 
     @Override
     public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
         super.randomTick(state, level, pos, random);
 
-        int age = state.getValue(AGE);
+        int age = this.getAge(state);
         boolean isCorrectBiome = level.getBiome(pos).is(ModTags.Biomes.PEACH_BEARING);
-        if (age < 1) {
+        if (age < this.getMaxAge()) {
             int growthChance = isCorrectBiome ? 5 : 1;
             boolean shouldGrow = random.nextInt(20) < growthChance;
             if (CommonHooks.canCropGrow(level, pos, state, shouldGrow)) {
@@ -140,7 +148,7 @@ public class PeachBlock extends Block implements BonemealableBlock {
 
     @Override
     public boolean isValidBonemealTarget(@NotNull LevelReader level, @NotNull BlockPos pos, BlockState state) {
-        return state.getValue(AGE) < 1;
+        return !this.isMaxAge(state);
     }
 
     @Override
@@ -150,8 +158,8 @@ public class PeachBlock extends Block implements BonemealableBlock {
 
     @Override
     public void performBonemeal(@NotNull ServerLevel level, @NotNull RandomSource random, @NotNull BlockPos pos, BlockState state) {
-        int currentAge = state.getValue(AGE);
-        if (currentAge < 1) {
+        int currentAge = this.getAge(state);
+        if (currentAge < this.getMaxAge()) {
             level.setBlock(pos, state.setValue(AGE, currentAge + 1), 3);
         }
     }
