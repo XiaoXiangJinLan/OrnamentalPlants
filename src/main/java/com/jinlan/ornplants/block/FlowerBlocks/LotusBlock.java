@@ -22,7 +22,6 @@ import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.neoforge.common.CommonHooks;
-import org.jetbrains.annotations.NotNull;
 
 public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlock, BonemealableBlock {
     private static final VoxelShape LOWER_SHAPE = Block.box(2.0D, 0.0D, 2.0D, 14.0D, 16.0D, 14.0D);
@@ -48,9 +47,25 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
     }
 
     @Override
-    protected void createBlockStateDefinition(StateDefinition.@NotNull Builder<Block, BlockState> builder) {
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
         builder.add(ON_FARMLAND, WATERLOGGED, AGE);
+    }
+
+    protected IntegerProperty getAgeProperty() {
+        return AGE;
+    }
+
+    public int getMaxAge() {
+        return 3;
+    }
+
+    public int getAge(BlockState state) {
+        return state.getValue(this.getAgeProperty());
+    }
+
+    public final boolean isMaxAge(BlockState state) {
+        return this.getAge(state) >= this.getMaxAge();
     }
 
     @Override
@@ -73,13 +88,13 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
     }
 
     @Override
-    public VoxelShape getShape(BlockState state, @NotNull BlockGetter level, @NotNull BlockPos pos, @NotNull CollisionContext context) {
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         VoxelShape shape = state.getValue(HALF) == DoubleBlockHalf.LOWER ? LOWER_SHAPE : UPPER_SHAPE;
         return shape.move(state.getOffset(pos));
     }
 
     @Override
-    public boolean canSurvive(BlockState state, @NotNull LevelReader level, @NotNull BlockPos pos) {
+    public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         if (state.getValue(HALF) == DoubleBlockHalf.LOWER) {
             BlockState existingState = level.getBlockState(pos);
             return (existingState.getBlock() == this || existingState.getFluidState().is(Fluids.WATER))
@@ -95,7 +110,7 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
     }
 
     @Override
-    public void setPlacedBy(Level level, BlockPos pos, BlockState state, @NotNull LivingEntity placer, @NotNull ItemStack stack) {
+    public void setPlacedBy(Level level, BlockPos pos, BlockState state, LivingEntity placer, ItemStack stack) {
         // 放置上半部分（强制不含水）
         BlockPos abovePos = pos.above();
         BlockState aboveState = this.defaultBlockState()
@@ -107,10 +122,10 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
     }
 
     @Override
-    public void randomTick(@NotNull BlockState state, ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
+    public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         if (!level.isAreaLoaded(pos, 1)) return;
-        int age = state.getValue(AGE);
-        if (age < 3) {
+        int age = this.getAge(state);
+        if (age < this.getMaxAge()) {
             float growthSpeed = getGrowthSpeed(state, level, pos);
             if (CommonHooks.canCropGrow(level, pos, state, random.nextInt((int)(25.0F / growthSpeed) + 1) == 0)) {
                 int newAge = age + 1;
@@ -160,26 +175,25 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
 
     // 确保方块被随机刻更新
     @Override
-    public boolean isRandomlyTicking(BlockState state) {
-        return state.getValue(AGE) < 3; // 只有未完全成熟时才会随机刻
+    protected boolean isRandomlyTicking(BlockState state) {
+        return !this.isMaxAge(state);
     }
 
     @Override
-    public boolean isValidBonemealTarget(@NotNull LevelReader level, @NotNull BlockPos pos, BlockState state) {
-        return state.getValue(AGE) < 3;
+    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state) {
+        return !this.isMaxAge(state);
     }
 
     @Override
-    public boolean isBonemealSuccess(@NotNull Level level, @NotNull RandomSource random, @NotNull BlockPos pos, @NotNull BlockState state) {
-        return true; // 骨粉总是成功
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
     }
 
     @Override
-    public void performBonemeal(@NotNull ServerLevel level, @NotNull RandomSource random, @NotNull BlockPos pos, BlockState state) {
-        int currentAge = state.getValue(AGE);
-        if (currentAge < 3) {
-            // 骨粉增加1-2个阶段
-            int growth = random.nextInt(2) + 1; // 1或2
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        int currentAge = this.getAge(state);
+        if (currentAge < this.getMaxAge()) {
+            int growth = random.nextInt(2) + 1;
             int newAge = Math.min(currentAge + growth, 3);
 
             growPlant(level, pos, state, newAge);
@@ -216,7 +230,7 @@ public class LotusBlock extends DoublePlantBlock implements SimpleWaterloggedBlo
     }
 
     @Override
-    public @NotNull FluidState getFluidState(BlockState state) {
+    public FluidState getFluidState(BlockState state) {
         return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
     }
 

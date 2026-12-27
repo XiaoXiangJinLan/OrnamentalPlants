@@ -9,11 +9,13 @@ import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 
-public class GoldenCrabappleLeavesBlock extends UntintedParticleLeavesBlock {
+public class GoldenCrabappleLeavesBlock extends UntintedParticleLeavesBlock implements BonemealableBlock {
     public GoldenCrabappleLeavesBlock(float leafParticleChance, ParticleOptions leafParticle, Properties properties) {
         super(leafParticleChance, leafParticle, properties);
     }
@@ -44,7 +46,21 @@ public class GoldenCrabappleLeavesBlock extends UntintedParticleLeavesBlock {
     }
 
     @Override
-    protected void spawnFallingLeavesParticle(Level level, BlockPos pos, RandomSource random) {
+    public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        return level.isEmptyBlock(belowPos);
+    }
 
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        if (level.isEmptyBlock(belowPos)) {
+            level.setBlock(belowPos, ModBlocks.GOLDEN_CRABAPPLE.get().defaultBlockState(), 2);
+        }
     }
 }

@@ -27,9 +27,9 @@ public class MeiBlock extends PeachBlock {
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         super.randomTick(state, level, pos, random);
 
-        int age = state.getValue(AGE);
+        int age = this.getAge(state);
         boolean isCorrectBiome = level.getBiome(pos).is(ModTags.Biomes.MEI_BEARING);
-        if (age < 1) {
+        if (age < this.getMaxAge()) {
             int growthChance = isCorrectBiome ? 3 : 1;
             boolean shouldGrow = random.nextInt(5) < growthChance;
             if (CommonHooks.canCropGrow(level, pos, state, shouldGrow)) {
@@ -37,6 +37,11 @@ public class MeiBlock extends PeachBlock {
                 CommonHooks.fireCropGrowPost(level, pos, state);
             }
         }
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
     }
 
     @Override

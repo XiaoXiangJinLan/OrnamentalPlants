@@ -50,8 +50,8 @@ public class CrabappleBlock extends PeachBlock {
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         super.randomTick(state, level, pos, random);
 
-        int age = state.getValue(AGE);
-        if (age < 1) {
+        int age = this.getAge(state);
+        if (age < this.getMaxAge()) {
             int chance = level.getBiome(pos).is(ModTags.Biomes.CRABAPPLE_BEARING) ? 20 : 40;
             boolean shouldGrow = random.nextInt(chance) == 0;
             if (CommonHooks.canCropGrow(level, pos, state, shouldGrow)) {
@@ -59,6 +59,11 @@ public class CrabappleBlock extends PeachBlock {
                 CommonHooks.fireCropGrowPost(level, pos, state);
             }
         }
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
     }
 
     @Override

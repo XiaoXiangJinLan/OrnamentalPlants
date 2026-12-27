@@ -424,7 +424,7 @@ public class ModTreeFeatures {
     private static TreeConfiguration.TreeConfigurationBuilder createChineseParasol(Block leaves) {
         return new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.CHINESE_PARASOL_LOG.get()),
-                new ChineseParasolTrunkPlacer(13, 4, 1, 2, 3),
+                new ChineseParasolTrunkPlacer(15, 4, 1, 2, 3),
                 BlockStateProvider.simple(leaves),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(1), 3),
                 new TwoLayersFeatureSize(1, 0, 1)
