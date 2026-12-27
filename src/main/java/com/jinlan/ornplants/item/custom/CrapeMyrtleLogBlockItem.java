@@ -19,6 +19,5 @@ public class CrapeMyrtleLogBlockItem extends BlockItem {
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         tooltipComponents.accept(Component.translatable("tooltip.ornamental_plants.crape_myrtle_log.tooltip"));
-        super.appendHoverText(stack, context, display, tooltipComponents, tooltipFlag);
     }
 }

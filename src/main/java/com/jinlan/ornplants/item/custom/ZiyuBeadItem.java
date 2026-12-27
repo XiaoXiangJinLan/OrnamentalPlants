@@ -17,6 +17,5 @@ public class ZiyuBeadItem extends Item {
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         tooltipComponents.accept(Component.translatable("tooltip.ornamental_plants.ziyu_bead.tooltip"));
-        super.appendHoverText(stack, context, display, tooltipComponents, tooltipFlag);
     }
 }

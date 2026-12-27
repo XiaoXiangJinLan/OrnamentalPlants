@@ -18,6 +18,5 @@ public class SuyuSwordItem extends ModRangeSwordItem{
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         tooltipComponents.accept(Component.translatable("tooltip.ornamental_plants.suyu_sword.tooltip"));
-        super.appendHoverText(stack, context, display, tooltipComponents, tooltipFlag);
     }
 }
