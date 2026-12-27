@@ -1,6 +1,5 @@
 package com.jinlan.moreornplants.block.LeavesBlocks;
 
-import com.jinlan.moreornplants.block.ModBlocks;
 import com.jinlan.moreornplants.init.ModParticleTypes;
 import com.jinlan.moreornplants.util.ModTags;
 import net.minecraft.core.BlockPos;
@@ -13,7 +12,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class ImmortalPeachLeavesBlock extends ModLeavesBlock {
+public class ImmortalPeachLeavesBlock extends FruitLeavesBlock {
     public ImmortalPeachLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -47,7 +46,7 @@ public class ImmortalPeachLeavesBlock extends ModLeavesBlock {
             if (level.isEmptyBlock(belowPos)) {
                 int chance = level.getBiome(pos).is(ModTags.Biomes.PEACH_BEARING) ? 20 : 100;
                 if (random.nextInt(chance) == 0) {
-                    level.setBlock(belowPos, ModBlocks.IMMORTAL_PEACH.get().defaultBlockState(), 2);
+                    level.setBlock(belowPos, this.getFruit().get().defaultBlockState(), 2);
                 }
             }
         }

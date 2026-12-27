@@ -49,6 +49,22 @@ public class WaterLotusBlock extends DoublePlantBlock implements SimpleWaterlogg
         builder.add(ON_FARMLAND, WATERLOGGED, AGE);
     }
 
+    protected IntegerProperty getAgeProperty() {
+        return AGE;
+    }
+
+    public int getMaxAge() {
+        return 3;
+    }
+
+    public int getAge(BlockState pState) {
+        return pState.getValue(this.getAgeProperty());
+    }
+
+    public final boolean isMaxAge(BlockState pState) {
+        return this.getAge(pState) >= this.getMaxAge();
+    }
+
     @Nullable
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
@@ -108,8 +124,8 @@ public class WaterLotusBlock extends DoublePlantBlock implements SimpleWaterlogg
     @Override
     public void randomTick(@NotNull BlockState state, ServerLevel pLevel, @NotNull BlockPos pPos, @NotNull RandomSource random) {
         if (pLevel.isAreaLoaded(pPos, 1)) {
-            int age = state.getValue(AGE);
-            if (age < 3) {
+            int age = this.getAge(state);
+            if (age < this.getMaxAge()) {
                 float growthSpeed = getGrowthSpeed(pLevel, pPos);
                 if (ForgeHooks.onCropsGrowPre(pLevel, pPos, state, random.nextInt((int)(25.0F / growthSpeed) + 1) == 0)) {
                     int newAge = age + 1;
@@ -161,13 +177,13 @@ public class WaterLotusBlock extends DoublePlantBlock implements SimpleWaterlogg
 
     // 确保方块被随机刻更新
     @Override
-    public boolean isRandomlyTicking(BlockState state) {
-        return state.getValue(AGE) < 3; // 只有未完全成熟时才会随机刻
+    public boolean isRandomlyTicking(BlockState pState) {
+        return !this.isMaxAge(pState);
     }
 
     @Override
     public boolean isValidBonemealTarget(@NotNull LevelReader level, @NotNull BlockPos pos, BlockState state, boolean isClient) {
-        return state.getValue(AGE) < 3;
+        return !this.isMaxAge(state);
     }
 
     @Override
@@ -177,8 +193,8 @@ public class WaterLotusBlock extends DoublePlantBlock implements SimpleWaterlogg
 
     @Override
     public void performBonemeal(@NotNull ServerLevel level, @NotNull RandomSource random, @NotNull BlockPos pos, BlockState state) {
-        int currentAge = state.getValue(AGE);
-        if (currentAge < 3) {
+        int currentAge = this.getAge(state);
+        if (currentAge < this.getMaxAge()) {
             // 骨粉增加1-2个阶段
             int growth = random.nextInt(2) + 1; // 1或2
             int newAge = Math.min(currentAge + growth, 3);

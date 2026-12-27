@@ -9,11 +9,14 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class CloudApricotLeavesBlock extends ModLeavesBlock {
+import java.util.function.Supplier;
+
+public class CloudApricotLeavesBlock extends FruitLeavesBlock {
     public CloudApricotLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -36,6 +39,11 @@ public class CloudApricotLeavesBlock extends ModLeavesBlock {
     }
 
     @Override
+    protected Supplier<? extends Block> getFruit() {
+        return ModBlocks.CLOUD_APRICOT;
+    }
+
+    @Override
     public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
         super.randomTick(state, level, pos, random);
         if (!level.getBlockState(pos).is(this)) return;
@@ -47,7 +55,7 @@ public class CloudApricotLeavesBlock extends ModLeavesBlock {
             if (level.isEmptyBlock(belowPos)) {
                 int chance = level.getBiome(pos).is(ModTags.Biomes.APRICOT_BEARING) ? 12 : 60;
                 if (random.nextInt(chance) == 0) {
-                    level.setBlock(belowPos, ModBlocks.CLOUD_APRICOT.get().defaultBlockState(), 2);
+                    level.setBlock(belowPos, this.getFruit().get().defaultBlockState(), 2);
                 }
             }
         }

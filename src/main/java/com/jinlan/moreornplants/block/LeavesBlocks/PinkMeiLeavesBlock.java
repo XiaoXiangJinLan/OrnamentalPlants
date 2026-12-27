@@ -9,11 +9,14 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class PinkMeiLeavesBlock extends ModLeavesBlock {
+import java.util.function.Supplier;
+
+public class PinkMeiLeavesBlock extends FruitLeavesBlock {
     public PinkMeiLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -36,6 +39,11 @@ public class PinkMeiLeavesBlock extends ModLeavesBlock {
     }
 
     @Override
+    protected Supplier<? extends Block> getFruit() {
+        return ModBlocks.MEI;
+    }
+
+    @Override
     public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
         super.randomTick(state, level, pos, random);
         if (!level.getBlockState(pos).is(this)) return;
@@ -48,7 +56,7 @@ public class PinkMeiLeavesBlock extends ModLeavesBlock {
             if (level.isEmptyBlock(belowPos)) {
                 int chance = level.getBiome(pos).is(ModTags.Biomes.MEI_BEARING) ? 5 : 10;
                 if (random.nextInt(chance) == 0) {
-                    level.setBlock(belowPos, ModBlocks.MEI.get().defaultBlockState(), 2);
+                    level.setBlock(belowPos, this.getFruit().get().defaultBlockState(), 2);
                 }
             }
         }

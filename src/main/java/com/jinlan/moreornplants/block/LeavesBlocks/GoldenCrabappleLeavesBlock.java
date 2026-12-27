@@ -7,12 +7,15 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class GoldenCrabappleLeavesBlock extends LeavesBlock {
+public class GoldenCrabappleLeavesBlock extends LeavesBlock implements BonemealableBlock {
     public GoldenCrabappleLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -39,6 +42,25 @@ public class GoldenCrabappleLeavesBlock extends LeavesBlock {
                             .setValue(CrabappleBlock.FACING, randomDirection), 2);
                 }
             }
+        }
+    }
+
+    @Override
+    public boolean isValidBonemealTarget(LevelReader pLevel, BlockPos pPos, BlockState pState, boolean pIsClient) {
+        BlockPos belowPos = pPos.below();
+        return pLevel.isEmptyBlock(belowPos);
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        if (level.isEmptyBlock(belowPos)) {
+            level.setBlock(belowPos, ModBlocks.GOLDEN_CRABAPPLE.get().defaultBlockState(), 2);
         }
     }
 }

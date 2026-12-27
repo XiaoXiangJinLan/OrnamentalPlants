@@ -10,11 +10,14 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.NotNull;
 
-public class UprightCrabappleLeavesBlock extends ModLeavesBlock {
+import java.util.function.Supplier;
+
+public class UprightCrabappleLeavesBlock extends FruitLeavesBlock {
     public UprightCrabappleLeavesBlock(Properties properties) {
         super(properties);
     }
@@ -37,6 +40,11 @@ public class UprightCrabappleLeavesBlock extends ModLeavesBlock {
     }
 
     @Override
+    protected Supplier<? extends Block> getFruit() {
+        return ModBlocks.CRABAPPLE;
+    }
+
+    @Override
     public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
         super.randomTick(state, level, pos, random);
         if (!level.getBlockState(pos).is(this)) return;
@@ -49,10 +57,20 @@ public class UprightCrabappleLeavesBlock extends ModLeavesBlock {
                 int chance = level.getBiome(pos).is(ModTags.Biomes.CRABAPPLE_BEARING) ? 10 : 20;
                 if (random.nextInt(chance) == 0) {
                     Direction randomDirection = Direction.Plane.HORIZONTAL.getRandomDirection(random);
-                    level.setBlock(belowPos, ModBlocks.CRABAPPLE.get().defaultBlockState()
+                    level.setBlock(belowPos, this.getFruit().get().defaultBlockState()
                             .setValue(CrabappleBlock.FACING, randomDirection), 2);
                 }
             }
+        }
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        BlockPos belowPos = pos.below();
+        if (level.isEmptyBlock(belowPos)) {
+            Direction randomDirection = Direction.Plane.HORIZONTAL.getRandomDirection(random);
+            level.setBlock(belowPos, this.getFruit().get().defaultBlockState()
+                    .setValue(CrabappleBlock.FACING, randomDirection), 2);
         }
     }
 }
