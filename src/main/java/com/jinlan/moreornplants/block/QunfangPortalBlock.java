@@ -122,7 +122,7 @@ public class QunfangPortalBlock extends HorizontalDirectionalBlock implements Po
         );
     }
 
-    private static Vec3 findSafePosition(ServerLevel level, BlockPos target, Entity entity) {
+    public static Vec3 findSafePosition(ServerLevel level, BlockPos target, Entity entity) {
         if (isSafe(level, target)) return Vec3.atBottomCenterOf(target);
 
         // 从内到外螺旋搜索，先在原地上下找，再扩大半径

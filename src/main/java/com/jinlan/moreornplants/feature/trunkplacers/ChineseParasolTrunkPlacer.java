@@ -21,6 +21,9 @@ import java.util.List;
 import java.util.function.BiConsumer;
 
 public class ChineseParasolTrunkPlacer extends TrunkPlacer {
+    private static final Direction[] BRANCH_DIRECTIONS = {
+            Direction.NORTH, Direction.EAST, Direction.SOUTH, Direction.WEST
+    };
     public static final MapCodec<ChineseParasolTrunkPlacer> CODEC = RecordCodecBuilder.mapCodec(instance ->
             instance.group(
                     Codec.intRange(0, 32).fieldOf("base_height").forGetter(placer -> placer.baseHeight),
@@ -31,7 +34,7 @@ public class ChineseParasolTrunkPlacer extends TrunkPlacer {
             ).apply(instance, ChineseParasolTrunkPlacer::new)
     );
 
-       private final int shortBranchLength;
+    private final int shortBranchLength;
     private final int longBranchLength;
 
     public ChineseParasolTrunkPlacer(int baseHeight, int heightRandA, int heightRandB, int shortBranchLength, int longBranchLength) {
@@ -52,108 +55,84 @@ public class ChineseParasolTrunkPlacer extends TrunkPlacer {
                                                             RandomSource random, int freeTreeHeight, BlockPos pos, TreeConfiguration config) {
         List<FoliagePlacer.FoliageAttachment> foliageAttachments = new ArrayList<>();
 
+        // 每个方向独立分配高度：4 个方向分别从 3 个候选值里取，保证至少 3 个不同高度
+        int[] lowerHeights = distributeBranchHeights(freeTreeHeight, random, true);
+        int[] upperHeights = distributeBranchHeights(freeTreeHeight, random, false);
+
         BlockPos currentPos = pos;
 
-        int offset = 6 + random.nextInt(3);
-        int lowerBranchHeight = Math.max(1, freeTreeHeight - offset);
-
-        // 放置笔直的主干
         for (int height = 0; height < freeTreeHeight; height++) {
-            // 放置主干原木（垂直方向）
             this.placeLog(level, blockSetter, random, currentPos, config, Direction.Axis.Y);
 
-            // 在下层分枝高度生成长分枝
-            if (height == lowerBranchHeight) {
-                generateLowerLongBranches(level, blockSetter, random, currentPos, config, foliageAttachments);
-            }
-
-            // 在上层分枝高度生成短分枝
-            if (height == freeTreeHeight - 3) {
-                generateUpperShortBranches(level, blockSetter, random, currentPos, config, foliageAttachments);
+            for (int i = 0; i < BRANCH_DIRECTIONS.length; i++) {
+                Direction direction = BRANCH_DIRECTIONS[i];
+                if (height == lowerHeights[i]) {
+                    createBranch(level, blockSetter, random, currentPos, direction, config,
+                            foliageAttachments, this.longBranchLength, 0.3f);
+                }
+                if (height == upperHeights[i]) {
+                    createBranch(level, blockSetter, random, currentPos, direction, config,
+                            foliageAttachments, this.shortBranchLength, 0.2f);
+                }
             }
 
             currentPos = currentPos.above();
         }
 
-        // 添加主干顶端的树叶附着点
         foliageAttachments.add(new FoliagePlacer.FoliageAttachment(currentPos.below(), 0, false));
-
         return foliageAttachments;
     }
 
-    // 生成下层长分枝（4格长度）
-    private void generateLowerLongBranches(LevelSimulatedReader level, BiConsumer<BlockPos, BlockState> blockSetter,
-                                           RandomSource random, BlockPos startPos, TreeConfiguration config,
-                                           List<FoliagePlacer.FoliageAttachment> foliageAttachments) {
-        // 四个主要方向
-        Direction[] directions = {Direction.NORTH, Direction.EAST, Direction.SOUTH, Direction.WEST};
+    private int[] distributeBranchHeights(int freeTreeHeight, RandomSource random, boolean isLower) {
+        int baseOffset = isLower ? 7 : 3;
 
-        for (Direction direction : directions) {
-            createLongBranch(level, blockSetter, random, startPos, direction, config, foliageAttachments);
+        // 3 个候选高度（与原实现同样的 offset 范围）
+        int[] pool = new int[3];
+        for (int i = 0; i < 3; i++) {
+            pool[i] = Math.max(1, freeTreeHeight - (baseOffset + i));
         }
+
+        // 打乱候选池
+        for (int i = pool.length - 1; i > 0; i--) {
+            int j = random.nextInt(i + 1);
+            int tmp = pool[i];
+            pool[i] = pool[j];
+            pool[j] = tmp;
+        }
+
+        // 前 3 个方向各拿一个不同高度，第 4 个方向随机重复
+        int[] heights = {pool[0], pool[1], pool[2], pool[random.nextInt(3)]};
+
+        // 再打乱方向顺序，避免"重复的那个永远是最后一个方向"
+        for (int i = heights.length - 1; i > 0; i--) {
+            int j = random.nextInt(i + 1);
+            int tmp = heights[i];
+            heights[i] = heights[j];
+            heights[j] = tmp;
+        }
+
+        return heights;
     }
 
-    // 生成上层短分枝（3格长度）
-    private void generateUpperShortBranches(LevelSimulatedReader level, BiConsumer<BlockPos, BlockState> blockSetter,
-                                            RandomSource random, BlockPos startPos, TreeConfiguration config,
-                                            List<FoliagePlacer.FoliageAttachment> foliageAttachments) {
-        // 四个主要方向
-        Direction[] directions = {Direction.NORTH, Direction.EAST, Direction.SOUTH, Direction.WEST};
-
-        for (Direction direction : directions) {
-            createShortBranch(level, blockSetter, random, startPos, direction, config, foliageAttachments);
-        }
-    }
-
-    // 创建长分枝（4格长度）
-    private void createLongBranch(LevelSimulatedReader level, BiConsumer<BlockPos, BlockState> blockSetter,
-                                  RandomSource random, BlockPos startPos, Direction direction,
-                                  TreeConfiguration config, List<FoliagePlacer.FoliageAttachment> foliageAttachments) {
+    private void createBranch(LevelSimulatedReader level, BiConsumer<BlockPos, BlockState> blockSetter,
+                              RandomSource random, BlockPos startPos, Direction direction,
+                              TreeConfiguration config, List<FoliagePlacer.FoliageAttachment> foliageAttachments,
+                              int branchLength, float upwardChance) {
         BlockPos currentPos = startPos;
-        Direction.Axis currentAxis = getAxisFromDirection(direction);
+        Direction.Axis horizontalAxis = getAxisFromDirection(direction);
 
-        // 长分枝延伸4格
-        for (int i = 0; i < longBranchLength; i++) {
+        for (int i = 0; i < branchLength; i++) {
             currentPos = currentPos.relative(direction);
 
-            // 长分枝稍微向上倾斜
-            if (i > 0 && random.nextFloat() < 0.3f) {
+            // 偶尔向上拐，否则保持水平
+            if (i > 0 && random.nextFloat() < upwardChance) {
                 currentPos = currentPos.above();
-                currentAxis = Direction.Axis.Y;
+                this.placeLog(level, blockSetter, random, currentPos, config, Direction.Axis.Y);
+            } else {
+                this.placeLog(level, blockSetter, random, currentPos, config, horizontalAxis);
             }
 
-            // 放置分枝原木
-            this.placeLog(level, blockSetter, random, currentPos, config, currentAxis);
-
-            // 在分枝末端添加树叶附着点
-            if (i == longBranchLength - 1) {
-                foliageAttachments.add(new FoliagePlacer.FoliageAttachment(currentPos, 0, false));
-            }
-        }
-    }
-
-    // 创建短分枝（3格长度）
-    private void createShortBranch(LevelSimulatedReader level, BiConsumer<BlockPos, BlockState> blockSetter,
-                                   RandomSource random, BlockPos startPos, Direction direction,
-                                   TreeConfiguration config, List<FoliagePlacer.FoliageAttachment> foliageAttachments) {
-        BlockPos currentPos = startPos;
-        Direction.Axis currentAxis = getAxisFromDirection(direction);
-
-        // 短分枝延伸3格
-        for (int i = 0; i < shortBranchLength; i++) {
-            currentPos = currentPos.relative(direction);
-
-            // 短分枝基本保持水平，偶尔轻微向上
-            if (i > 0 && random.nextFloat() < 0.2f) {
-                currentPos = currentPos.above();
-                currentAxis = Direction.Axis.Y;
-            }
-
-            // 放置分枝原木
-            this.placeLog(level, blockSetter, random, currentPos, config, currentAxis);
-
-            // 在分枝末端添加树叶附着点
-            if (i == shortBranchLength - 1) {
+            if (i == branchLength - 1) {
                 foliageAttachments.add(new FoliagePlacer.FoliageAttachment(currentPos, 0, false));
             }
         }

@@ -553,9 +553,9 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.CRAPE_MYRTLE_SIGN);
                         pOutput.accept(ModItems.CRAPE_MYRTLE_HANGING_SIGN);
                         pOutput.accept(ModBlocks.GOLD_SAND);
+                        pOutput.accept(ModBlocks.MUXUE_GRASS_BLOCK);
                         pOutput.accept(ModBlocks.ZIYING_BEADLIGHT);
                         pOutput.accept(ModBlocks.SUYU_BEADLIGHT);
-                        pOutput.accept(ModBlocks.MUXUE_GRASS_BLOCK);
                         pOutput.accept(ModItems.QUNFANG_SCROLL);
                         pOutput.accept(ModItems.CYMBIDIUM_XIANGNANG);
                         pOutput.accept(ModItems.OSMANTHUS_XIANGNANG);
