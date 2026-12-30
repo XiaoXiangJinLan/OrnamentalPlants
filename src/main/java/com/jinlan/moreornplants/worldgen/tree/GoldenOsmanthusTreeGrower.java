@@ -12,6 +12,10 @@ public class GoldenOsmanthusTreeGrower extends AbstractTreeGrower {
     @Nullable
     @Override
     protected ResourceKey<ConfiguredFeature<?, ?>> getConfiguredFeature(@NotNull RandomSource pRandom, boolean pHasFlowers) {
-        return pHasFlowers ? ModTreeFeatures.GOLDEN_OSMANTHUS_BEES : ModTreeFeatures.GOLDEN_OSMANTHUS;
+        if (pRandom.nextInt(10) == 0) {
+            return ModTreeFeatures.ANCIENT_GOLDEN_OSMANTHUS;
+        } else {
+            return pHasFlowers ? ModTreeFeatures.GOLDEN_OSMANTHUS_BEES : ModTreeFeatures.GOLDEN_OSMANTHUS;
+        }
     }
 }
