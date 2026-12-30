@@ -357,6 +357,7 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> MISCANTHUS = registerKey("miscanthus");
     public static final ResourceKey<PlacedFeature> GOLDEN_MISCANTHUS = registerKey("golden_miscanthus");
     public static final ResourceKey<PlacedFeature> GOLDEN_MISCANTHUS_FOREST = registerKey("golden_miscanthus_forest");
+    public static final ResourceKey<PlacedFeature> BERRY = registerKey("berry");
     public static final ResourceKey<PlacedFeature> GRASS_VALLY = registerKey("grass_vally");
     public static final ResourceKey<PlacedFeature> GRASS_PLAIN = registerKey("grass_plain");
     public static final ResourceKey<PlacedFeature> GRASS_HIGHLAND = registerKey("grass_highland");
@@ -1162,6 +1163,9 @@ public class ModPlacedFeatures {
                         InSquarePlacement.spread(), PlacementUtils.RANGE_BOTTOM_TO_MAX_TERRAIN_HEIGHT,
                         EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.solid(), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
                         RandomOffsetPlacement.vertical(ConstantInt.of(1)), BiomeFilter.biome()));
+
+        register(context, BERRY, configuredFeatures.getOrThrow(ModVegetationFeatures.BERRY),
+                List.of(RarityFilter.onAverageOnceEvery(10), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 
         register(context, GRASS_VALLY, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
                 List.of(CountPlacement.of(18), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));

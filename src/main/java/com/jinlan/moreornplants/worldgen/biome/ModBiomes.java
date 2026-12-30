@@ -783,7 +783,7 @@ public class ModBiomes {
         if (isWoods) {
             BiomeDefaultFeatures.addDefaultMushrooms(biomeBuilder);
             BiomeDefaultFeatures.addDefaultExtraVegetation(biomeBuilder);
-            BiomeDefaultFeatures.addCommonBerryBushes(biomeBuilder);
+            biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.BERRY);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.SWEETGUM_ROSE_PLACED);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.CAMPHOR_ROSE_PLACED);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.CHINESE_ROSE_WOODS_PLACED);
