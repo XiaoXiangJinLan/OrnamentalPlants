@@ -210,6 +210,7 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_FOUNTAIN_GRASS_LAND = registerKey("white_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> MISCANTHUS = registerKey("miscanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_MISCANTHUS = registerKey("golden_miscanthus");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> BERRY = registerKey("berry");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_GROVE = registerKey("grass_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_WOODS = registerKey("grass_woods");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FOREST_1 = registerKey("grass_forest_1");
@@ -1860,6 +1861,13 @@ public class ModVegetationFeatures {
                 CaveSurface.FLOOR,
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
+
+        register(context, BERRY, Feature.RANDOM_PATCH, new RandomPatchConfiguration(30, 5, 3,
+                PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SWEET_BERRY_BUSH)),
+                        BlockPredicate.allOf(
+                                BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR),
+                                BlockPredicate.matchesBlocks(Direction.DOWN.getNormal(), Blocks.GRASS_BLOCK, Blocks.DIRT, Blocks.PODZOL)))));
 
         register(context, GRASS_GROVE, Feature.RANDOM_PATCH, new RandomPatchConfiguration(40, 6, 4,
                 PlacementUtils.filtered(Feature.SIMPLE_BLOCK,
