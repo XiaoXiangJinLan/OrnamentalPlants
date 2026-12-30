@@ -24,11 +24,12 @@ import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.AvoidEntityGoal;
-import net.minecraft.world.entity.animal.AbstractGolem;
-import net.minecraft.world.entity.animal.Animal;
+import net.minecraft.world.entity.ambient.AmbientCreature;
+import net.minecraft.world.entity.animal.*;
 import net.minecraft.world.entity.animal.allay.Allay;
 import net.minecraft.world.entity.monster.*;
 import net.minecraft.world.entity.monster.warden.Warden;
+import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -205,7 +206,7 @@ public class BiomeAndDimensionEvents {
             }
         }
         if (!(entity instanceof Player || entity instanceof Villager || entity instanceof Animal ||
-                entity instanceof AbstractGolem || entity instanceof Allay)) {
+                entity instanceof AbstractGolem || entity instanceof Dolphin || entity instanceof Allay)) {
             return;
         }
         if (ModConfig.ENABLE_LONGEVITY_FOREST_EFFECTS.get() && tick % 100 == 0) {
@@ -294,13 +295,19 @@ public class BiomeAndDimensionEvents {
         var level = event.getLevel();
         var mob = event.getEntity();
         var biome = level.getBiome(mob.blockPosition());
+        var dimension = level.getLevel().dimension().equals(ModDimension.THE_QUNFANG_LEVEL);
 
-        if (ModConfig.ENABLE_BIOME_NO_ENEMY.get() && biome.is(ModTags.Biomes.NO_ENEMY)) {
-            if (mob instanceof ZiyingFox) {
+        if (dimension) {
+            if (!(mob instanceof Animal || mob instanceof WaterAnimal || mob instanceof FlyingAnimal ||
+                    mob instanceof AbstractVillager || mob instanceof AbstractGolem || mob instanceof Allay ||
+                    mob instanceof Enemy || mob instanceof AmbientCreature)) {
+                event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
                 return;
             }
-            if (mob instanceof Enemy || mob.getType().getCategory() == MobCategory.MONSTER) {
-                event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
+            if (ModConfig.ENABLE_BIOME_NO_ENEMY.get() && biome.is(ModTags.Biomes.NO_ENEMY)) {
+                if (mob instanceof Enemy) {
+                    event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
+                }
             }
         }
     }

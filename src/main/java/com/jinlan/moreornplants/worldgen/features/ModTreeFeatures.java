@@ -113,10 +113,13 @@ public class ModTreeFeatures {
     //osmanthus
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_OSMANTHUS = registerKey("golden_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_OSMANTHUS_BEES = registerKey("golden_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_GOLDEN_OSMANTHUS = registerKey("ancient_golden_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE_OSMANTHUS = registerKey("orange_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE_OSMANTHUS_BEES = registerKey("orange_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ORANGE_OSMANTHUS = registerKey("ancient_orange_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_OSMANTHUS = registerKey("white_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_OSMANTHUS_BEES = registerKey("white_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_WHITE_OSMANTHUS = registerKey("ancient_white_osmanthus");
     //ginkgo & wutong & sweetgum
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_GINKGO = registerKey("golden_ginkgo");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_GINKGO_WITH_LEAF_PILE = registerKey("golden_ginkgo_with_leaf_pile");
@@ -725,6 +728,25 @@ public class ModTreeFeatures {
                 BlockStateProvider.simple(ModBlocks.WHITE_OSMANTHUS_LEAVES.get()),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(4), 4),
                 new TwoLayersFeatureSize(1, 0, 1)).decorators(List.of(beehivedecorator)).ignoreVines().build());
+
+        register(context, ANCIENT_GOLDEN_OSMANTHUS, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.OSMANTHUS_LOG.get()),
+                new CamphorTrunkPlacer(8, 2, 1, 3, 2, 4, 0.7F, 3),
+                BlockStateProvider.simple(ModBlocks.GOLDEN_OSMANTHUS_LEAVES.get()),
+                new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
+        register(context, ANCIENT_ORANGE_OSMANTHUS, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.OSMANTHUS_LOG.get()),
+                new CamphorTrunkPlacer(8, 2, 1, 3, 2, 4, 0.7F, 3),
+                BlockStateProvider.simple(ModBlocks.ORANGE_OSMANTHUS_LEAVES.get()),
+                new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
+        register(context, ANCIENT_WHITE_OSMANTHUS, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.OSMANTHUS_LOG.get()),
+                new CamphorTrunkPlacer(8, 2, 1, 3, 2, 4, 0.7F, 3),
+                BlockStateProvider.simple(ModBlocks.WHITE_OSMANTHUS_LEAVES.get()),
+                new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build());
 
         register(context, GOLDEN_GINKGO, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.GINKGO_LOG.get()),
