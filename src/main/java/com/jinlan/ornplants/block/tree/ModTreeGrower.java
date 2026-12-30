@@ -247,23 +247,35 @@ public class ModTreeGrower {
 
     public static final TreeGrower GOLDEN_OSMANTHUS = new TreeGrower(
             "golden_osmanthus",
+            0.1F,
+            Optional.empty(),
             Optional.empty(),
             Optional.of(ModTreeFeatures.GOLDEN_OSMANTHUS),
-            Optional.of(ModTreeFeatures.GOLDEN_OSMANTHUS_BEES)
+            Optional.of(ModTreeFeatures.ANCIENT_GOLDEN_OSMANTHUS),
+            Optional.of(ModTreeFeatures.GOLDEN_OSMANTHUS_BEES),
+            Optional.empty()
     );
 
     public static final TreeGrower ORANGE_OSMANTHUS = new TreeGrower(
             "orange_osmanthus",
+            0.1F,
+            Optional.empty(),
             Optional.empty(),
             Optional.of(ModTreeFeatures.ORANGE_OSMANTHUS),
-            Optional.of(ModTreeFeatures.ORANGE_OSMANTHUS_BEES)
+            Optional.of(ModTreeFeatures.ANCIENT_ORANGE_OSMANTHUS),
+            Optional.of(ModTreeFeatures.ORANGE_OSMANTHUS_BEES),
+            Optional.empty()
     );
 
     public static final TreeGrower WHITE_OSMANTHUS = new TreeGrower(
             "white_osmanthus",
+            0.1F,
+            Optional.empty(),
             Optional.empty(),
             Optional.of(ModTreeFeatures.WHITE_OSMANTHUS),
-            Optional.of(ModTreeFeatures.WHITE_OSMANTHUS_BEES)
+            Optional.of(ModTreeFeatures.ANCIENT_WHITE_OSMANTHUS),
+            Optional.of(ModTreeFeatures.WHITE_OSMANTHUS_BEES),
+            Optional.empty()
     );
 
     public static final TreeGrower GOLDEN_GINKGO = new TreeGrower(

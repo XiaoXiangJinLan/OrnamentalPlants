@@ -82,7 +82,7 @@ public class MeiTrunkPlacer extends TrunkPlacer {
             this.placeLog(level, blockSetter, random, currentPos, config);
 
             // 在一定高度处有几率产生分叉
-            if (i > 2 && i < freeTreeHeight - 3 && random.nextInt(forkChance) == 0) {
+            if (i > 1 && i < freeTreeHeight - 4 && random.nextInt(forkChance) == 0) {
                 // 确定分叉方向 - 基于当前主干方向
                 Direction forkDirection = getForkDirection(random, currentDirection);
                 int forkLength = minForkLength + random.nextInt(maxForkLength - minForkLength + 1);

@@ -86,6 +86,10 @@ public class ModTreePlacement {
     public static final ResourceKey<PlacedFeature> ORANGE_OSMANTHUS_PLACED = registerKey("orange_osmanthus_placed");
     public static final ResourceKey<PlacedFeature> ORANGE_OSMANTHUS_FIELDS = registerKey("orange_osmanthus_fields");
     public static final ResourceKey<PlacedFeature> WHITE_OSMANTHUS_PLACED = registerKey("white_osmanthus_placed");
+    public static final ResourceKey<PlacedFeature> ANCIENT_GOLDEN_OSMANTHUS_PLACED = registerKey("ancient_golden_osmanthus_placed");
+    public static final ResourceKey<PlacedFeature> ANCIENT_ORANGE_OSMANTHUS_PLACED = registerKey("ancient_orange_osmanthus_placed");
+    public static final ResourceKey<PlacedFeature> ANCIENT_WHITE_OSMANTHUS_PLACED = registerKey("ancient_white_osmanthus_placed");
+    public static final ResourceKey<PlacedFeature> ANCIENT_WHITE_OSMANTHUS_PLAIN = registerKey("ancient_white_osmanthus_plain");
     public static final ResourceKey<PlacedFeature> GOLDEN_GINKGO_PLACED = registerKey("golden_ginkgo_placed");
     public static final ResourceKey<PlacedFeature> GOLDEN_GINKGO_FOREST = registerKey("golden_ginkgo_forest");
     public static final ResourceKey<PlacedFeature> GREEN_GINKGO_PLACED = registerKey("green_ginkgo_placed");
@@ -165,12 +169,12 @@ public class ModTreePlacement {
         register(context, ANCIENT_RED_MEI_SNOW_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_RED_MEI_WITH_SNOW),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05F, 1), ModBlocks.RED_MEI_SAPLING.get()));
         register(context, RED_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.RED_MEI_WITH_SNOW),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.RED_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.RED_MEI_SAPLING.get()));
 
         register(context, WHITE_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.WHITE_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.WHITE_MEI_SAPLING.get()));
         register(context, PINK_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.PINK_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.PINK_MEI_SAPLING.get()));
 
         register(context, DOUBLE_PINK_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DOUBLE_PINK_MEI_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1F, 1), ModBlocks.DOUBLE_PINK_MEI_SAPLING.get()));
@@ -178,9 +182,9 @@ public class ModTreePlacement {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.2F, 2), ModBlocks.DOUBLE_PINK_MEI_SAPLING.get()));
 
         register(context, GREEN_CALYX_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GREEN_CALYX_MEI_WITH_SNOW),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1f, 1), ModBlocks.GREEN_CALYX_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.GREEN_CALYX_MEI_SAPLING.get()));
         register(context, FLAVESCENS_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.FLAVESCENS_MEI_WITH_SNOW),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(3, 0.1F, 1), ModBlocks.FLAVESCENS_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1F, 1), ModBlocks.FLAVESCENS_MEI_SAPLING.get()));
 
         register(context, PINK_WEEPING_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_WEEPING_MEI),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5F, 1), ModBlocks.PINK_WEEPING_MEI_SAPLING.get()));
@@ -209,13 +213,13 @@ public class ModTreePlacement {
         register(context, SNOW_RED_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.RED_MEI_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.RED_MEI_SAPLING.get()));
         register(context, SNOW_WHITE_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.05f, 1), ModBlocks.WHITE_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.WHITE_MEI_SAPLING.get()));
         register(context, SNOW_PINK_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.PINK_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.05f, 1), ModBlocks.PINK_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.PINK_MEI_SAPLING.get()));
         register(context, SNOW_DOUBLE_PINK_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DOUBLE_PINK_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.05f, 1), ModBlocks.DOUBLE_PINK_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.DOUBLE_PINK_MEI_SAPLING.get()));
         register(context, SNOW_DOUBLE_WHITE_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DOUBLE_WHITE_MEI_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.05f, 1), ModBlocks.DOUBLE_WHITE_MEI_SAPLING.get()));
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.5f, 0), ModBlocks.DOUBLE_WHITE_MEI_SAPLING.get()));
         register(context, SNOW_GREEN_CALYX_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GREEN_CALYX_MEI_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.GREEN_CALYX_MEI_SAPLING.get()));
         register(context, SNOW_FLAVESCENS_MEI_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.FLAVESCENS_MEI_BEES),
@@ -306,8 +310,6 @@ public class ModTreePlacement {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.GREEN_CHINESE_PARASOL_SAPLING.get()));
         register(context, GREEN_GINKGO_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.GREEN_GINKGO),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2, 0.1f, 1), ModBlocks.GREEN_GINKGO_SAPLING.get()));
-        register(context, WHITE_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_OSMANTHUS_BEES),
-                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.1f, 1), ModBlocks.WHITE_OSMANTHUS_SAPLING.get()));
         register(context, DOVE_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.DOVE_TREE),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), ModBlocks.DOVE_TREE_SAPLING.get()));
 
@@ -328,6 +330,15 @@ public class ModTreePlacement {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.WHITE_APRICOT_SAPLING.get()));
         register(context, CAMPHOR_VALLEY_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CAMPHOR_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.5f, 1), ModBlocks.CAMPHOR_SAPLING.get()));
+
+        register(context, WHITE_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.WHITE_OSMANTHUS_BEES),
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(1, 0.1f, 1), ModBlocks.WHITE_OSMANTHUS_SAPLING.get()));
+        register(context, ANCIENT_GOLDEN_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_GOLDEN_OSMANTHUS),
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.WHITE_OSMANTHUS_SAPLING.get()));
+        register(context, ANCIENT_ORANGE_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_ORANGE_OSMANTHUS),
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.WHITE_OSMANTHUS_SAPLING.get()));
+        register(context, ANCIENT_WHITE_OSMANTHUS_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_WHITE_OSMANTHUS),
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.1f, 1), ModBlocks.WHITE_OSMANTHUS_SAPLING.get()));
 
         register(context, AZALEA_TREE_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.FLOWERING_AZALEA_TREE_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.2f, 1), Blocks.AZALEA));
@@ -438,6 +449,8 @@ public class ModTreePlacement {
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 5), ModBlocks.CAMPHOR_SAPLING.get()));
         register(context, CHINABERRY_PLAIN_PLACED, configuredFeatures.getOrThrow(ModTreeFeatures.CHINABERRY_WITH_FALLEN_LOG),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 4), ModBlocks.CHINABERRY_SAPLING.get()));
+        register(context, ANCIENT_WHITE_OSMANTHUS_PLAIN, configuredFeatures.getOrThrow(ModTreeFeatures.ANCIENT_WHITE_OSMANTHUS),
+                VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 3), ModBlocks.CHINABERRY_SAPLING.get()));
 
         register(context, DOVE_TREE_TIANFU, configuredFeatures.getOrThrow(ModTreeFeatures.DOVE_TREE_BEES),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(0, 0.05f, 5), ModBlocks.DOVE_TREE_SAPLING.get()));

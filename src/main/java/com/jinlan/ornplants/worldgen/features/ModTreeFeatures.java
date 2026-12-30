@@ -118,10 +118,13 @@ public class ModTreeFeatures {
     //osmanthus
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_OSMANTHUS = registerKey("golden_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_OSMANTHUS_BEES = registerKey("golden_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_GOLDEN_OSMANTHUS = registerKey("ancient_golden_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE_OSMANTHUS = registerKey("orange_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE_OSMANTHUS_BEES = registerKey("orange_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_ORANGE_OSMANTHUS = registerKey("ancient_orange_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_OSMANTHUS = registerKey("white_osmanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_OSMANTHUS_BEES = registerKey("white_osmanthus_bees");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANCIENT_WHITE_OSMANTHUS = registerKey("ancient_white_osmanthus");
     //ginkgo & wutong & sweetgum
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_GINKGO = registerKey("golden_ginkgo");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_GINKGO_WITH_LEAF_PILE = registerKey("golden_ginkgo_with_leaf_pile");
@@ -441,14 +444,24 @@ public class ModTreeFeatures {
         ).ignoreVines();
     }
 
-    private static TreeConfiguration.TreeConfigurationBuilder createCamphor(Block leaves) {
+    private static TreeConfiguration.TreeConfigurationBuilder createCamphorLike(Block log, Block leaves, CamphorTrunkPlacer trunk) {
         return new TreeConfiguration.TreeConfigurationBuilder(
-                BlockStateProvider.simple(ModBlocks.CAMPHOR_LOG.get()),
-                new CamphorTrunkPlacer(9, 4, 2, 3, 2, 4, 0.7F, 3),
+                BlockStateProvider.simple(log),
+                trunk,
                 BlockStateProvider.simple(leaves),
                 new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
                 new TwoLayersFeatureSize(1, 0, 1)
         ).ignoreVines();
+    }
+
+    private static TreeConfiguration.TreeConfigurationBuilder createOsmanthus(Block leaves) {
+        return createCamphorLike(ModBlocks.OSMANTHUS_LOG.get(), leaves,
+                new CamphorTrunkPlacer(8, 2, 1, 3, 2, 4, 0.7F, 3));
+    }
+
+    private static TreeConfiguration.TreeConfigurationBuilder createCamphor(Block leaves) {
+        return createCamphorLike(ModBlocks.CAMPHOR_LOG.get(), leaves,
+                new CamphorTrunkPlacer(9, 4, 2, 3, 2, 4, 0.7F, 3));
     }
 
     private static TreeConfiguration.TreeConfigurationBuilder createAncientCamphor(Block leaves) {
@@ -462,13 +475,8 @@ public class ModTreeFeatures {
     }
 
     private static TreeConfiguration.TreeConfigurationBuilder createChinaberry(Block leaves) {
-        return new TreeConfiguration.TreeConfigurationBuilder(
-                BlockStateProvider.simple(ModBlocks.CHINABERRY_LOG.get()),
-                new CamphorTrunkPlacer(9, 3, 1, 4, 3, 4, 0.8F, 2),
-                BlockStateProvider.simple(leaves),
-                new FancyFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
-                new TwoLayersFeatureSize(1, 0, 1)
-        ).ignoreVines();
+        return createCamphorLike(ModBlocks.CHINABERRY_LOG.get(), leaves,
+                new CamphorTrunkPlacer(9, 3, 1, 4, 3, 4, 0.8F, 2));
     }
 
     private static WeepingMeiVineDecorator wisteriaVines(Block hanging, Block plant, int maxLength, int minHeight, int maxHeight) {
@@ -643,6 +651,9 @@ public class ModTreeFeatures {
         register(context, GOLDEN_OSMANTHUS_BEES, Feature.TREE, createFancyTree(ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.GOLDEN_OSMANTHUS_LEAVES.get(), 5, 4, 2, 4).decorators(List.of(BEEHIVE_005)).build());
         register(context, ORANGE_OSMANTHUS_BEES, Feature.TREE, createFancyTree(ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.ORANGE_OSMANTHUS_LEAVES.get(), 5, 4, 2, 4).decorators(List.of(BEEHIVE_005)).build());
         register(context, WHITE_OSMANTHUS_BEES, Feature.TREE, createFancyTree(ModBlocks.OSMANTHUS_LOG.get(), ModBlocks.WHITE_OSMANTHUS_LEAVES.get(), 5, 4, 2, 4).decorators(List.of(BEEHIVE_005)).build());
+        register(context, ANCIENT_GOLDEN_OSMANTHUS, Feature.TREE, createOsmanthus(ModBlocks.GOLDEN_OSMANTHUS_LEAVES.get()).build());
+        register(context, ANCIENT_ORANGE_OSMANTHUS, Feature.TREE, createOsmanthus(ModBlocks.ORANGE_OSMANTHUS_LEAVES.get()).build());
+        register(context, ANCIENT_WHITE_OSMANTHUS, Feature.TREE, createOsmanthus(ModBlocks.WHITE_OSMANTHUS_LEAVES.get()).build());
 
         register(context, GOLDEN_GINKGO, Feature.TREE, createGinkgo(ModBlocks.GOLDEN_GINKGO_LEAVES.get()).build());
         register(context, GOLDEN_GINKGO_WITH_LEAF_PILE, Feature.TREE, createGinkgo(ModBlocks.GOLDEN_GINKGO_LEAVES.get()).decorators(

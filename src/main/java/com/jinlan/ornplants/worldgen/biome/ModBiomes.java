@@ -12,7 +12,6 @@ import net.minecraft.data.worldgen.placement.VegetationPlacements;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.attribute.AmbientSounds;
 import net.minecraft.world.attribute.BackgroundMusic;
 import net.minecraft.world.attribute.EnvironmentAttributes;
 import net.minecraft.world.entity.EntityType;
@@ -192,7 +191,6 @@ public class ModBiomes {
                 .setAttribute(EnvironmentAttributes.WATER_FOG_COLOR, waterFogColor)
                 .setAttribute(EnvironmentAttributes.SKY_COLOR, skyColor)
                 .setAttribute(EnvironmentAttributes.FOG_COLOR, fogColor)
-                .setAttribute(EnvironmentAttributes.AMBIENT_SOUNDS, AmbientSounds.LEGACY_CAVE_SETTINGS)
                 .specialEffects(new BiomeSpecialEffects.Builder().waterColor(4159204).build());
     }
 
@@ -954,6 +952,7 @@ public class ModBiomes {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModVegetationPlacement.FLOWERS_PLAIN);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.CAMPHOR_PLAIN_PLACED);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.CHINABERRY_PLAIN_PLACED);
+            biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.ANCIENT_WHITE_OSMANTHUS_PLAIN);
         } else {
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.DOVE_TREE_TIANFU);
             biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModVegetationPlacement.COTTON_ROSE_TIANFU_PLACED);
@@ -1262,6 +1261,9 @@ public class ModBiomes {
         BiomeDefaultFeatures.addDefaultExtraVegetation(biomeBuilder, false);
         BiomeDefaultFeatures.addExtraEmeralds(biomeBuilder);
         BiomeDefaultFeatures.addInfestedStone(biomeBuilder);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.ANCIENT_GOLDEN_OSMANTHUS_PLACED);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.ANCIENT_ORANGE_OSMANTHUS_PLACED);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.ANCIENT_WHITE_OSMANTHUS_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.GOLDEN_OSMANTHUS_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.ORANGE_OSMANTHUS_PLACED);
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, ModTreePlacement.WHITE_OSMANTHUS_PLACED);

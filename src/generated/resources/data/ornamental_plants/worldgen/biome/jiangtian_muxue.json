@@ -1,13 +1,5 @@
 {
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "mood": {
-        "block_search_extent": 8,
-        "offset": 2.0,
-        "sound": "minecraft:ambient.cave",
-        "tick_delay": 6000
-      }
-    },
     "minecraft:visual/fog_color": "#c0d8ff",
     "minecraft:visual/sky_color": "#a3c0ff",
     "minecraft:visual/water_fog_color": "#050533"

@@ -1,13 +1,5 @@
 {
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "mood": {
-        "block_search_extent": 8,
-        "offset": 2.0,
-        "sound": "minecraft:ambient.cave",
-        "tick_delay": 6000
-      }
-    },
     "minecraft:audio/background_music": {
       "default": {
         "max_delay": 24000,
@@ -88,6 +80,9 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
+      "ornamental_plants:ancient_golden_osmanthus_placed",
+      "ornamental_plants:ancient_orange_osmanthus_placed",
+      "ornamental_plants:ancient_white_osmanthus_placed",
       "ornamental_plants:golden_osmanthus_placed",
       "ornamental_plants:orange_osmanthus_placed",
       "ornamental_plants:white_osmanthus_placed",

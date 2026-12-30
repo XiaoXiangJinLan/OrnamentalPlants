@@ -1,13 +1,5 @@
 {
   "attributes": {
-    "minecraft:audio/ambient_sounds": {
-      "mood": {
-        "block_search_extent": 8,
-        "offset": 2.0,
-        "sound": "minecraft:ambient.cave",
-        "tick_delay": 6000
-      }
-    },
     "minecraft:visual/fog_color": "#c0d8ff",
     "minecraft:visual/sky_color": "#78a7ff",
     "minecraft:visual/water_fog_color": "#050533"
@@ -87,6 +79,7 @@
       "ornamental_plants:flowers_plain",
       "ornamental_plants:camphor_plain_placed",
       "ornamental_plants:chinaberry_plain_placed",
+      "ornamental_plants:ancient_white_osmanthus_plain",
       "ornamental_plants:tall_grass",
       "ornamental_plants:grass_plain"
     ],
