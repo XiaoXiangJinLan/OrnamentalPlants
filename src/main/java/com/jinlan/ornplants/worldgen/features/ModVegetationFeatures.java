@@ -204,16 +204,12 @@ public class ModVegetationFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_FOUNTAIN_GRASS_LAND = registerKey("white_fountain_grass_land");
     public static final ResourceKey<ConfiguredFeature<?, ?>> MISCANTHUS = registerKey("miscanthus");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_MISCANTHUS = registerKey("golden_miscanthus");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_GROVE = registerKey("grass_grove");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_WOODS = registerKey("grass_woods");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FOREST_1 = registerKey("grass_forest_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FOREST_2 = registerKey("grass_forest_2");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FERN = registerKey("grass_fern");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FERN_1 = registerKey("grass_fern_1");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_FERN_2 = registerKey("grass_fern_2");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> GRASS_0 = registerKey("grass_0");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> TALL_GRASS = registerKey("tall_grass");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> DEAD_BUSH = registerKey("dead_bush");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEACH_PETALS = registerKey("peach_petals");
     public static final ResourceKey<ConfiguredFeature<?, ?>> PEACH_PETALS_RIVER = registerKey("peach_petals_river");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LEAF_RIVER_0 = registerKey("leaf_river_0");
@@ -886,7 +882,6 @@ public class ModVegetationFeatures {
                 ConstantInt.of(1), 0.0F, 5, 0.8F,
                 UniformInt.of(4, 7), 0.3F));
 
-        register(context, GRASS_GROVE, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SHORT_GRASS)));
         register(context, GRASS_WOODS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(new WeightedStateProvider(WeightedList.<BlockState>builder()
                 .add(Blocks.SHORT_GRASS.defaultBlockState(), 7)
                 .add(Blocks.TALL_GRASS.defaultBlockState(), 1).build())));
@@ -909,9 +904,6 @@ public class ModVegetationFeatures {
                 .add(Blocks.TALL_GRASS.defaultBlockState(), 1)
                 .add(Blocks.FERN.defaultBlockState(), 2)
                 .add(Blocks.LARGE_FERN.defaultBlockState(), 1).build())));
-        register(context, GRASS_0, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.SHORT_GRASS)));
-        register(context, TALL_GRASS, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.TALL_GRASS)));
-        register(context, DEAD_BUSH, Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(Blocks.DEAD_BUSH)));
 
         register(context, COARSE_DIRT_PATCH, Feature.REPLACE_SINGLE_BLOCK, new ReplaceBlockConfiguration(List.of(
                 OreConfiguration.target(new BlockMatchTest(Blocks.GRASS_BLOCK), Blocks.COARSE_DIRT.defaultBlockState()))));

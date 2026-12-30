@@ -1,5 +1,5 @@
 {
-  "feature": "ornamental_plants:tall_grass",
+  "feature": "minecraft:tall_grass",
   "placement": [
     {
       "type": "minecraft:noise_threshold_count",

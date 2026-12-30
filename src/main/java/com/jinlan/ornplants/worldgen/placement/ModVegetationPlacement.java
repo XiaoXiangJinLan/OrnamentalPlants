@@ -217,6 +217,7 @@ public class ModVegetationPlacement {
     public static final ResourceKey<PlacedFeature> MISCANTHUS = registerKey("miscanthus");
     public static final ResourceKey<PlacedFeature> GOLDEN_MISCANTHUS = registerKey("golden_miscanthus");
     public static final ResourceKey<PlacedFeature> GOLDEN_MISCANTHUS_FOREST = registerKey("golden_miscanthus_forest");
+    public static final ResourceKey<PlacedFeature> BERRY = registerKey("berry");
     public static final ResourceKey<PlacedFeature> GRASS_VALLY = registerKey("grass_vally");
     public static final ResourceKey<PlacedFeature> GRASS_PLAIN = registerKey("grass_plain");
     public static final ResourceKey<PlacedFeature> GRASS_HIGHLAND = registerKey("grass_highland");
@@ -931,16 +932,20 @@ public class ModVegetationPlacement {
                         EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.solid(), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
                         RandomOffsetPlacement.vertical(ConstantInt.of(1)), BiomeFilter.biome()));
 
-        register(context, GRASS_VALLY, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, BERRY, configuredFeatures.getOrThrow(VegetationFeatures.BERRY_BUSH),
+                List.of(RarityFilter.onAverageOnceEvery(10), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
+                        CountPlacement.of(30), RandomOffsetPlacement.ofTriangle(5, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
+
+        register(context, GRASS_VALLY, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(CountPlacement.of(18), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_PLAIN, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, GRASS_PLAIN, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(NoiseThresholdCountPlacement.of(-0.8D, 18, 20), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_HIGHLAND, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, GRASS_HIGHLAND, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(CountPlacement.of(14), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_GROVE, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_GROVE),
+        register(context, GRASS_GROVE, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(CountPlacement.of(16), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(40), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GRASS_WOODS, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_WOODS),
@@ -952,7 +957,7 @@ public class ModVegetationPlacement {
         register(context, GRASS_FOREST_2, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_FOREST_2),
                 List.of(CountPlacement.of(15), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(30), RandomOffsetPlacement.ofTriangle(6, 4), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_FOREST_3, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, GRASS_FOREST_3, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(NoiseThresholdCountPlacement.of(-0.8D, 6, 12), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, GRASS_FERN, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_FERN),
@@ -967,19 +972,19 @@ public class ModVegetationPlacement {
         register(context, GRASS_FERN_3, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_FERN_2),
                 List.of(NoiseThresholdCountPlacement.of(-0.8D, 7, 12), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(40), RandomOffsetPlacement.ofTriangle(5, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_FURONG, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, GRASS_FURONG, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(CountPlacement.of(10), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, GRASS_DESERT, configuredFeatures.getOrThrow(ModVegetationFeatures.GRASS_0),
+        register(context, GRASS_DESERT, configuredFeatures.getOrThrow(VegetationFeatures.GRASS),
                 List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(46), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
-        register(context, TALL_GRASS, configuredFeatures.getOrThrow(ModVegetationFeatures.TALL_GRASS),
+        register(context, TALL_GRASS, configuredFeatures.getOrThrow(VegetationFeatures.TALL_GRASS),
                 List.of(NoiseThresholdCountPlacement.of(-0.8D, 2, 1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(36), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesBlocks(new BlockPos(0, 1, 0), Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_VEGETATION)))));
         register(context, DRY_GRASS, configuredFeatures.getOrThrow(VegetationFeatures.DRY_GRASS),
                 List.of(RarityFilter.onAverageOnceEvery(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(64), RandomOffsetPlacement.ofTriangle(7, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_DRY_VEGETATION)))));
-        register(context, DEAD_BUSH, configuredFeatures.getOrThrow(ModVegetationFeatures.DEAD_BUSH),
+        register(context, DEAD_BUSH, configuredFeatures.getOrThrow(VegetationFeatures.DEAD_BUSH),
                 List.of(CountPlacement.of(2), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome(),
                         CountPlacement.of(4), RandomOffsetPlacement.ofTriangle(6, 3), BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesBlocks(BlockPos.ZERO, Blocks.AIR), BlockPredicate.matchesTag(Direction.DOWN.getUnitVec3i(), BlockTags.SUPPORTS_DRY_VEGETATION)))));
 

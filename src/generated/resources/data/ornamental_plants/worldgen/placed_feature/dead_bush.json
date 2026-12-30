@@ -1,5 +1,5 @@
 {
-  "feature": "ornamental_plants:dead_bush",
+  "feature": "minecraft:dead_bush",
   "placement": [
     {
       "type": "minecraft:count",

@@ -1,5 +1,5 @@
 {
-  "feature": "ornamental_plants:grass_grove",
+  "feature": "minecraft:grass",
   "placement": [
     {
       "type": "minecraft:count",
