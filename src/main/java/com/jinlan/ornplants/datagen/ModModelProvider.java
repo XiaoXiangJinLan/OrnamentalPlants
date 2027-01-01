@@ -677,7 +677,7 @@ public class ModModelProvider extends ModelProvider {
         crabapple(g, ModBlocks.GOLDEN_CRABAPPLE.get(), "golden_crabapple_age_1");
         fruit(g, ModBlocks.CLOUD_APRICOT.get(), "peach", PEACH, "cloud_apricot_age_1");
         fruit(g, ModBlocks.IMMORTAL_PEACH.get(), "peach", PEACH, "immortal_peach_age_1");
-        fruit(g, ModBlocks.MEI.get(), "mei_fruit", MEI, "golden_mei_age_1");
+        fruit(g, ModBlocks.MEI.get(), "mei_fruit", MEI, "mei_age_1");
         fruit(g, ModBlocks.GOLDEN_MEI.get(), "mei_fruit", MEI, "golden_mei_age_1");
     }
 

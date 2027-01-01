@@ -544,13 +544,6 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(ModBlocks.TALL_VERSICOLOR_CAMELLIA), has(ModBlocks.TALL_VERSICOLOR_CAMELLIA))
                 .save(this.output, OrnPlants.MODID + ":" + "versicolor_camellia_from_tall_versicolor_camellia");
 
-        shapeless(RecipeCategory.MISC, ModBlocks.GOLD_BACKED_SCARLET_MUM, 2)
-                .requires(ModBlocks.CHRYSANTHEMUM)
-                .requires(ModBlocks.XIHU_LIUYUE)
-                .unlockedBy(getHasName(ModBlocks.CHRYSANTHEMUM), has(ModBlocks.CHRYSANTHEMUM))
-                .unlockedBy(getHasName(ModBlocks.XIHU_LIUYUE), has(ModBlocks.XIHU_LIUYUE))
-                .save(this.output);
-
         shapeless(RecipeCategory.MISC, ModBlocks.RED_PINK_CHINESE_ROSE, 2)
                 .requires(ModBlocks.CHINESE_ROSE)
                 .requires(ModBlocks.PINK_CHINESE_ROSE)
