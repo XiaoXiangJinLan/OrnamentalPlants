@@ -1,7 +1,0 @@
-{
-  "parent": "ornamental_plants:block/mei_fruit",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "mei": "ornamental_plants:block/mei_age_1"
-  }
-}

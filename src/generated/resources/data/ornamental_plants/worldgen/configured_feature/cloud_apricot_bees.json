@@ -31,10 +31,9 @@
         "block_provider": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "ornamental_plants:cloud_apricot",
+            "Name": "ornamental_plants:hanging_cloud_apricot",
             "Properties": {
               "age": "1",
-              "hanging": "true",
               "waterlogged": "false"
             }
           }

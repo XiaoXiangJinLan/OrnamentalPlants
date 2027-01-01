@@ -4,10 +4,8 @@ import com.jinlan.ornplants.block.BambooBlocks.BlackBambooSaplingBlock;
 import com.jinlan.ornplants.block.BambooBlocks.MottledBambooSaplingBlock;
 import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.block.WeepingBlocks.PeachBlock;
-import com.jinlan.ornplants.block.foodBlock.CrabapplePlateBlock;
-import com.jinlan.ornplants.block.foodBlock.PeachPlateBlock;
-import com.jinlan.ornplants.block.foodBlock.SoupBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingPeachBlock;
+import com.jinlan.ornplants.block.foodBlock.*;
 import com.jinlan.ornplants.item.ModItems;
 import net.minecraft.advancements.criterion.StatePropertiesPredicate;
 import net.minecraft.core.Holder;
@@ -30,6 +28,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 public class ModBlockLootTablesProvider extends BlockLootSubProvider {
@@ -585,53 +584,37 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         this.add(ModBlocks.POTTED_WHITE_CRAPE_MYRTLE_SAPLING.get(), createPotFlowerItemTable(ModBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get()));
 
         this.dropSelf(ModBlocks.WEEPING_CRABAPPLE.get());
-        List<Block> fruits = List.of(
-                ModBlocks.CRABAPPLE.get(),
-                ModBlocks.CLOUD_APRICOT.get(),
-                ModBlocks.IMMORTAL_PEACH.get(),
-                ModBlocks.MEI.get()
+        Map<Block, Item> hangingFruits = Map.of(
+                ModBlocks.HANGING_CRABAPPLE.get(), ModItems.CRABAPPLE.get(),
+                ModBlocks.HANGING_CLOUD_APRICOT.get(), ModItems.CLOUD_APRICOT.get(),
+                ModBlocks.HANGING_IMMORTAL_PEACH.get(), ModItems.IMMORTAL_PEACH.get(),
+                ModBlocks.HANGING_MEI.get(), ModItems.MEI.get()
         );
-        for (Block fruit : fruits) {
-            this.add(fruit, block -> createFruitDrops(fruit));
-        }
-        this.add(ModBlocks.GOLDEN_MEI.get(), block -> LootTable.lootTable()
+        hangingFruits.forEach((block, item) -> this.add(block, b -> createHangingFruitDrops(b, item)));
+        this.add(ModBlocks.HANGING_GOLDEN_MEI.get(), block -> LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(ModItems.GOLDEN_MEI.get()))
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, true)
-                                        .hasProperty(PeachBlock.AGE, 1))))
+                                        .hasProperty(HangingPeachBlock.AGE, 1))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(Items.GOLD_NUGGET))
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 4)))
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, true)
-                                        .hasProperty(PeachBlock.AGE, 1))))
-                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                        .add(LootItem.lootTableItem(ModItems.GOLDEN_MEI.get()))
-                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
-                                .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, false)))));
-        this.add(ModBlocks.GOLDEN_CRABAPPLE.get(), block -> LootTable.lootTable()
+                                        .hasProperty(HangingPeachBlock.AGE, 1)))));
+        this.add(ModBlocks.HANGING_GOLDEN_CRABAPPLE.get(), block -> LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(ModItems.GOLDEN_CRABAPPLE.get()))
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, true)
-                                        .hasProperty(PeachBlock.AGE, 1))))
+                                        .hasProperty(HangingPeachBlock.AGE, 1))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(Items.GOLD_NUGGET))
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 3)))
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, true)
-                                        .hasProperty(PeachBlock.AGE, 1))))
-                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                        .add(LootItem.lootTableItem(ModItems.GOLDEN_CRABAPPLE.get()))
-                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
-                                .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, false)))));
+                                        .hasProperty(HangingPeachBlock.AGE, 1)))));
 
         this.dropSelf(ModBlocks.CHRYSANTHEMUM.get());
         this.add(ModBlocks.POTTED_CHRYSANTHEMUM.get(), createPotFlowerItemTable(ModBlocks.CHRYSANTHEMUM.get()));
@@ -1044,6 +1027,12 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         for (Block soup : soups) {
             this.add(soup, block -> createSoupDrops(soup));
         }
+        this.add(ModBlocks.CRABAPPLE.get(), block -> createCrabappleDrops(ModBlocks.CRABAPPLE.get(), ModItems.CRABAPPLE.get()));
+        this.add(ModBlocks.GOLDEN_CRABAPPLE.get(), block -> createCrabappleDrops(ModBlocks.GOLDEN_CRABAPPLE.get(), ModItems.GOLDEN_CRABAPPLE.get()));
+        this.add(ModBlocks.CLOUD_APRICOT.get(), block -> createFruitDrops(ModBlocks.CLOUD_APRICOT.get(), ModItems.CLOUD_APRICOT.get()));
+        this.add(ModBlocks.IMMORTAL_PEACH.get(), block -> createFruitDrops(ModBlocks.IMMORTAL_PEACH.get(), ModItems.IMMORTAL_PEACH.get()));
+        this.add(ModBlocks.MEI.get(), block -> createFruitDrops(ModBlocks.MEI.get(), ModItems.MEI.get()));
+        this.add(ModBlocks.GOLDEN_MEI.get(), block -> createFruitDrops(ModBlocks.GOLDEN_MEI.get(), ModItems.GOLDEN_MEI.get()));
         this.add(ModBlocks.CRABAPPLE_PLATE.get(), block -> createCrabapplePlateDrops(ModBlocks.CRABAPPLE_PLATE.get(), ModItems.CRABAPPLE.get()));
         this.add(ModBlocks.GOLDEN_CRABAPPLE_PLATE.get(), block -> createCrabapplePlateDrops(ModBlocks.GOLDEN_CRABAPPLE_PLATE.get(), ModItems.GOLDEN_CRABAPPLE.get()));
         this.add(ModBlocks.CLOUD_APRICOT_PLATE.get(), block -> createFruitPlateDrops(ModBlocks.CLOUD_APRICOT_PLATE.get(), ModItems.CLOUD_APRICOT.get()));
@@ -1087,19 +1076,13 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
                                         .hasProperty(LotusBlock.AGE, 3))));
     }
 
-    private LootTable.Builder createFruitDrops(Block fruitBlock) {
+    private LootTable.Builder createHangingFruitDrops(Block fruitBlock, Item fruitItem) {
         return LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                        .add(LootItem.lootTableItem(fruitBlock.asItem()))
+                        .add(LootItem.lootTableItem(fruitItem))
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitBlock)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, true)
-                                        .hasProperty(PeachBlock.AGE, 1))))
-                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                        .add(LootItem.lootTableItem(fruitBlock.asItem()))
-                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitBlock)
-                                .setProperties(StatePropertiesPredicate.Builder.properties()
-                                        .hasProperty(PeachBlock.HANGING, false))));
+                                        .hasProperty(HangingPeachBlock.AGE, 1))));
     }
 
     private LootTable.Builder createSoupDrops(Block soupBlock) {
@@ -1119,6 +1102,52 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(soupBlock)
                                 .setProperties(StatePropertiesPredicate.Builder.properties()
                                         .hasProperty(SoupBlock.BITES, 2))));
+    }
+
+    private LootTable.Builder createFruitDrops(Block fruitPlateBlock, Item fruitItem) {
+        return LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitPlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(PeachBlock.COUNTS, 4))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem)
+                                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(3))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitPlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(PeachBlock.COUNTS, 3))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem)
+                                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitPlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(PeachBlock.COUNTS, 2))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(fruitPlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(PeachBlock.COUNTS, 1))));
+    }
+
+    private LootTable.Builder createCrabappleDrops(Block crabapplePlateBlock, Item fruitItem) {
+        return LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(crabapplePlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(CrabappleBlock.COUNTS, 3))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem)
+                                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2))))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(crabapplePlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(CrabappleBlock.COUNTS, 2))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(fruitItem))
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(crabapplePlateBlock)
+                                .setProperties(StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(CrabappleBlock.COUNTS, 1))));
     }
 
     private LootTable.Builder createFruitPlateDrops(Block fruitPlateBlock, Item fruitItem) {

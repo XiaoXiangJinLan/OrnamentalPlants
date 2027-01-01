@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "ornamental_plants:block/hanging_golden_mei_age_0"
+    },
+    "age=1": {
+      "model": "ornamental_plants:block/hanging_golden_mei_age_1"
+    }
+  }
+}

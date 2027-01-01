@@ -8,8 +8,7 @@
           "block": "ornamental_plants:golden_mei",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "age": "1",
-            "hanging": "true"
+            "counts": "4"
           }
         }
       ],
@@ -28,26 +27,21 @@
           "block": "ornamental_plants:golden_mei",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "age": "1",
-            "hanging": "true"
+            "counts": "3"
           }
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_nugget"
-        }
-      ],
-      "functions": [
-        {
-          "add": false,
-          "count": {
-            "type": "minecraft:uniform",
-            "max": 4.0,
-            "min": 3.0
-          },
-          "function": "minecraft:set_count"
+          "functions": [
+            {
+              "add": false,
+              "count": 3.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "ornamental_plants:golden_mei"
         }
       ],
       "rolls": 1.0
@@ -59,7 +53,33 @@
           "block": "ornamental_plants:golden_mei",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "hanging": "false"
+            "counts": "2"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "ornamental_plants:golden_mei"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:golden_mei",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "counts": "1"
           }
         }
       ],

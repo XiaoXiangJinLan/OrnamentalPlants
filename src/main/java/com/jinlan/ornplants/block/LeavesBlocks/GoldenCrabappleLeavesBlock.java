@@ -1,7 +1,7 @@
 package com.jinlan.ornplants.block.LeavesBlocks;
 
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.block.WeepingBlocks.CrabappleBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingCrabappleBlock;
 import com.jinlan.ornplants.util.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -38,8 +38,8 @@ public class GoldenCrabappleLeavesBlock extends UntintedParticleLeavesBlock impl
                 int chance = level.getBiome(pos).is(ModTags.Biomes.CRABAPPLE_BEARING) ? 5 : 10;
                 if (random.nextInt(chance) == 0) {
                     Direction randomDirection = Direction.Plane.HORIZONTAL.getRandomDirection(random);
-                    level.setBlock(belowPos, ModBlocks.GOLDEN_CRABAPPLE.get().defaultBlockState()
-                            .setValue(CrabappleBlock.FACING, randomDirection),2);
+                    level.setBlock(belowPos, ModBlocks.HANGING_GOLDEN_CRABAPPLE.get().defaultBlockState()
+                            .setValue(HangingCrabappleBlock.FACING, randomDirection),2);
                 }
             }
         }
@@ -60,7 +60,7 @@ public class GoldenCrabappleLeavesBlock extends UntintedParticleLeavesBlock impl
     public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
         BlockPos belowPos = pos.below();
         if (level.isEmptyBlock(belowPos)) {
-            level.setBlock(belowPos, ModBlocks.GOLDEN_CRABAPPLE.get().defaultBlockState(), 2);
+            level.setBlock(belowPos, ModBlocks.HANGING_GOLDEN_CRABAPPLE.get().defaultBlockState(), 2);
         }
     }
 }

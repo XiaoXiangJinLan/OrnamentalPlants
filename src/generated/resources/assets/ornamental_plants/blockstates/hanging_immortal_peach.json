@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "ornamental_plants:block/hanging_immortal_peach_age_0"
+    },
+    "age=1": {
+      "model": "ornamental_plants:block/hanging_immortal_peach_age_1"
+    }
+  }
+}

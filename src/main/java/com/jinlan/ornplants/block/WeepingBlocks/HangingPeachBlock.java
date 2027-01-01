@@ -21,26 +21,22 @@ import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
-import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.neoforge.common.CommonHooks;
 
 import javax.annotation.Nullable;
 
-public class PeachBlock extends Block implements BonemealableBlock {
+public class HangingPeachBlock extends Block implements BonemealableBlock {
     public static final IntegerProperty AGE = BlockStateProperties.AGE_1;
-    public static final BooleanProperty HANGING = BlockStateProperties.HANGING;
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
-    protected static final VoxelShape STANDING_SHAPE = Shapes.or(Block.box(5.5, 0.0, 5.5, 10.5, 5.0, 10.5));
     private static final VoxelShape[] SHAPE_BY_AGE = new VoxelShape[]{
             Block.box(5.0, 10.0, 5.0, 11.0, 16.0, 11.0),
             Block.box(3.0, 6.0, 4.0, 13.0, 16.0, 13.0)
     };
-    public PeachBlock(Properties properties) {
+    public HangingPeachBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any()
                 .setValue(AGE, 0)
-                .setValue(HANGING, true)
                 .setValue(WATERLOGGED, false));
     }
 
@@ -48,43 +44,30 @@ public class PeachBlock extends Block implements BonemealableBlock {
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         FluidState fluidstate = context.getLevel().getFluidState(context.getClickedPos());
-
-        for (Direction direction : context.getNearestLookingDirections()) {
-            if (direction.getAxis() == Direction.Axis.Y) {
-                BlockState blockstate = this.defaultBlockState().setValue(HANGING, direction == Direction.UP);
-                if (blockstate.canSurvive(context.getLevel(), context.getClickedPos())) {
-                    return blockstate.setValue(WATERLOGGED, fluidstate.getType() == Fluids.WATER);
-                }
-            }
+        BlockState blockstate = this.defaultBlockState();
+        if (blockstate.canSurvive(context.getLevel(), context.getClickedPos())) {
+            return blockstate.setValue(WATERLOGGED, fluidstate.getType() == Fluids.WATER);
         }
-
         return null;
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
-        builder.add(AGE, HANGING, WATERLOGGED);
+        builder.add(AGE, WATERLOGGED);
     }
 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         Vec3 vec3 = state.getOffset(pos);
-        return state.getValue(HANGING) ? SHAPE_BY_AGE[this.getAge(state)].move(vec3.x, vec3.y, vec3.z) : STANDING_SHAPE.move(vec3.x, vec3.y, vec3.z);
+        return SHAPE_BY_AGE[this.getAge(state)].move(vec3.x, vec3.y, vec3.z);
     }
 
     @Override
     public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
-        BlockPos belowPos = pos.below();
         BlockPos abovePos = pos.above();
-        BlockState belowState = level.getBlockState(belowPos);
         BlockState aboveState = level.getBlockState(abovePos);
-
-        return belowState.isFaceSturdy(level, belowPos, Direction.UP) || aboveState.is(BlockTags.LEAVES);
-    }
-
-    protected static Direction getConnectedDirection(BlockState state) {
-        return state.getValue(HANGING) ? Direction.DOWN : Direction.UP;
+        return aboveState.is(BlockTags.LEAVES);
     }
 
     @Override
@@ -99,10 +82,10 @@ public class PeachBlock extends Block implements BonemealableBlock {
             RandomSource random) {
 
         if (state.getValue(WATERLOGGED)) {
-            ticks.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level)); // 改用 ticks
+            ticks.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
         }
 
-        return getConnectedDirection(state).getOpposite() == direction && !state.canSurvive(level, pos)
+        return direction == Direction.UP && !state.canSurvive(level, pos)
                 ? Blocks.AIR.defaultBlockState()
                 : super.updateShape(state, level, ticks, pos, direction, neighbourPos, neighbourState, random);
     }

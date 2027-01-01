@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "block": "ornamental_plants:hanging_immortal_peach",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "age": "1"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ornamental_plants:immortal_peach"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "ornamental_plants:blocks/hanging_immortal_peach"
+}

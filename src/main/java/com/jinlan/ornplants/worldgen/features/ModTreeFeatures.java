@@ -2,7 +2,7 @@ package com.jinlan.ornplants.worldgen.features;
 
 import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.block.WeepingBlocks.PeachBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingPeachBlock;
 import com.jinlan.ornplants.block.WeepingBlocks.WisteriaBlock;
 import com.jinlan.ornplants.feature.blockstateproviders.VersicolorMeiLeavesProvider;
 import com.jinlan.ornplants.feature.foliageplacers.*;
@@ -607,18 +607,18 @@ public class ModTreeFeatures {
         register(context, PINK_APRICOT, Feature.TREE, createApricot(ModBlocks.PINK_APRICOT_LEAVES.get(), 4).build());
         register(context, WHITE_APRICOT, Feature.TREE, createApricot(ModBlocks.WHITE_APRICOT_LEAVES.get(), 3).build());
         register(context, CLOUD_APRICOT, Feature.TREE, createApricot(ModBlocks.CLOUD_APRICOT_LEAVES.get(), 3).decorators(
-                List.of(fallenFruit(ModBlocks.CLOUD_APRICOT.get().defaultBlockState().setValue(PeachBlock.AGE, 1), 0.18F))).build());
+                List.of(fallenFruit(ModBlocks.HANGING_CLOUD_APRICOT.get().defaultBlockState().setValue(HangingPeachBlock.AGE, 1), 0.18F))).build());
 
         register(context, PINK_APRICOT_BEES, Feature.TREE, createApricot(ModBlocks.PINK_APRICOT_LEAVES.get(), 4).decorators(List.of(BEEHIVE_005)).build());
         register(context, WHITE_APRICOT_BEES, Feature.TREE, createApricot(ModBlocks.WHITE_APRICOT_LEAVES.get(), 3).decorators(List.of(BEEHIVE_005)).build());
         register(context, CLOUD_APRICOT_BEES, Feature.TREE, createApricot(ModBlocks.CLOUD_APRICOT_LEAVES.get(), 3).decorators(
-                List.of(BEEHIVE_005, fallenFruit(ModBlocks.CLOUD_APRICOT.get().defaultBlockState().setValue(PeachBlock.AGE, 1), 0.18F))).build());
+                List.of(BEEHIVE_005, fallenFruit(ModBlocks.HANGING_CLOUD_APRICOT.get().defaultBlockState().setValue(HangingPeachBlock.AGE, 1), 0.18F))).build());
 
         register(context, ORNAMENTAL_PEACH, Feature.TREE, createPeach(ModBlocks.ORNAMENTAL_PEACH_LEAVES.get()).build());
         register(context, WILD_PEACH, Feature.TREE, createWildPeach(ModBlocks.WILD_PEACH_LEAVES.get()).build());
         register(context, WHITE_PEACH, Feature.TREE, createPeach(ModBlocks.WHITE_PEACH_LEAVES.get()).build());
         register(context, IMMORTAL_PEACH, Feature.TREE, createWildPeach(ModBlocks.IMMORTAL_PEACH_LEAVES.get()).decorators(
-                List.of(fallenFruit(ModBlocks.IMMORTAL_PEACH.get().defaultBlockState().setValue(PeachBlock.AGE, 1), 0.12F))).build());
+                List.of(fallenFruit(ModBlocks.HANGING_IMMORTAL_PEACH.get().defaultBlockState().setValue(HangingPeachBlock.AGE, 1), 0.12F))).build());
         register(context, ANCIENT_WILD_PEACH, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ModBlocks.PEACH_LOG.get()),
                 new AncientCamphorTrunkPlacer(16, 2, 2, 5, 4, 4, 0.8F, 5),
@@ -629,7 +629,7 @@ public class ModTreeFeatures {
         register(context, WILD_PEACH_BEES, Feature.TREE, createWildPeach(ModBlocks.WILD_PEACH_LEAVES.get()).decorators(List.of(BEEHIVE_005)).build());
         register(context, WHITE_PEACH_BEES, Feature.TREE, createPeach(ModBlocks.WHITE_PEACH_LEAVES.get()).decorators(List.of(BEEHIVE_005)).build());
         register(context, IMMORTAL_PEACH_BEES, Feature.TREE, createWildPeach(ModBlocks.IMMORTAL_PEACH_LEAVES.get()).decorators(
-                List.of(BEEHIVE_005, fallenFruit(ModBlocks.IMMORTAL_PEACH.get().defaultBlockState().setValue(PeachBlock.AGE, 1), 0.12F))).build());
+                List.of(BEEHIVE_005, fallenFruit(ModBlocks.HANGING_IMMORTAL_PEACH.get().defaultBlockState().setValue(HangingPeachBlock.AGE, 1), 0.12F))).build());
 
         register(context, PEAR, Feature.TREE, createFancyTree(ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_LEAVES.get(), 12, 4, 0, 4).build());
         register(context, PEAR_BEES, Feature.TREE, createFancyTree(ModBlocks.PEAR_LOG.get(), ModBlocks.PEAR_LEAVES.get(), 12, 4, 0, 4).decorators(List.of(BEEHIVE_005)).build());

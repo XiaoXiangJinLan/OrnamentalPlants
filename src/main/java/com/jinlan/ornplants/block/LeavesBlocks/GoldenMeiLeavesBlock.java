@@ -12,7 +12,6 @@ import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import org.jetbrains.annotations.NotNull;
 
 public class GoldenMeiLeavesBlock extends UntintedParticleLeavesBlock implements BonemealableBlock {
     public GoldenMeiLeavesBlock(float leafParticleChance, ParticleOptions leafParticle, Properties properties) {
@@ -20,12 +19,12 @@ public class GoldenMeiLeavesBlock extends UntintedParticleLeavesBlock implements
     }
 
     @Override
-    protected boolean isRandomlyTicking(@NotNull BlockState state) {
+    protected boolean isRandomlyTicking(BlockState state) {
         return true;
     }
 
     @Override
-    public void randomTick(@NotNull BlockState state, @NotNull ServerLevel level, @NotNull BlockPos pos, @NotNull RandomSource random) {
+    public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         super.randomTick(state, level, pos, random);
         if (!level.getBlockState(pos).is(this)) return;
 
@@ -37,7 +36,7 @@ public class GoldenMeiLeavesBlock extends UntintedParticleLeavesBlock implements
             if (level.isEmptyBlock(belowPos)) {
                 int chance = level.getBiome(pos).is(ModTags.Biomes.MEI_BEARING) ? 5 : 10;
                 if (random.nextInt(chance) == 0) {
-                    level.setBlock(belowPos, ModBlocks.GOLDEN_MEI.get().defaultBlockState(), 2);
+                    level.setBlock(belowPos, ModBlocks.HANGING_GOLDEN_MEI.get().defaultBlockState(), 2);
                 }
             }
         }
@@ -58,7 +57,7 @@ public class GoldenMeiLeavesBlock extends UntintedParticleLeavesBlock implements
     public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
         BlockPos belowPos = pos.below();
         if (level.isEmptyBlock(belowPos)) {
-            level.setBlock(belowPos, ModBlocks.GOLDEN_MEI.get().defaultBlockState(), 2);
+            level.setBlock(belowPos, ModBlocks.HANGING_GOLDEN_MEI.get().defaultBlockState(), 2);
         }
     }
 }

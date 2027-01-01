@@ -1,123 +1,48 @@
 {
   "variants": {
-    "age=0,facing=east,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=1,facing=east": {
+      "model": "ornamental_plants:block/golden_crabapple_counts1",
       "y": 90
     },
-    "age=0,facing=east,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 90
+    "counts=1,facing=north": {
+      "model": "ornamental_plants:block/golden_crabapple_counts1"
     },
-    "age=0,facing=east,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0",
-      "y": 90
-    },
-    "age=0,facing=east,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0_white",
-      "y": 90
-    },
-    "age=0,facing=north,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing"
-    },
-    "age=0,facing=north,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing"
-    },
-    "age=0,facing=north,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0"
-    },
-    "age=0,facing=north,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0_white"
-    },
-    "age=0,facing=south,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=1,facing=south": {
+      "model": "ornamental_plants:block/golden_crabapple_counts1",
       "y": 180
     },
-    "age=0,facing=south,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 180
-    },
-    "age=0,facing=south,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0",
-      "y": 180
-    },
-    "age=0,facing=south,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0_white",
-      "y": 180
-    },
-    "age=0,facing=west,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=1,facing=west": {
+      "model": "ornamental_plants:block/golden_crabapple_counts1",
       "y": 270
     },
-    "age=0,facing=west,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 270
-    },
-    "age=0,facing=west,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0",
-      "y": 270
-    },
-    "age=0,facing=west,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_0_white",
-      "y": 270
-    },
-    "age=1,facing=east,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=2,facing=east": {
+      "model": "ornamental_plants:block/golden_crabapple_counts2",
       "y": 90
     },
-    "age=1,facing=east,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 90
+    "counts=2,facing=north": {
+      "model": "ornamental_plants:block/golden_crabapple_counts2"
     },
-    "age=1,facing=east,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
-      "y": 90
-    },
-    "age=1,facing=east,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
-      "y": 90
-    },
-    "age=1,facing=north,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing"
-    },
-    "age=1,facing=north,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing"
-    },
-    "age=1,facing=north,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1"
-    },
-    "age=1,facing=north,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1"
-    },
-    "age=1,facing=south,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=2,facing=south": {
+      "model": "ornamental_plants:block/golden_crabapple_counts2",
       "y": 180
     },
-    "age=1,facing=south,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 180
-    },
-    "age=1,facing=south,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
-      "y": 180
-    },
-    "age=1,facing=south,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
-      "y": 180
-    },
-    "age=1,facing=west,hanging=false,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
+    "counts=2,facing=west": {
+      "model": "ornamental_plants:block/golden_crabapple_counts2",
       "y": 270
     },
-    "age=1,facing=west,hanging=false,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_standing",
-      "y": 270
+    "counts=3,facing=east": {
+      "model": "ornamental_plants:block/golden_crabapple_counts3",
+      "y": 90
     },
-    "age=1,facing=west,hanging=true,white=false": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
-      "y": 270
+    "counts=3,facing=north": {
+      "model": "ornamental_plants:block/golden_crabapple_counts3"
     },
-    "age=1,facing=west,hanging=true,white=true": {
-      "model": "ornamental_plants:block/golden_crabapple_age_1",
+    "counts=3,facing=south": {
+      "model": "ornamental_plants:block/golden_crabapple_counts3",
+      "y": 180
+    },
+    "counts=3,facing=west": {
+      "model": "ornamental_plants:block/golden_crabapple_counts3",
       "y": 270
     }
   }

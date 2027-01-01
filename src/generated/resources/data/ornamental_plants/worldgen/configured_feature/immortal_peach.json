@@ -27,10 +27,9 @@
         "block_provider": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "ornamental_plants:immortal_peach",
+            "Name": "ornamental_plants:hanging_immortal_peach",
             "Properties": {
               "age": "1",
-              "hanging": "true",
               "waterlogged": "false"
             }
           }

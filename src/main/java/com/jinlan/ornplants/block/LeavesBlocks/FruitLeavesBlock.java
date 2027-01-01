@@ -30,7 +30,7 @@ public class FruitLeavesBlock extends ModUntintedParticleLeavesBlock implements 
     }
 
     protected Supplier<? extends Block> getFruit() {
-        return ModBlocks.IMMORTAL_PEACH;
+        return ModBlocks.HANGING_IMMORTAL_PEACH;
     }
 
     @Override

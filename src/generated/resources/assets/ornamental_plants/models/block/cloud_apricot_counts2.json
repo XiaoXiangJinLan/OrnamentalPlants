@@ -1,5 +1,5 @@
 {
-  "parent": "ornamental_plants:block/peach",
+  "parent": "ornamental_plants:block/peach_2",
   "textures": {
     "peach": "ornamental_plants:block/cloud_apricot_age_1"
   }

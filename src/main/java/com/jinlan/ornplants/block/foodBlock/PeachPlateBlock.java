@@ -29,7 +29,6 @@ public class PeachPlateBlock extends FruitPlateBlock{
         return 4;
     }
 
-
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);

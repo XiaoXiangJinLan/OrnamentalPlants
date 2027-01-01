@@ -1,16 +1,64 @@
 {
   "variants": {
-    "age=0,hanging=false": {
-      "model": "ornamental_plants:block/golden_mei_standing"
+    "counts=1,facing=east": {
+      "model": "ornamental_plants:block/golden_mei_counts1",
+      "y": 90
     },
-    "age=0,hanging=true": {
-      "model": "ornamental_plants:block/golden_mei_age_0"
+    "counts=1,facing=north": {
+      "model": "ornamental_plants:block/golden_mei_counts1"
     },
-    "age=1,hanging=false": {
-      "model": "ornamental_plants:block/golden_mei_standing"
+    "counts=1,facing=south": {
+      "model": "ornamental_plants:block/golden_mei_counts1",
+      "y": 180
     },
-    "age=1,hanging=true": {
-      "model": "ornamental_plants:block/golden_mei_age_1"
+    "counts=1,facing=west": {
+      "model": "ornamental_plants:block/golden_mei_counts1",
+      "y": 270
+    },
+    "counts=2,facing=east": {
+      "model": "ornamental_plants:block/golden_mei_counts2",
+      "y": 90
+    },
+    "counts=2,facing=north": {
+      "model": "ornamental_plants:block/golden_mei_counts2"
+    },
+    "counts=2,facing=south": {
+      "model": "ornamental_plants:block/golden_mei_counts2",
+      "y": 180
+    },
+    "counts=2,facing=west": {
+      "model": "ornamental_plants:block/golden_mei_counts2",
+      "y": 270
+    },
+    "counts=3,facing=east": {
+      "model": "ornamental_plants:block/golden_mei_counts3",
+      "y": 90
+    },
+    "counts=3,facing=north": {
+      "model": "ornamental_plants:block/golden_mei_counts3"
+    },
+    "counts=3,facing=south": {
+      "model": "ornamental_plants:block/golden_mei_counts3",
+      "y": 180
+    },
+    "counts=3,facing=west": {
+      "model": "ornamental_plants:block/golden_mei_counts3",
+      "y": 270
+    },
+    "counts=4,facing=east": {
+      "model": "ornamental_plants:block/golden_mei_counts4",
+      "y": 90
+    },
+    "counts=4,facing=north": {
+      "model": "ornamental_plants:block/golden_mei_counts4"
+    },
+    "counts=4,facing=south": {
+      "model": "ornamental_plants:block/golden_mei_counts4",
+      "y": 180
+    },
+    "counts=4,facing=west": {
+      "model": "ornamental_plants:block/golden_mei_counts4",
+      "y": 270
     }
   }
 }

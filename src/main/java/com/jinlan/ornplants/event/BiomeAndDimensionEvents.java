@@ -3,7 +3,7 @@ package com.jinlan.ornplants.event;
 import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.advancement.ModCriteriaTriggers;
 import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
-import com.jinlan.ornplants.block.WeepingBlocks.PeachBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingPeachBlock;
 import com.jinlan.ornplants.config.ModConfig;
 import com.jinlan.ornplants.entity.custom.ZiyingFox;
 import com.jinlan.ornplants.item.ModItems;
@@ -389,7 +389,7 @@ public class BiomeAndDimensionEvents {
             case SweetBerryBushBlock ignored -> state.getValue(SweetBerryBushBlock.AGE) >= 3;
             case CocoaBlock ignored -> state.getValue(CocoaBlock.AGE) >= 2;
             case LotusBlock ignored -> state.getValue(LotusBlock.AGE) >= 3;
-            case PeachBlock ignored -> state.getValue(PeachBlock.AGE) >= 1;
+            case HangingPeachBlock ignored -> state.getValue(HangingPeachBlock.AGE) >= 1;
             default -> false;
         };
     }

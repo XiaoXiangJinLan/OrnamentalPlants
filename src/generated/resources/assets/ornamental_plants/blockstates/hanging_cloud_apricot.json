@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "ornamental_plants:block/hanging_cloud_apricot_age_0"
+    },
+    "age=1": {
+      "model": "ornamental_plants:block/hanging_cloud_apricot_age_1"
+    }
+  }
+}

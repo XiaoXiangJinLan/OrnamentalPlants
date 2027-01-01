@@ -171,18 +171,30 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> WEEPING_CRABAPPLE =
             registerBlock("weeping_crabapple", p -> new WeepingCrabappleBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), true);
+    public static final DeferredBlock<Block> HANGING_CRABAPPLE =
+            registerBlock("hanging_crabapple", p -> new HangingCrabappleBlock(p.mapColor(MapColor.COLOR_RED).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+    public static final DeferredBlock<Block> HANGING_GOLDEN_CRABAPPLE =
+            registerBlock("hanging_golden_crabapple", p -> new HangingCrabappleBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
+    public static final DeferredBlock<Block> HANGING_CLOUD_APRICOT =
+            registerBlock("hanging_cloud_apricot", p -> new HangingApricotBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+    public static final DeferredBlock<Block> HANGING_IMMORTAL_PEACH =
+            registerBlock("hanging_immortal_peach", p -> new HangingPeachBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+    public static final DeferredBlock<Block> HANGING_MEI =
+            registerBlock("hanging_mei", p -> new HangingMeiBlock(p.mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+    public static final DeferredBlock<Block> HANGING_GOLDEN_MEI =
+            registerBlock("hanging_golden_mei", p -> new HangingMeiBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
     public static final DeferredBlock<Block> CRABAPPLE =
-            registerBlock("crabapple", p -> new CrabappleBlock(p.mapColor(MapColor.COLOR_RED).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+            registerBlock("crabapple", p -> new CrabappleBlock(p.mapColor(MapColor.COLOR_RED).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).pushReaction(PushReaction.DESTROY)), false);
     public static final DeferredBlock<Block> GOLDEN_CRABAPPLE =
-            registerBlock("golden_crabapple", p -> new CrabappleBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
+            registerBlock("golden_crabapple", p -> new GoldenCrabappleBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.CHERRY_LEAVES).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
     public static final DeferredBlock<Block> CLOUD_APRICOT =
-            registerBlock("cloud_apricot", p -> new ApricotBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+            registerBlock("cloud_apricot", p -> new ApricotBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).pushReaction(PushReaction.DESTROY)), false);
     public static final DeferredBlock<Block> IMMORTAL_PEACH =
-            registerBlock("immortal_peach", p -> new PeachBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+            registerBlock("immortal_peach", p -> new PeachBlock(p.mapColor(MapColor.COLOR_PINK).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).pushReaction(PushReaction.DESTROY)), false);
     public static final DeferredBlock<Block> MEI =
-            registerBlock("mei", p -> new MeiBlock(p.mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)), false);
+            registerBlock("mei", p -> new MeiBlock(p.mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).pushReaction(PushReaction.DESTROY)), false);
     public static final DeferredBlock<Block> GOLDEN_MEI =
-            registerBlock("golden_mei", p -> new MeiBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
+            registerBlock("golden_mei", p -> new GoldenMeiBlock(p.mapColor(MapColor.GOLD).noCollision().instabreak().sound(SoundType.SWEET_BERRY_BUSH).pushReaction(PushReaction.DESTROY).lightLevel(statex -> 10)), false);
     public static final DeferredBlock<Block> CRABAPPLE_PLATE =
             registerBlock("crabapple_plate", p -> new CrabapplePlateBlock(p.mapColor(MapColor.COLOR_RED).instabreak().sound(SoundType.WOOD).pushReaction(PushReaction.DESTROY)), true);
     public static final DeferredBlock<Block> GOLDEN_CRABAPPLE_PLATE =

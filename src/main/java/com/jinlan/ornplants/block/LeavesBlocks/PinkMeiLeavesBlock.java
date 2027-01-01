@@ -24,7 +24,7 @@ public class PinkMeiLeavesBlock extends FruitLeavesBlock {
 
     @Override
     protected Supplier<? extends Block> getFruit() {
-        return ModBlocks.MEI;
+        return ModBlocks.HANGING_MEI;
     }
 
     @Override

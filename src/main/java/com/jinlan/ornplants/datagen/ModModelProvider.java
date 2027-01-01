@@ -4,7 +4,9 @@ import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
 import com.jinlan.ornplants.block.ModBlocks;
 import com.jinlan.ornplants.block.WeepingBlocks.*;
+import com.jinlan.ornplants.block.foodBlock.CrabappleBlock;
 import com.jinlan.ornplants.block.foodBlock.CrabapplePlateBlock;
+import com.jinlan.ornplants.block.foodBlock.PeachBlock;
 import com.jinlan.ornplants.block.foodBlock.PeachPlateBlock;
 import com.jinlan.ornplants.block.xiangnangBlocks.MeiXiangnangBlock;
 import com.jinlan.ornplants.item.ModItems;
@@ -63,7 +65,8 @@ public class ModModelProvider extends ModelProvider {
             ModBlocks.CAMELLIA_LEAVES.get(), ModBlocks.PINK_CAMELLIA_LEAVES.get(),
             ModBlocks.WHITE_CAMELLIA_LEAVES.get(), ModBlocks.VERSICOLOR_CAMELLIA_LEAVES.get(),
             ModBlocks.RED_MEI_LEAVES.get(),
-            ModBlocks.CAMPHOR_LEAVES.get(), ModBlocks.NEW_CAMPHOR_LEAVES.get()
+            ModBlocks.CAMPHOR_LEAVES.get(), ModBlocks.NEW_CAMPHOR_LEAVES.get(),
+            ModBlocks.HANGING_MEI.get()
     );
     private static final Set<Block> ITEM_ONLY = Set.of(
             ModBlocks.LOTUS_LEAF.get(),
@@ -78,7 +81,6 @@ public class ModModelProvider extends ModelProvider {
             ModBlocks.PEACH_PINK_PETALS.get(), ModBlocks.FRAGRANT_SNOW_PETALS.get(), ModBlocks.SPRING_PETALS.get(),
             ModBlocks.ORNAMENTAL_PEACH_PETALS.get(), ModBlocks.WILD_PEACH_PETALS.get(),
             ModBlocks.SWEETGUM_LEAF_0.get(), ModBlocks.SWEETGUM_LEAF_1.get(), ModBlocks.GINKGO_LEAF.get(),
-            ModBlocks.MEI.get(),
             ModBlocks.FOUNTAIN_GRASS.get(), ModBlocks.PINK_FOUNTAIN_GRASS.get(),
             ModBlocks.PURPLE_FOUNTAIN_GRASS.get(), ModBlocks.WHITE_FOUNTAIN_GRASS.get(),
             ModBlocks.QUNFANG_SCROLL.get(), ModBlocks.MUXUE_GRASS_BLOCK.get()
@@ -103,6 +105,7 @@ public class ModModelProvider extends ModelProvider {
         registerWeepingMei(g);
         registerWisteria(g);
         registerLotus(g);
+        registerHangingFruits(g);
         registerFruits(g);
         registerFruitPlates(g);
         registerBamboo(g, itemModels);
@@ -327,12 +330,12 @@ public class ModModelProvider extends ModelProvider {
         }
     }
 
-    private void registerFruits(BlockModelGenerators g) {
-        facingFruitBlock(g, ModBlocks.CRABAPPLE.get());
-        facingFruitBlock(g, ModBlocks.GOLDEN_CRABAPPLE.get());
-        fruitBlock(g, ModBlocks.CLOUD_APRICOT.get(), "peach", PEACH);
-        fruitBlock(g, ModBlocks.IMMORTAL_PEACH.get(), "peach", PEACH);
-        fruitBlock(g, ModBlocks.GOLDEN_MEI.get(), "mei_fruit", MEI);
+    private void registerHangingFruits(BlockModelGenerators g) {
+        facingHangingFruitBlock(g, ModBlocks.HANGING_CRABAPPLE.get(), "crabapple");
+        facingHangingFruitBlock(g, ModBlocks.HANGING_GOLDEN_CRABAPPLE.get(), "golden_crabapple");
+        hangingFruitBlock(g, ModBlocks.HANGING_CLOUD_APRICOT.get(), "peach", PEACH, "cloud_apricot");
+        hangingFruitBlock(g, ModBlocks.HANGING_IMMORTAL_PEACH.get(), "peach", PEACH, "immortal_peach");
+        hangingFruitBlock(g, ModBlocks.HANGING_GOLDEN_MEI.get(), "mei_fruit", MEI, "golden_mei");
     }
 
     private void registerLeaves(BlockModelGenerators g) {
@@ -669,6 +672,15 @@ public class ModModelProvider extends ModelProvider {
         wisteriaPlantBlock(g, ModBlocks.NANJING_WISTERIA_PLANT.get());
     }
 
+    private void registerFruits(BlockModelGenerators g) {
+        crabapple(g, ModBlocks.CRABAPPLE.get(), "crabapple_age_1");
+        crabapple(g, ModBlocks.GOLDEN_CRABAPPLE.get(), "golden_crabapple_age_1");
+        fruit(g, ModBlocks.CLOUD_APRICOT.get(), "peach", PEACH, "cloud_apricot_age_1");
+        fruit(g, ModBlocks.IMMORTAL_PEACH.get(), "peach", PEACH, "immortal_peach_age_1");
+        fruit(g, ModBlocks.MEI.get(), "mei_fruit", MEI, "golden_mei_age_1");
+        fruit(g, ModBlocks.GOLDEN_MEI.get(), "mei_fruit", MEI, "golden_mei_age_1");
+    }
+
     private void registerFruitPlates(BlockModelGenerators g) {
         crabapplePlate(g, ModBlocks.CRABAPPLE_PLATE.get(), "crabapple_age_1");
         crabapplePlate(g, ModBlocks.GOLDEN_CRABAPPLE_PLATE.get(), "golden_crabapple_age_1");
@@ -764,7 +776,6 @@ public class ModModelProvider extends ModelProvider {
 
         // 水果 / 食物
         itemModels.generateFlatItem(ModItems.ENCHANTED_GOLDEN_CRABAPPLE.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.MEI.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUXUE_GRASS_BALE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUXUE_SOUP.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.PEELED_BAMBOO_SHOOTS.get(), ModelTemplates.FLAT_ITEM);
@@ -962,76 +973,83 @@ public class ModModelProvider extends ModelProvider {
                         .select(true, BlockModelGenerators.plainVariant(top))));
     }
 
+    private static Material tex(String path) {
+        return new Material(Identifier.parse(path));
+    }
 
-    private static void facingFruitBlock(BlockModelGenerators g, Block block) {
+    private static void facingHangingFruitBlock(BlockModelGenerators g, Block block, String texture) {
         ModelTemplate hangingCrabapple = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/crabapple_hanging")),
                 Optional.empty(),
                 CRABAPPLE);
-        ModelTemplate standingCrabapple = new ModelTemplate(
-                Optional.of(Identifier.parse(OrnPlants.MODID + ":block/crabapple")),
-                Optional.empty(),
-                CRABAPPLE);
 
         Identifier age0 = ModelTemplates.CROSS.createWithSuffix(block, "_age_0",
-                TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0")), g.modelOutput);
+                TextureMapping.cross(tex(OrnPlants.MODID + ":block/" + texture + "_age_0")), g.modelOutput);
         Identifier age0White = ModelTemplates.CROSS.createWithSuffix(block, "_age_0_white",
-                TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0_white")), g.modelOutput);
+                TextureMapping.cross(tex(OrnPlants.MODID + ":block/" + texture + "_age_0_white")), g.modelOutput);
 
         Identifier age1 = hangingCrabapple.createWithSuffix(block, "_age_1",
-                new TextureMapping().put(CRABAPPLE,
-                        TextureMapping.getBlockTexture(block, "_age_1")),
-                g.modelOutput);
-        Identifier standing = standingCrabapple.createWithSuffix(block, "_standing",
-                new TextureMapping().put(CRABAPPLE,
-                        TextureMapping.getBlockTexture(block, "_age_1")),
+                new TextureMapping().put(CRABAPPLE, tex(OrnPlants.MODID + ":block/" + texture + "_age_1")),
                 g.modelOutput);
 
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
-                .with(PropertyDispatch.initial(PeachBlock.HANGING, PeachBlock.AGE, CrabappleBlock.WHITE)
-                        .generate((hanging, age, white) -> {
-                            if (!hanging) return BlockModelGenerators.plainVariant(standing);
+                .with(PropertyDispatch.initial(HangingPeachBlock.AGE, HangingCrabappleBlock.WHITE)
+                        .generate(( age, white) -> {
                             if (age == 0) return BlockModelGenerators.plainVariant(white ? age0White : age0);
                             return BlockModelGenerators.plainVariant(age1);
                         }))
                 .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
-
-        g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    private static void fruitBlock(BlockModelGenerators g, Block block, String parentModel, TextureSlot slot) {
+    private static void hangingFruitBlock(BlockModelGenerators g, Block block, String parentModel, TextureSlot slot, String texture) {
         ModelTemplate hangingTpl = new ModelTemplate(
                 Optional.of(Identifier.parse(OrnPlants.MODID + ":block/" + parentModel + "_hanging")),
                 Optional.empty(),
                 slot);
-        ModelTemplate standingTpl = new ModelTemplate(
-                Optional.of(Identifier.parse(OrnPlants.MODID + ":block/" + parentModel)),
-                Optional.empty(),
-                slot);
 
         Identifier age0 = ModelTemplates.CROSS.createWithSuffix(block, "_age_0",
-                TextureMapping.cross(TextureMapping.getBlockTexture(block, "_age_0")), g.modelOutput);
+                TextureMapping.cross(tex(OrnPlants.MODID + ":block/" + texture + "_age_0")), g.modelOutput);
         Identifier age1 = hangingTpl.createWithSuffix(block, "_age_1",
-                new TextureMapping().put(slot,
-                        TextureMapping.getBlockTexture(block, "_age_1")),
-                g.modelOutput);
-        Identifier standing = standingTpl.createWithSuffix(block, "_standing",
-                new TextureMapping().put(slot,
-                        TextureMapping.getBlockTexture(block, "_age_1")),
+                new TextureMapping().put(slot, tex(OrnPlants.MODID + ":block/" + texture + "_age_1")),
                 g.modelOutput);
 
         g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
-                .with(PropertyDispatch.initial(PeachBlock.HANGING, PeachBlock.AGE)
-                        .generate((hanging, age) -> {
-                            if (!hanging) return BlockModelGenerators.plainVariant(standing);
-                            return BlockModelGenerators.plainVariant(age == 0 ? age0 : age1);
-                        })));
+                .with(PropertyDispatch.initial( HangingPeachBlock.AGE)
+                        .generate((age) -> BlockModelGenerators.plainVariant(age == 0 ? age0 : age1))));
+    }
 
+    private static void crabapple(BlockModelGenerators g, Block block, String texture) {
+        Identifier[] models = new Identifier[4];
+        for (int c = 1; c <= 3; c++) {
+            String parent = "crabapple_" + c;
+            models[c] = plateTemplate(parent, CRABAPPLE).createWithSuffix(block, "_counts" + c,
+                    new TextureMapping()
+                            .put(CRABAPPLE, tex(OrnPlants.MODID + ":block/" + texture)),
+                    g.modelOutput);
+        }
+
+        g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
+                .with(PropertyDispatch.initial(CrabappleBlock.COUNTS)
+                        .generate((counts) -> BlockModelGenerators.plainVariant(models[counts])))
+                .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
         g.registerSimpleFlatItemModel(block.asItem());
     }
 
-    private static Material tex(String path) {
-        return new Material(Identifier.parse(path));
+    private static void fruit(BlockModelGenerators g, Block block, String parentModel, TextureSlot slot, String texture) {
+        Identifier[] models = new Identifier[5];
+        for (int c = 1; c <= 4; c++) {
+            String parent = parentModel + "_" + c;
+            models[c] = plateTemplate(parent, slot).createWithSuffix(block, "_counts" + c,
+                    new TextureMapping()
+                            .put(slot, tex(OrnPlants.MODID + ":block/" + texture)),
+                    g.modelOutput);
+        }
+
+        g.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
+                .with(PropertyDispatch.initial(PeachBlock.COUNTS)
+                        .generate(counts -> BlockModelGenerators.plainVariant(models[counts])))
+                .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
+        g.registerSimpleFlatItemModel(block.asItem());
     }
 
     private static void crabapplePlate(BlockModelGenerators g, Block block, String texture) {

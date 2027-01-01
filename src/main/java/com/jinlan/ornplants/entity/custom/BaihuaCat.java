@@ -4,7 +4,7 @@ import com.jinlan.ornplants.OrnPlants;
 import com.jinlan.ornplants.block.FlowerBlocks.CutFlowerBlock;
 import com.jinlan.ornplants.block.FlowerBlocks.LotusBlock;
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.block.WeepingBlocks.PeachBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingPeachBlock;
 import com.jinlan.ornplants.entity.ModEntities;
 import com.jinlan.ornplants.entity.ai.goal.BaihuaCatAttackGoal;
 import com.jinlan.ornplants.init.ModParticleTypes;
@@ -549,7 +549,7 @@ public class BaihuaCat extends Cat {
                                 spawnBonemealParticles(pos);
                             }
                         }
-                    } else if (state.getBlock() instanceof PeachBlock peachBlock) {
+                    } else if (state.getBlock() instanceof HangingPeachBlock peachBlock) {
                         if (peachBlock.isValidBonemealTarget(this.level(), pos, state)) {
                             if (this.random.nextInt(10) == 0) {
                                 peachBlock.performBonemeal((ServerLevel) this.level(), this.random, pos, state);

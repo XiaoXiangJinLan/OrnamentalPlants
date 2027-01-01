@@ -24,7 +24,7 @@ public class CloudApricotLeavesBlock extends FruitLeavesBlock {
 
     @Override
     protected Supplier<? extends Block> getFruit() {
-        return ModBlocks.CLOUD_APRICOT;
+        return ModBlocks.HANGING_CLOUD_APRICOT;
     }
 
     @Override

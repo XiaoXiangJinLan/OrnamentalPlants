@@ -1,0 +1,152 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "#mei"
+	},
+	"elements": [
+		{
+			"from": [8, 0, 4],
+			"to": [12, 4, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, -2]},
+			"faces": {
+				"north": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"east": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"south": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"west": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"up": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"down": {"uv": [12, 4, 16, 8], "texture": "#mei"}
+			}
+		},
+		{
+			"from": [8, 0.1, 8],
+			"to": [12, 0.1, 12],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 180, "texture": "#mei"}
+			}
+		},
+		{
+			"from": [8, 0.1, 0],
+			"to": [12, 0.1, 4],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 1.2]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 180, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "texture": "#mei"}
+			}
+		},
+		{
+			"from": [4, 0.1, 4],
+			"to": [8, 0.1, 8],
+			"rotation": {"angle": 0, "axis": "z", "origin": [5.2, 0, 4]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 90, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 90, "texture": "#mei"}
+			}
+		},
+		{
+			"from": [12, 0.1, 4],
+			"to": [16, 0.1, 8],
+			"rotation": {"angle": 0, "axis": "z", "origin": [12, 0, 4]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 270, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 270, "texture": "#mei"}
+			}
+		},
+		{
+			"from": [4, 0, 8],
+			"to": [8, 4, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, 0, 2]},
+			"faces": {
+				"north": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"east": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"south": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"west": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"up": {"uv": [12, 0, 16, 4], "texture": "#mei"},
+				"down": {"uv": [12, 4, 16, 8], "texture": "#mei"}
+			}
+		},
+		{
+			"from": [4, 0.1, 12],
+			"to": [8, 0.1, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 180, "texture": "#mei"}
+			}
+		},
+		{
+			"from": [4, 0.2, 4],
+			"to": [8, 0.2, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0.1, 5.2]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 180, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "texture": "#mei"}
+			}
+		},
+		{
+			"from": [0, 0.1, 8],
+			"to": [4, 0.1, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1.2, 0, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 90, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 90, "texture": "#mei"}
+			}
+		},
+		{
+			"from": [8, 0.2, 8],
+			"to": [12, 0.2, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0.1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 4, 4], "rotation": 270, "texture": "#mei"},
+				"down": {"uv": [4, 0, 0, 4], "rotation": 270, "texture": "#mei"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 4.75, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 4.75, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"firstperson_righthand": {
+			"translation": [0, 3, 0]
+		},
+		"firstperson_lefthand": {
+			"translation": [0, 3, 0]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"gui": {
+			"rotation": [30, -30, 0],
+			"translation": [0, 2, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"head": {
+			"translation": [0, 14.4, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [10, 0, 6],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		},
+		{
+			"name": "group",
+			"origin": [10, 0, 6],
+			"scope": 0,
+			"color": 0,
+			"children": [5, 6, 7, 8, 9]
+		}
+	]
+}

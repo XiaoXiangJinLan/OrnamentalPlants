@@ -1,5 +1,5 @@
 {
-  "parent": "ornamental_plants:block/mei_fruit",
+  "parent": "ornamental_plants:block/mei_fruit_4",
   "textures": {
     "mei": "ornamental_plants:block/golden_mei_age_1"
   }

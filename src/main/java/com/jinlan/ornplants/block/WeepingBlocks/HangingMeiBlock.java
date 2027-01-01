@@ -3,47 +3,24 @@ package com.jinlan.ornplants.block.WeepingBlocks;
 import com.jinlan.ornplants.block.ModBlocks;
 import com.jinlan.ornplants.util.ModTags;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
-import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.redstone.Orientation;
 import net.neoforged.neoforge.common.CommonHooks;
+import org.jetbrains.annotations.Nullable;
 
-import javax.annotation.Nullable;
-
-public class CrabappleBlock extends PeachBlock {
-    public static final BooleanProperty WHITE = BooleanProperty.create("white");
-    public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
-    public CrabappleBlock(Properties properties) {
+public class HangingMeiBlock extends HangingPeachBlock {
+    public static final BooleanProperty PINK = BooleanProperty.create("pink");
+    public HangingMeiBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any()
-                .setValue(WHITE, false)
-                .setValue(FACING, Direction.NORTH)
+                .setValue(PINK, false)
                 .setValue(WATERLOGGED, false));
-    }
-
-    @Override
-    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        super.createBlockStateDefinition(builder);
-        builder.add(WHITE, FACING);
-    }
-
-    @Nullable
-    @Override
-    public BlockState getStateForPlacement(BlockPlaceContext context) {
-        BlockState state = super.getStateForPlacement(context);
-        if (state != null) {
-            return state.setValue(FACING, context.getHorizontalDirection().getOpposite());
-        }
-        return null;
     }
 
     @Override
@@ -51,9 +28,10 @@ public class CrabappleBlock extends PeachBlock {
         super.randomTick(state, level, pos, random);
 
         int age = this.getAge(state);
+        boolean isCorrectBiome = level.getBiome(pos).is(ModTags.Biomes.MEI_BEARING);
         if (age < this.getMaxAge()) {
-            int chance = level.getBiome(pos).is(ModTags.Biomes.CRABAPPLE_BEARING) ? 20 : 40;
-            boolean shouldGrow = random.nextInt(chance) == 0;
+            int growthChance = isCorrectBiome ? 3 : 1;
+            boolean shouldGrow = random.nextInt(5) < growthChance;
             if (CommonHooks.canCropGrow(level, pos, state, shouldGrow)) {
                 level.setBlock(pos, state.setValue(AGE, age + 1), 3);
                 CommonHooks.fireCropGrowPost(level, pos, state);
@@ -64,6 +42,12 @@ public class CrabappleBlock extends PeachBlock {
     @Override
     public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
         return true;
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        super.createBlockStateDefinition(builder);
+        builder.add(PINK);
     }
 
     @Override
@@ -81,14 +65,14 @@ public class CrabappleBlock extends PeachBlock {
     private void updateState(Level level, BlockPos pos, BlockState state) {
         BlockPos abovePos = pos.above();
         BlockState aboveState = level.getBlockState(abovePos);
-        boolean isWhite = isWhiteCrabappleLeaves(aboveState);
+        boolean isPink = isPinkMeiLeaves(aboveState);
 
-        if (state.getValue(WHITE) != isWhite) {
-            level.setBlock(pos, state.setValue(WHITE, isWhite), 3);
+        if (state.getValue(PINK) != isPink) {
+            level.setBlock(pos, state.setValue(PINK, isPink), 3);
         }
     }
 
-    private boolean isWhiteCrabappleLeaves(BlockState state) {
-        return state.is(ModBlocks.WHITE_CRABAPPLE_LEAVES);
+    private boolean isPinkMeiLeaves(BlockState state) {
+        return state.is(ModBlocks.PINK_MEI_LEAVES);
     }
 }

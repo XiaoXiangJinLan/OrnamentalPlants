@@ -1,5 +1,5 @@
 {
-  "parent": "ornamental_plants:block/crabapple",
+  "parent": "ornamental_plants:block/crabapple_1",
   "textures": {
     "crabapple": "ornamental_plants:block/crabapple_age_1"
   }

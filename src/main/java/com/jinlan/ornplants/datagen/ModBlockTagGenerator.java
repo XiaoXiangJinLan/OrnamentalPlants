@@ -38,6 +38,8 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
                 .addTag(CommonTags.Blocks.WISTERIA)
                 .add(ModBlocks.CHINESE_WISTERIA_PLANT.get(), ModBlocks.WHITE_CHINESE_WISTERIA_PLANT.get(), ModBlocks.NANJING_WISTERIA_PLANT.get(),
                         ModBlocks.BLUE_CHINESE_WISTERIA_PLANT.get(), ModBlocks.RED_CHINESE_WISTERIA_PLANT.get())
+                .add(ModBlocks.HANGING_CRABAPPLE.get(), ModBlocks.HANGING_GOLDEN_CRABAPPLE.get(), ModBlocks.HANGING_CLOUD_APRICOT.get(), ModBlocks.HANGING_IMMORTAL_PEACH.get(),
+                        ModBlocks.HANGING_MEI.get(), ModBlocks.HANGING_GOLDEN_MEI.get())
                 .add(ModBlocks.CRABAPPLE.get(), ModBlocks.GOLDEN_CRABAPPLE.get(), ModBlocks.CLOUD_APRICOT.get(), ModBlocks.IMMORTAL_PEACH.get(),
                         ModBlocks.MEI.get(), ModBlocks.GOLDEN_MEI.get(), ModBlocks.BAMBOO_STICK.get())
                 .add(ModBlocks.CRABAPPLE_PLATE.get(), ModBlocks.GOLDEN_CRABAPPLE_PLATE.get(),

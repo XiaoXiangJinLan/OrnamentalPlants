@@ -7,8 +7,8 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.common.CommonHooks;
 
-public class ApricotBlock extends PeachBlock {
-    public ApricotBlock(Properties properties) {
+public class HangingApricotBlock extends HangingPeachBlock {
+    public HangingApricotBlock(Properties properties) {
         super(properties);
     }
 

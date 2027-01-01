@@ -8,8 +8,7 @@
           "block": "ornamental_plants:golden_crabapple",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "age": "1",
-            "hanging": "true"
+            "counts": "3"
           }
         }
       ],
@@ -28,26 +27,21 @@
           "block": "ornamental_plants:golden_crabapple",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "age": "1",
-            "hanging": "true"
+            "counts": "2"
           }
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_nugget"
-        }
-      ],
-      "functions": [
-        {
-          "add": false,
-          "count": {
-            "type": "minecraft:uniform",
-            "max": 3.0,
-            "min": 2.0
-          },
-          "function": "minecraft:set_count"
+          "functions": [
+            {
+              "add": false,
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "ornamental_plants:golden_crabapple"
         }
       ],
       "rolls": 1.0
@@ -59,7 +53,7 @@
           "block": "ornamental_plants:golden_crabapple",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "hanging": "false"
+            "counts": "1"
           }
         }
       ],

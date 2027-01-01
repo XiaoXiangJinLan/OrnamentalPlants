@@ -1,7 +1,7 @@
 package com.jinlan.ornplants.block.LeavesBlocks;
 
 import com.jinlan.ornplants.block.ModBlocks;
-import com.jinlan.ornplants.block.WeepingBlocks.CrabappleBlock;
+import com.jinlan.ornplants.block.WeepingBlocks.HangingCrabappleBlock;
 import com.jinlan.ornplants.util.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -26,7 +26,7 @@ public class UprightCrabappleLeavesBlock extends FruitLeavesBlock {
 
     @Override
     protected Supplier<? extends Block> getFruit() {
-        return ModBlocks.CRABAPPLE;
+        return ModBlocks.HANGING_CRABAPPLE;
     }
 
     @Override
@@ -43,7 +43,7 @@ public class UprightCrabappleLeavesBlock extends FruitLeavesBlock {
                 if (random.nextInt(chance) == 0) {
                     Direction randomDirection = Direction.Plane.HORIZONTAL.getRandomDirection(random);
                     level.setBlock(belowPos, this.getFruit().get().defaultBlockState()
-                            .setValue(CrabappleBlock.FACING, randomDirection), 2);
+                            .setValue(HangingCrabappleBlock.FACING, randomDirection), 2);
                 }
             }
         }
@@ -55,7 +55,7 @@ public class UprightCrabappleLeavesBlock extends FruitLeavesBlock {
         if (level.isEmptyBlock(belowPos)) {
             Direction randomDirection = Direction.Plane.HORIZONTAL.getRandomDirection(random);
             level.setBlock(belowPos, this.getFruit().get().defaultBlockState()
-                    .setValue(CrabappleBlock.FACING, randomDirection), 2);
+                    .setValue(HangingCrabappleBlock.FACING, randomDirection), 2);
         }
     }
 }
