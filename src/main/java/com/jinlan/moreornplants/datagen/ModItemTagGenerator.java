@@ -298,6 +298,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
                 .add(ModItems.GINKGO_LEAF.get());
 
         this.tag(ModTags.Items.ORANGE_DYE)
+                .add(ModBlocks.GOLD_BACKED_SCARLET_MUM.get().asItem())
                 .add(ModItems.CHINESE_PARASOL_LEAF_1.get())
                 .add(ModBlocks.ORANGE_HOLLYHOCK.asItem())
                 .add(ModBlocks.ORANGE_WOOD_SORREL.asItem());
