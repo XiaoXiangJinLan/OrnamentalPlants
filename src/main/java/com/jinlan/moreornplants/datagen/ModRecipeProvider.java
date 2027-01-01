@@ -981,13 +981,6 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy(getHasName(ModBlocks.TALL_VERSICOLOR_CAMELLIA.get()), has(ModBlocks.TALL_VERSICOLOR_CAMELLIA.get()))
                 .save(pWriter, new ResourceLocation(MoreOrnPlants.MOD_ID, "versicolor_camellia_from_tall_versicolor_camellia"));
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.GOLD_BACKED_SCARLET_MUM.get(), 2)
-                .requires(ModBlocks.CHRYSANTHEMUM.get())
-                .requires(ModBlocks.XIHU_LIUYUE.get())
-                .unlockedBy(getHasName(ModBlocks.CHRYSANTHEMUM.get()), has(ModBlocks.CHRYSANTHEMUM.get()))
-                .unlockedBy(getHasName(ModBlocks.XIHU_LIUYUE.get()), has(ModBlocks.XIHU_LIUYUE.get()))
-                .save(pWriter);
-
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.RED_PINK_CHINESE_ROSE.get(), 2)
                 .requires(ModBlocks.CHINESE_ROSE.get())
                 .requires(ModBlocks.PINK_CHINESE_ROSE.get())
